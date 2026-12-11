@@ -43,6 +43,7 @@ try {
             $contributions = @(@{ type = "ms.vss-distributed-task.task"; id = "contrib"; properties = @{ name = "task" } })
             if ($publisher -eq "a") {
                 $contributions += @{ type = "ms.vss-distributed-task.task"; id = "missing"; properties = @{ name = "absent-task" } }
+                Write-CacheJson (Join-Path $ext "1.0.0/task/nested/legacy/task.json") @{}
             }
             Write-CacheJson (Join-Path $ext "1.0.0/extension.vsomanifest") @{ contributions = $contributions }
         }
@@ -69,6 +70,7 @@ try {
         $data = $original | ConvertFrom-Json -AsHashtable
         Assert-True (($data.shared -join ",") -eq "1.0.0,2.0.0") "Shared task versions were not unioned"
         Assert-True ($data."aardvark.one.contrib.shared-id" -contains "2.0.0") "Qualified ID missing"
+        Assert-True ($data[""] -contains "0.0.0" -and $data["a.one.contrib."] -contains "0.0.0") "Legacy empty task keys were dropped"
         $report = Run-Generator
         Assert-True ($report.metrics.rawManifestsRead -eq 0 -and $report.metrics.summariesReused -eq 4) "Unchanged build reread raw manifests"
         Assert-True ([IO.File]::ReadAllText((Join-Path $output "azure-pipelines-marketplace-tasks.json")) -ceq $original) "Incremental output changed"
@@ -78,7 +80,7 @@ try {
         Assert-True ([IO.File]::ReadAllText((Join-Path $output "azure-pipelines-marketplace-tasks.json")) -ceq $original) "Committed summaries did not recover missing published output"
         Assert-True (-not (Invoke-CacheGit $cache @("status", "--porcelain"))) "Unchanged summaries were rewritten"
         Assert-True ($report.metrics.noTaskExtensions -eq 2) "Empty summaries were not reused"
-        Assert-True ($report.metrics.sourceWarnings -eq 1) "Cached raw-data omissions disappeared from diagnostics"
+        Assert-True ($report.metrics.sourceWarnings -eq 3) "Cached raw-data diagnostics disappeared"
 
         $summaryPath = Join-Path $cache ".summaries/A/a/one.json"
         foreach ($field in @("publisher", "sourceTree", "generatorFingerprint")) {

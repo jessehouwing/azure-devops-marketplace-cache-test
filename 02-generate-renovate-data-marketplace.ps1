@@ -109,14 +109,12 @@ function Get-ExtensionTasks {
                 }
                 $prefix = "$($Entry.publisher).$($Entry.extension).$($contribution.id)"
                 if ($task.name -isnot [string]) {
-                    $diagnostics[$Entry.path].Add("Task has no usable name: $([IO.Path]::GetRelativePath($CachePath, $file.FullName).Replace('\', '/'))")
-                    continue
+                    $diagnostics[$Entry.path].Add("Task has no string name; retaining its legacy key: $([IO.Path]::GetRelativePath($CachePath, $file.FullName).Replace('\', '/'))")
                 }
                 Add-TaskVersion $result $task.name $parsedVersion.ToString()
                 Add-TaskVersion $result "$prefix.$($task.name)" $parsedVersion.ToString()
                 if ($task.id -isnot [string]) {
-                    $diagnostics[$Entry.path].Add("Task has no usable ID: $([IO.Path]::GetRelativePath($CachePath, $file.FullName).Replace('\', '/'))")
-                    continue
+                    $diagnostics[$Entry.path].Add("Task has no string ID; retaining its legacy key: $([IO.Path]::GetRelativePath($CachePath, $file.FullName).Replace('\', '/'))")
                 }
                 Add-TaskVersion $result $task.id $parsedVersion.ToString()
                 Add-TaskVersion $result "$prefix.$($task.id)" $parsedVersion.ToString()
