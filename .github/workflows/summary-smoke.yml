@@ -1,0 +1,86 @@
+name: Marketplace summary verification
+on:
+  push:
+    branches: [summary-smoke-test]
+permissions:
+  contents: write
+jobs:
+  verify:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v7.0.1
+        with:
+          ref: main
+          path: src
+          fetch-depth: 1
+      - uses: actions/checkout@v7.0.1
+        with:
+          ref: cache
+          path: .cache
+          fetch-depth: 1
+      - name: Verify migrated layout and regression cases
+        working-directory: src
+        shell: pwsh
+        run: |
+          .\Initialize-MarketplaceCache.ps1 -CachePath ../.cache
+          .\tests\cache-path.Tests.ps1
+          .\tests\marketplace-summaries.Tests.ps1
+      - name: Verify unchanged incremental build
+        working-directory: src
+        shell: pwsh
+        env:
+          SKIP_COMMIT: "true"
+        run: |
+          .\02-generate-renovate-data-marketplace.ps1 -CachePath ../.cache -ReportPath "$env:RUNNER_TEMP/warm.json"
+          $report = Get-Content -Raw "$env:RUNNER_TEMP/warm.json" | ConvertFrom-Json
+          if ($report.metrics.rawManifestsRead -ne 0) { throw "Warm run read raw manifests" }
+          git diff --exit-code -- azure-pipelines-marketplace-tasks.json
+          if ($LASTEXITCODE -ne 0) { throw "Warm output differs from the reference" }
+          if (git -C ../.cache status --porcelain) { throw "Warm run changed summaries" }
+      - name: Verify changed extension and full rebuild
+        working-directory: src
+        shell: pwsh
+        env:
+          SKIP_COMMIT: "true"
+        run: |
+          $taskPath = "../.cache/S/SciPlay/pagerduty-change-event/0.1.15/pagerdutychangeevent/task.json"
+          $task = Get-Content -Raw $taskPath | ConvertFrom-Json -AsHashtable
+          $task.version.Patch = [int]$task.version.Patch + 1000
+          $task | ConvertTo-Json -Depth 100 | Set-Content $taskPath
+          git -C ../.cache config user.name "Cache summary test"
+          git -C ../.cache config user.email "cache-summary-test@users.noreply.github.com"
+          git -C ../.cache add -A
+          git -C ../.cache commit --quiet -m "Test one changed task" -m "Co-authored-by: Copilot App <223556219+Copilot@users.noreply.github.com>"
+          if ($LASTEXITCODE -ne 0) { throw "Could not prepare changed input" }
+          .\02-generate-renovate-data-marketplace.ps1 -CachePath ../.cache -ReportPath "$env:RUNNER_TEMP/changed.json"
+          $report = Get-Content -Raw "$env:RUNNER_TEMP/changed.json" | ConvertFrom-Json
+          if ($report.metrics.rawExtensionsRead -ne 1) { throw "Changed run did not rebuild exactly one extension" }
+          $expected = (Get-FileHash azure-pipelines-marketplace-tasks.json).Hash
+          .\02-generate-renovate-data-marketplace.ps1 -CachePath ../.cache -FullRebuild -ReportPath "$env:RUNNER_TEMP/full-quiet.json"
+          if ((Get-FileHash azure-pipelines-marketplace-tasks.json).Hash -cne $expected) { throw "Full output differs from incremental output" }
+          .\02-generate-renovate-data-marketplace.ps1 -CachePath ../.cache -FullRebuild -Verbose -ReportPath "$env:RUNNER_TEMP/full-verbose.json"
+          if ((Get-FileHash azure-pipelines-marketplace-tasks.json).Hash -cne $expected) { throw "Verbose output differs from quiet output" }
+      - name: Verify shallow independent pushes
+        shell: pwsh
+        run: |
+          foreach ($dir in @("src", ".cache")) {
+            if ((git -C $dir rev-parse --is-shallow-repository) -ne "true") { throw "Checkout was unshallowed" }
+            git -C $dir config user.name "Cache summary test"
+            git -C $dir config user.email "cache-summary-test@users.noreply.github.com"
+            git -C $dir add -A
+            git -C $dir commit --quiet -m "Test summary publication" -m "Co-authored-by: Copilot App <223556219+Copilot@users.noreply.github.com>"
+            if ($LASTEXITCODE -ne 0) { throw "Could not commit $dir" }
+            $branch = if ($dir -eq "src") { "summary-data-$env:GITHUB_RUN_ID" } else { "summary-cache-$env:GITHUB_RUN_ID" }
+            git -C $dir push origin "HEAD:refs/heads/$branch"
+            if ($LASTEXITCODE -ne 0) { throw "Could not push $dir" }
+          }
+      - uses: actions/upload-artifact@v7.0.2
+        if: always()
+        with:
+          name: summary-verification
+          path: |
+            ${{ runner.temp }}/warm.json
+            ${{ runner.temp }}/changed.json
+            ${{ runner.temp }}/full-quiet.json
+            ${{ runner.temp }}/full-verbose.json
+          if-no-files-found: error
