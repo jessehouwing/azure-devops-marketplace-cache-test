@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "AlexanderSchmid",
+  "extension": "packagesconfigmerger",
+  "sourceTree": "89febc741d908799ab629404aa13481bc08173d9",
+  "tasks": {
+    "121ca344-2fc5-4619-89d4-5e49f47304db": [
+      "1.0.2"
+    ],
+    "alexanderschmid.packagesconfigmerger.packagesconfigmerger.121ca344-2fc5-4619-89d4-5e49f47304db": [
+      "1.0.2"
+    ],
+    "alexanderschmid.packagesconfigmerger.packagesconfigmerger.packages-config-merger": [
+      "1.0.2"
+    ],
+    "alexanderschmid.packagesconfigmerger.packagesconfigmerger.packagesconfigmerger": [
+      "1.0.2"
+    ],
+    "packages-config-merger": [
+      "1.0.2"
+    ],
+    "packagesconfigmerger": [
+      "1.0.2"
+    ]
+  },
+  "warnings": []
+}

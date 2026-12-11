@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "tylerevert",
+  "extension": "Vsts-Release-Terraform",
+  "sourceTree": "6760d3ada6f5416146893a146852e02231396ddb",
+  "tasks": {
+    "31f040e5-e040-4336-878a-59a493289794": [
+      "1.0.3",
+      "1.0.6",
+      "1.0.7",
+      "1.0.8",
+      "1.0.9"
+    ],
+    "59a39265-e522-4685-bb57-09de0d73c7bd": [
+      "1.0.12"
+    ],
+    "terraform": [
+      "1.0.3",
+      "1.0.6",
+      "1.0.7",
+      "1.0.8",
+      "1.0.9",
+      "1.0.12"
+    ],
+    "tylerevert.vsts-release-terraform.vsts-release-terraform.31f040e5-e040-4336-878a-59a493289794": [
+      "1.0.3",
+      "1.0.6",
+      "1.0.7",
+      "1.0.8",
+      "1.0.9"
+    ],
+    "tylerevert.vsts-release-terraform.vsts-release-terraform.59a39265-e522-4685-bb57-09de0d73c7bd": [
+      "1.0.12"
+    ],
+    "tylerevert.vsts-release-terraform.vsts-release-terraform.terraform": [
+      "1.0.3",
+      "1.0.6",
+      "1.0.7",
+      "1.0.8",
+      "1.0.9",
+      "1.0.12"
+    ]
+  },
+  "warnings": []
+}

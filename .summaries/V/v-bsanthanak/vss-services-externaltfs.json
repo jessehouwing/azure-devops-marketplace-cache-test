@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "v-bsanthanak",
+  "extension": "vss-services-externaltfs",
+  "sourceTree": "3d577cdbb1dbe6ba11666ef43eec2075cca6fb41",
+  "tasks": {
+    "159f67e8-20d0-43dc-9825-c23bc3e8b471": [
+      "15.226.0",
+      "15.226.1"
+    ],
+    "23470d39-2b6b-44c3-8907-4f6e2140555e": [
+      "15.226.0",
+      "15.226.1"
+    ],
+    "4fe377bf-82cc-47f7-bb15-375535b4bf53": [
+      "15.226.0",
+      "15.226.1"
+    ],
+    "downloadartifactstfsgit": [
+      "15.226.0",
+      "15.226.1"
+    ],
+    "downloadartifactstfsversioncontrol": [
+      "15.226.0",
+      "15.226.1"
+    ],
+    "downloadexternalbuildartifacts": [
+      "15.226.0",
+      "15.226.1"
+    ],
+    "v-bsanthanak.vss-services-externaltfs.externaltfgit-task.4fe377bf-82cc-47f7-bb15-375535b4bf53": [
+      "15.226.0",
+      "15.226.1"
+    ],
+    "v-bsanthanak.vss-services-externaltfs.externaltfgit-task.downloadartifactstfsgit": [
+      "15.226.0",
+      "15.226.1"
+    ],
+    "v-bsanthanak.vss-services-externaltfs.externaltfsbuild-task.159f67e8-20d0-43dc-9825-c23bc3e8b471": [
+      "15.226.0",
+      "15.226.1"
+    ],
+    "v-bsanthanak.vss-services-externaltfs.externaltfsbuild-task.downloadexternalbuildartifacts": [
+      "15.226.0",
+      "15.226.1"
+    ],
+    "v-bsanthanak.vss-services-externaltfs.externaltfvc-task.23470d39-2b6b-44c3-8907-4f6e2140555e": [
+      "15.226.0",
+      "15.226.1"
+    ],
+    "v-bsanthanak.vss-services-externaltfs.externaltfvc-task.downloadartifactstfsversioncontrol": [
+      "15.226.0",
+      "15.226.1"
+    ]
+  },
+  "warnings": []
+}

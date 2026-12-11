@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "ChinmayaPadhan99",
+  "extension": "cavisson-security-pipeline-test-v2",
+  "sourceTree": "333e9222829088fc492de62c787117cedbc2392a",
+  "tasks": {
+    "23d644c6-254a-44b5-ac6c-a0bca6c7d0e4": [
+      "1.0.0",
+      "1.0.1",
+      "1.0.2"
+    ],
+    "b1e783bb-3a54-4e81-885a-3632a446cf11": [
+      "1.0.0"
+    ],
+    "cavsecuritypipeline": [
+      "1.0.0"
+    ],
+    "cavsecuritypipelinecp99": [
+      "1.0.0",
+      "1.0.1",
+      "1.0.2"
+    ],
+    "chinmayapadhan99.cavisson-security-pipeline-test-v2.cavisson-security-pipeline-task-cp99-v2.23d644c6-254a-44b5-ac6c-a0bca6c7d0e4": [
+      "1.0.0",
+      "1.0.1",
+      "1.0.2"
+    ],
+    "chinmayapadhan99.cavisson-security-pipeline-test-v2.cavisson-security-pipeline-task-cp99-v2.cavsecuritypipelinecp99": [
+      "1.0.0",
+      "1.0.1",
+      "1.0.2"
+    ],
+    "chinmayapadhan99.cavisson-security-pipeline-test-v2.cavisson-security-pipeline-task.b1e783bb-3a54-4e81-885a-3632a446cf11": [
+      "1.0.0"
+    ],
+    "chinmayapadhan99.cavisson-security-pipeline-test-v2.cavisson-security-pipeline-task.cavsecuritypipeline": [
+      "1.0.0"
+    ]
+  },
+  "warnings": []
+}

@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "jonas-s",
+  "extension": "npm-audit",
+  "sourceTree": "62a38907fee43c99f48d6e9ca2a06da6c6cbafb0",
+  "tasks": {
+    "7890f95d-fd3a-4e5e-8a26-58d1bd0d4e0b": [
+      "1.0.0",
+      "1.1.0",
+      "1.2.0",
+      "1.2.1",
+      "1.2.2"
+    ],
+    "jonas-s.npm-audit.npm-audit-build-task.7890f95d-fd3a-4e5e-8a26-58d1bd0d4e0b": [
+      "1.0.0",
+      "1.1.0",
+      "1.2.0",
+      "1.2.1",
+      "1.2.2"
+    ],
+    "jonas-s.npm-audit.npm-audit-build-task.npm-audit": [
+      "1.0.0",
+      "1.1.0",
+      "1.2.0",
+      "1.2.1",
+      "1.2.2"
+    ],
+    "npm-audit": [
+      "1.0.0",
+      "1.1.0",
+      "1.2.0",
+      "1.2.1",
+      "1.2.2"
+    ]
+  },
+  "warnings": []
+}

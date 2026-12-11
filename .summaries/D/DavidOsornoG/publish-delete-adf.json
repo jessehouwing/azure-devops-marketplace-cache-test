@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "DavidOsornoG",
+  "extension": "publish-delete-adf",
+  "sourceTree": "f6879e693ccd5728f2f8af2854cde5fda434828c",
+  "tasks": {
+    "b3e0b588-5beb-4d6d-972b-57bfc4a66ed7": [
+      "0.1.0"
+    ],
+    "davidosornog.publish-delete-adf.custom-build-release-task.b3e0b588-5beb-4d6d-972b-57bfc4a66ed7": [
+      "0.1.0"
+    ],
+    "davidosornog.publish-delete-adf.custom-build-release-task.delete-adf-pipelines-triggers": [
+      "0.1.0"
+    ],
+    "delete-adf-pipelines-triggers": [
+      "0.1.0"
+    ]
+  },
+  "warnings": []
+}

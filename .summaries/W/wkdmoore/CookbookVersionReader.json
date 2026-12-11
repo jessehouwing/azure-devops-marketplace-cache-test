@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "wkdmoore",
+  "extension": "CookbookVersionReader",
+  "sourceTree": "4033f66f584843a928a810d3ed0067f30eb44be3",
+  "tasks": {
+    "9412db6b-db16-4748-a615-3b4c30b340c3": [
+      "1.0.0",
+      "1.0.1"
+    ],
+    "cookbookversionreader": [
+      "1.0.0",
+      "1.0.1"
+    ],
+    "wkdmoore.cookbookversionreader.cookbook-version-reader-build-task.9412db6b-db16-4748-a615-3b4c30b340c3": [
+      "1.0.0",
+      "1.0.1"
+    ],
+    "wkdmoore.cookbookversionreader.cookbook-version-reader-build-task.cookbookversionreader": [
+      "1.0.0",
+      "1.0.1"
+    ]
+  },
+  "warnings": []
+}

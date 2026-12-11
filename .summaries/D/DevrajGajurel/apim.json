@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "DevrajGajurel",
+  "extension": "apim",
+  "sourceTree": "779fad52f2b3eadd89eb2916e7f6c22194ed1be5",
+  "tasks": {
+    "apim": [
+      "1.0.7",
+      "2.3.3",
+      "3.3.1",
+      "4.0.0",
+      "5.0.2"
+    ],
+    "devrajgajurel.apim.apim.apim": [
+      "1.0.7",
+      "2.3.3",
+      "3.3.1",
+      "4.0.0",
+      "5.0.2"
+    ],
+    "devrajgajurel.apim.apim.faa5ba7e-f837-4f46-b31e-f34c117fdd05": [
+      "1.0.7",
+      "2.3.3",
+      "3.3.1",
+      "4.0.0",
+      "5.0.2"
+    ],
+    "faa5ba7e-f837-4f46-b31e-f34c117fdd05": [
+      "1.0.7",
+      "2.3.3",
+      "3.3.1",
+      "4.0.0",
+      "5.0.2"
+    ]
+  },
+  "warnings": []
+}

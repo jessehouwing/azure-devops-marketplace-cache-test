@@ -1,0 +1,86 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "meanin",
+  "extension": "storage-account-managment",
+  "sourceTree": "9bc2f2b59eed37d868a247960053cc9813e2eb0a",
+  "tasks": {
+    "110d73bd-2a62-42bc-9628-5a8bf702295e": [
+      "1.0.0",
+      "1.2.0",
+      "1.2.1"
+    ],
+    "9d34bd56-d7dc-41d6-ab8f-e8d6329793c3": [
+      "1.0.0",
+      "1.1.0",
+      "1.2.0"
+    ],
+    "addconnectionstringtokeyvault": [
+      "1.0.0",
+      "1.1.0",
+      "1.2.0"
+    ],
+    "b5a9ccff-ee91-4ec5-9a04-643257ed01e4": [
+      "1.0.0",
+      "1.2.0"
+    ],
+    "createstorageaccount": [
+      "1.0.0",
+      "1.1.0",
+      "1.2.0"
+    ],
+    "fdc8b8d4-78d6-4330-9299-3385f706a758": [
+      "1.0.0",
+      "1.1.0",
+      "1.2.0"
+    ],
+    "meanin.storage-account-managment.connection-string-to-keyvault-task.addconnectionstringtokeyvault": [
+      "1.0.0",
+      "1.1.0",
+      "1.2.0"
+    ],
+    "meanin.storage-account-managment.connection-string-to-keyvault-task.fdc8b8d4-78d6-4330-9299-3385f706a758": [
+      "1.0.0",
+      "1.1.0",
+      "1.2.0"
+    ],
+    "meanin.storage-account-managment.create-storage-account-task.9d34bd56-d7dc-41d6-ab8f-e8d6329793c3": [
+      "1.0.0",
+      "1.1.0",
+      "1.2.0"
+    ],
+    "meanin.storage-account-managment.create-storage-account-task.createstorageaccount": [
+      "1.0.0",
+      "1.1.0",
+      "1.2.0"
+    ],
+    "meanin.storage-account-managment.override-json.b5a9ccff-ee91-4ec5-9a04-643257ed01e4": [
+      "1.0.0",
+      "1.2.0"
+    ],
+    "meanin.storage-account-managment.override-json.overridejson": [
+      "1.0.0",
+      "1.2.0"
+    ],
+    "meanin.storage-account-managment.seed-table-storage.110d73bd-2a62-42bc-9628-5a8bf702295e": [
+      "1.0.0",
+      "1.2.0",
+      "1.2.1"
+    ],
+    "meanin.storage-account-managment.seed-table-storage.seedtablestorage": [
+      "1.0.0",
+      "1.2.0",
+      "1.2.1"
+    ],
+    "overridejson": [
+      "1.0.0",
+      "1.2.0"
+    ],
+    "seedtablestorage": [
+      "1.0.0",
+      "1.2.0",
+      "1.2.1"
+    ]
+  },
+  "warnings": []
+}

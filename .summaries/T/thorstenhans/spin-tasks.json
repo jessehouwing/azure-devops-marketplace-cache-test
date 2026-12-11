@@ -1,0 +1,70 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "thorstenhans",
+  "extension": "spin-tasks",
+  "sourceTree": "f078444d97e7555639d3d8d08f0a63073ceabfed",
+  "tasks": {
+    "433a54d6-3de1-4a63-986a-e9cd46174238": [
+      "1.0.1"
+    ],
+    "c78ca065-2590-4afc-bb71-d7d4bcc197fe": [
+      "1.0.1"
+    ],
+    "d94e2293-497b-447d-9baa-fd794a4d1778": [
+      "1.0.1"
+    ],
+    "dd9f11ac-c608-4abb-89e3-dc70305d1a46": [
+      "1.0.2"
+    ],
+    "ef6d3934-d3c6-4ec4-b356-fce5cb03d790": [
+      "1.1.1"
+    ],
+    "spin-build": [
+      "1.0.1"
+    ],
+    "spin-command": [
+      "1.0.1"
+    ],
+    "spin-install-plugin": [
+      "1.0.1"
+    ],
+    "spin-tool": [
+      "1.1.1"
+    ],
+    "spin-version": [
+      "1.0.2"
+    ],
+    "thorstenhans.spin-tasks.spin-build.433a54d6-3de1-4a63-986a-e9cd46174238": [
+      "1.0.1"
+    ],
+    "thorstenhans.spin-tasks.spin-build.spin-build": [
+      "1.0.1"
+    ],
+    "thorstenhans.spin-tasks.spin-command.c78ca065-2590-4afc-bb71-d7d4bcc197fe": [
+      "1.0.1"
+    ],
+    "thorstenhans.spin-tasks.spin-command.spin-command": [
+      "1.0.1"
+    ],
+    "thorstenhans.spin-tasks.spin-install-plugin.d94e2293-497b-447d-9baa-fd794a4d1778": [
+      "1.0.1"
+    ],
+    "thorstenhans.spin-tasks.spin-install-plugin.spin-install-plugin": [
+      "1.0.1"
+    ],
+    "thorstenhans.spin-tasks.spin-tool.ef6d3934-d3c6-4ec4-b356-fce5cb03d790": [
+      "1.1.1"
+    ],
+    "thorstenhans.spin-tasks.spin-tool.spin-tool": [
+      "1.1.1"
+    ],
+    "thorstenhans.spin-tasks.spin-version.dd9f11ac-c608-4abb-89e3-dc70305d1a46": [
+      "1.0.2"
+    ],
+    "thorstenhans.spin-tasks.spin-version.spin-version": [
+      "1.0.2"
+    ]
+  },
+  "warnings": []
+}

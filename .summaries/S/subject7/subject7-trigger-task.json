@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "subject7",
+  "extension": "subject7-trigger-task",
+  "sourceTree": "e8253de9c07b32075a6e78a67998577d6a6739da",
+  "tasks": {
+    "f1522840-c3e4-4266-89f2-740b761ef7e0": [
+      "0.2.0",
+      "1.0.0",
+      "1.0.1",
+      "1.0.2",
+      "1.1.0",
+      "1.2.1"
+    ],
+    "subject7-trigger": [
+      "0.2.0",
+      "1.0.0",
+      "1.0.1",
+      "1.0.2",
+      "1.1.0",
+      "1.2.1"
+    ],
+    "subject7.subject7-trigger-task.custom-build-release-task.f1522840-c3e4-4266-89f2-740b761ef7e0": [
+      "0.2.0",
+      "1.0.0",
+      "1.0.1",
+      "1.0.2",
+      "1.1.0",
+      "1.2.1"
+    ],
+    "subject7.subject7-trigger-task.custom-build-release-task.subject7-trigger": [
+      "0.2.0",
+      "1.0.0",
+      "1.0.1",
+      "1.0.2",
+      "1.1.0",
+      "1.2.1"
+    ]
+  },
+  "warnings": []
+}

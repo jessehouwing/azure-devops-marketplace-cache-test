@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "TotalALM",
+  "extension": "totalalm-7zip",
+  "sourceTree": "5db8c5c60e7515614cbe0a5c9aaf5578a4320a35",
+  "tasks": {
+    "650f1ab8-d1d0-4508-8e05-7527d345a46e": [
+      "1.4.3",
+      "1.4.4"
+    ],
+    "7z": [
+      "1.4.3",
+      "1.4.4"
+    ],
+    "7zextract": [
+      "1.0.2"
+    ],
+    "b58262a2-2f04-4d7a-a9f7-a33f38dac76c": [
+      "1.0.2"
+    ],
+    "totalalm.totalalm-7zip.7zarchive-build-task.650f1ab8-d1d0-4508-8e05-7527d345a46e": [
+      "1.4.3",
+      "1.4.4"
+    ],
+    "totalalm.totalalm-7zip.7zarchive-build-task.7z": [
+      "1.4.3",
+      "1.4.4"
+    ],
+    "totalalm.totalalm-7zip.7zextract-build-task.7zextract": [
+      "1.0.2"
+    ],
+    "totalalm.totalalm-7zip.7zextract-build-task.b58262a2-2f04-4d7a-a9f7-a33f38dac76c": [
+      "1.0.2"
+    ]
+  },
+  "warnings": []
+}

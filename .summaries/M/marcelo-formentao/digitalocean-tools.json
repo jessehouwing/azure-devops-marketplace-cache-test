@@ -1,0 +1,149 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "marcelo-formentao",
+  "extension": "digitalocean-tools",
+  "sourceTree": "be4be3fbbf0bf9a5dac8532d3e9959ccaba938bd",
+  "tasks": {
+    "13835508-44e9-4dfc-9323-4f8edf89c857": [
+      "1.0.0",
+      "2.0.0",
+      "2.0.1",
+      "3.0.0"
+    ],
+    "1c33b552-39e4-4d45-8c4e-ea4f7ef7c9da": [
+      "0.1.0",
+      "0.1.1999",
+      "0.2.0",
+      "1.0.0",
+      "2.0.0",
+      "2.0.1",
+      "3.0.0"
+    ],
+    "3920b643-85fc-4448-9758-3dcd5b4a703b": [
+      "0.1.0",
+      "0.1.1999",
+      "0.2.0",
+      "1.0.0",
+      "2.0.0",
+      "2.0.1",
+      "3.0.0"
+    ],
+    "dd23b25a-4f73-44e8-930b-070cebab19b5": [
+      "2.0.0",
+      "2.0.1",
+      "3.0.0"
+    ],
+    "digitalocean": [
+      "0.1.0",
+      "0.1.1999",
+      "0.2.0",
+      "1.0.0"
+    ],
+    "digitaloceandoctl": [
+      "2.0.0",
+      "2.0.1",
+      "3.0.0"
+    ],
+    "digitaloceandoctlinstaller": [
+      "2.0.0",
+      "2.0.1",
+      "3.0.0"
+    ],
+    "digitaloceanspacesdelete": [
+      "2.0.0",
+      "2.0.1",
+      "3.0.0"
+    ],
+    "digitaloceanspacesdownload": [
+      "2.0.0",
+      "2.0.1",
+      "3.0.0"
+    ],
+    "digitaloceanspacesupload": [
+      "2.0.0",
+      "2.0.1",
+      "3.0.0"
+    ],
+    "e73f937c-f445-43c6-b92e-9ca10d4c94ca": [
+      "2.0.0",
+      "2.0.1",
+      "3.0.0"
+    ],
+    "marcelo-formentao.digitalocean-tools.digital-ocean-doctl-installer-task.digitaloceandoctlinstaller": [
+      "2.0.0",
+      "2.0.1",
+      "3.0.0"
+    ],
+    "marcelo-formentao.digitalocean-tools.digital-ocean-doctl-installer-task.e73f937c-f445-43c6-b92e-9ca10d4c94ca": [
+      "2.0.0",
+      "2.0.1",
+      "3.0.0"
+    ],
+    "marcelo-formentao.digitalocean-tools.digital-ocean-doctl-task.dd23b25a-4f73-44e8-930b-070cebab19b5": [
+      "2.0.0",
+      "2.0.1",
+      "3.0.0"
+    ],
+    "marcelo-formentao.digitalocean-tools.digital-ocean-doctl-task.digitaloceandoctl": [
+      "2.0.0",
+      "2.0.1",
+      "3.0.0"
+    ],
+    "marcelo-formentao.digitalocean-tools.digital-ocean-spaces-delete-task.3920b643-85fc-4448-9758-3dcd5b4a703b": [
+      "0.1.0",
+      "0.1.1999",
+      "0.2.0",
+      "1.0.0",
+      "2.0.0",
+      "2.0.1",
+      "3.0.0"
+    ],
+    "marcelo-formentao.digitalocean-tools.digital-ocean-spaces-delete-task.digitalocean": [
+      "0.1.0",
+      "0.1.1999",
+      "0.2.0",
+      "1.0.0"
+    ],
+    "marcelo-formentao.digitalocean-tools.digital-ocean-spaces-delete-task.digitaloceanspacesdelete": [
+      "2.0.0",
+      "2.0.1",
+      "3.0.0"
+    ],
+    "marcelo-formentao.digitalocean-tools.digital-ocean-spaces-download-task.13835508-44e9-4dfc-9323-4f8edf89c857": [
+      "1.0.0",
+      "2.0.0",
+      "2.0.1",
+      "3.0.0"
+    ],
+    "marcelo-formentao.digitalocean-tools.digital-ocean-spaces-download-task.digitalocean": [
+      "1.0.0"
+    ],
+    "marcelo-formentao.digitalocean-tools.digital-ocean-spaces-download-task.digitaloceanspacesdownload": [
+      "2.0.0",
+      "2.0.1",
+      "3.0.0"
+    ],
+    "marcelo-formentao.digitalocean-tools.digital-ocean-spaces-upload-task.1c33b552-39e4-4d45-8c4e-ea4f7ef7c9da": [
+      "0.1.0",
+      "0.1.1999",
+      "0.2.0",
+      "1.0.0",
+      "2.0.0",
+      "2.0.1",
+      "3.0.0"
+    ],
+    "marcelo-formentao.digitalocean-tools.digital-ocean-spaces-upload-task.digitalocean": [
+      "0.1.0",
+      "0.1.1999",
+      "0.2.0",
+      "1.0.0"
+    ],
+    "marcelo-formentao.digitalocean-tools.digital-ocean-spaces-upload-task.digitaloceanspacesupload": [
+      "2.0.0",
+      "2.0.1",
+      "3.0.0"
+    ]
+  },
+  "warnings": []
+}

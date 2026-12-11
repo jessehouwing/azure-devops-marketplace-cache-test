@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "solucionespsg",
+  "extension": "ShowAllEnvironmentVariables",
+  "sourceTree": "39c5b3838e03e5b0d0a90767cf78e9501a4ae2aa",
+  "tasks": {
+    "5f0427b3-e660-4f4d-9a93-60dd13f40029": [
+      "0.0.1",
+      "0.0.2",
+      "0.0.3",
+      "0.0.4",
+      "0.0.5",
+      "0.0.6",
+      "0.0.7",
+      "0.0.8",
+      "0.0.9"
+    ],
+    "showallenvironmentvariables": [
+      "0.0.1",
+      "0.0.2",
+      "0.0.3",
+      "0.0.4",
+      "0.0.5",
+      "0.0.6",
+      "0.0.7",
+      "0.0.8",
+      "0.0.9"
+    ],
+    "solucionespsg.showallenvironmentvariables.psg.showallenvironmentvariables.5f0427b3-e660-4f4d-9a93-60dd13f40029": [
+      "0.0.1",
+      "0.0.2",
+      "0.0.3",
+      "0.0.4",
+      "0.0.5",
+      "0.0.6",
+      "0.0.7",
+      "0.0.8",
+      "0.0.9"
+    ],
+    "solucionespsg.showallenvironmentvariables.psg.showallenvironmentvariables.showallenvironmentvariables": [
+      "0.0.1",
+      "0.0.2",
+      "0.0.3",
+      "0.0.4",
+      "0.0.5",
+      "0.0.6",
+      "0.0.7",
+      "0.0.8",
+      "0.0.9"
+    ]
+  },
+  "warnings": []
+}

@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "aswinth",
+  "extension": "replace-env-extension",
+  "sourceTree": "0d99a86a9dfefa7d96615c0051ae69d189b0e4e1",
+  "tasks": {
+    "aswinth.replace-env-extension.replace_env.fa5cc7dc-be81-444b-a943-d59a1c08e6ad": [
+      "1.0.0",
+      "1.1.0"
+    ],
+    "aswinth.replace-env-extension.replace_env.replace-env": [
+      "1.0.0",
+      "1.1.0"
+    ],
+    "fa5cc7dc-be81-444b-a943-d59a1c08e6ad": [
+      "1.0.0",
+      "1.1.0"
+    ],
+    "replace-env": [
+      "1.0.0",
+      "1.1.0"
+    ]
+  },
+  "warnings": []
+}

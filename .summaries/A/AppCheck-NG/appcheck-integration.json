@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "AppCheck-NG",
+  "extension": "appcheck-integration",
+  "sourceTree": "8e1753ee202e97617719e37ad58aa38f38b0ed5a",
+  "tasks": {
+    "3c24074c-5065-4931-87e8-820be32d8a0a": [
+      "0.1.0"
+    ],
+    "appcheck-ng.appcheck-integration.check-pipeline-scan-status.appcheckcheckscanstatus": [
+      "0.1.0"
+    ],
+    "appcheck-ng.appcheck-integration.check-pipeline-scan-status.e96fd8a2-8a8e-4ff3-9d3e-1685f2d0abee": [
+      "0.1.0"
+    ],
+    "appcheck-ng.appcheck-integration.display-run-vulns.3c24074c-5065-4931-87e8-820be32d8a0a": [
+      "0.1.0"
+    ],
+    "appcheck-ng.appcheck-integration.display-run-vulns.displayappcheckvulns": [
+      "0.1.0"
+    ],
+    "appcheck-ng.appcheck-integration.start-pipeline-scan.appcheckstartscan": [
+      "0.1.0"
+    ],
+    "appcheck-ng.appcheck-integration.start-pipeline-scan.f7f46a95-255e-4f22-b71b-664dafa435a8": [
+      "0.1.0"
+    ],
+    "appcheckcheckscanstatus": [
+      "0.1.0"
+    ],
+    "appcheckstartscan": [
+      "0.1.0"
+    ],
+    "displayappcheckvulns": [
+      "0.1.0"
+    ],
+    "e96fd8a2-8a8e-4ff3-9d3e-1685f2d0abee": [
+      "0.1.0"
+    ],
+    "f7f46a95-255e-4f22-b71b-664dafa435a8": [
+      "0.1.0"
+    ]
+  },
+  "warnings": []
+}

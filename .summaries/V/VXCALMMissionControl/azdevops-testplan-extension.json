@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "VXCALMMissionControl",
+  "extension": "azdevops-testplan-extension",
+  "sourceTree": "7de03df9f60e5c2188f5da484167c8f51b720feb",
+  "tasks": {
+    "9f8d55a9-9f5e-4e77-a924-2a48c17b65d7": [
+      "1.0.0"
+    ],
+    "d2a5b75c-8920-4763-b5b2-d48b62029d7b": [
+      "0.8.0"
+    ],
+    "publishtestplanresults": [
+      "0.8.0",
+      "1.0.0"
+    ],
+    "vxcalmmissioncontrol.azdevops-testplan-extension.publishtestplanresults.9f8d55a9-9f5e-4e77-a924-2a48c17b65d7": [
+      "1.0.0"
+    ],
+    "vxcalmmissioncontrol.azdevops-testplan-extension.publishtestplanresults.d2a5b75c-8920-4763-b5b2-d48b62029d7b": [
+      "0.8.0"
+    ],
+    "vxcalmmissioncontrol.azdevops-testplan-extension.publishtestplanresults.publishtestplanresults": [
+      "0.8.0",
+      "1.0.0"
+    ]
+  },
+  "warnings": []
+}

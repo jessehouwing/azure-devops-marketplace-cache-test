@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "AdnanSamuel",
+  "extension": "crm-powercrm-fetchxml-builder-data",
+  "sourceTree": "c1aabd8f1d425f0f01731c0a2561c9bc7b08c41d",
+  "tasks": {
+    "1410d014-3cf1-4210-9f37-499c93af86cf": [
+      "1.0.3",
+      "1.0.4"
+    ],
+    "371728ed-32fa-44a1-916c-6032a2a43452": [
+      "1.1.1",
+      "1.1.2"
+    ],
+    "3802fecc-9613-4136-9c84-216279e34cb4": [
+      "1.0.2",
+      "1.0.3"
+    ],
+    "adnansamuel.crm-powercrm-fetchxml-builder-data.power-crm-tools-fetchxml-builder-view-data.371728ed-32fa-44a1-916c-6032a2a43452": [
+      "1.1.1",
+      "1.1.2"
+    ],
+    "adnansamuel.crm-powercrm-fetchxml-builder-data.power-crm-tools-fetchxml-builder-view-data.power-crm-tools-fetchxml-builder-view-data": [
+      "1.1.1",
+      "1.1.2"
+    ],
+    "adnansamuel.crm-powercrm-fetchxml-builder-data.power-crm-tools-fetchxml-upsert-data.1410d014-3cf1-4210-9f37-499c93af86cf": [
+      "1.0.3",
+      "1.0.4"
+    ],
+    "adnansamuel.crm-powercrm-fetchxml-builder-data.power-crm-tools-fetchxml-upsert-data.power-crm-tools-fetchxml-upsert-data": [
+      "1.0.3",
+      "1.0.4"
+    ],
+    "adnansamuel.crm-powercrm-fetchxml-builder-data.power-crm-tools-webapi-installer-upsert--view-data.3802fecc-9613-4136-9c84-216279e34cb4": [
+      "1.0.2",
+      "1.0.3"
+    ],
+    "adnansamuel.crm-powercrm-fetchxml-builder-data.power-crm-tools-webapi-installer-upsert--view-data.power-crm-tools-webapi-installer-upsert-data": [
+      "1.0.2",
+      "1.0.3"
+    ],
+    "power-crm-tools-fetchxml-builder-view-data": [
+      "1.1.1",
+      "1.1.2"
+    ],
+    "power-crm-tools-fetchxml-upsert-data": [
+      "1.0.3",
+      "1.0.4"
+    ],
+    "power-crm-tools-webapi-installer-upsert-data": [
+      "1.0.2",
+      "1.0.3"
+    ]
+  },
+  "warnings": []
+}

@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "HCLTechnologies",
+  "extension": "build-release-task-hcl-devopstest",
+  "sourceTree": "0f33c739c4495db320de2b83e8649ae8887c6f2f",
+  "tasks": {
+    "3ecf29d3-d919-4afc-862d-d5caefb69dd8": [
+      "3.0.0"
+    ],
+    "4c7d0c1a-19fc-4889-9d6d-9aa65433ffcf": [
+      "3.0.0"
+    ],
+    "e1939cbb-8237-4586-a305-bde6f8bc7e27": [
+      "3.0.0"
+    ],
+    "e371e8af-ed40-474a-8e57-e8a50dac965d": [
+      "3.0.0"
+    ],
+    "hclonetestapitask": [
+      "3.0.0"
+    ],
+    "hclonetestperformancetask": [
+      "3.0.0"
+    ],
+    "hclonetestuitask": [
+      "3.0.0"
+    ],
+    "hcltechnologies.build-release-task-hcl-devopstest.dtapi.e1939cbb-8237-4586-a305-bde6f8bc7e27": [
+      "3.0.0"
+    ],
+    "hcltechnologies.build-release-task-hcl-devopstest.dtapi.hclonetestapitask": [
+      "3.0.0"
+    ],
+    "hcltechnologies.build-release-task-hcl-devopstest.dthub.4c7d0c1a-19fc-4889-9d6d-9aa65433ffcf": [
+      "3.0.0"
+    ],
+    "hcltechnologies.build-release-task-hcl-devopstest.dthub.otstask": [
+      "3.0.0"
+    ],
+    "hcltechnologies.build-release-task-hcl-devopstest.dtperf.e371e8af-ed40-474a-8e57-e8a50dac965d": [
+      "3.0.0"
+    ],
+    "hcltechnologies.build-release-task-hcl-devopstest.dtperf.hclonetestperformancetask": [
+      "3.0.0"
+    ],
+    "hcltechnologies.build-release-task-hcl-devopstest.dtui.3ecf29d3-d919-4afc-862d-d5caefb69dd8": [
+      "3.0.0"
+    ],
+    "hcltechnologies.build-release-task-hcl-devopstest.dtui.hclonetestuitask": [
+      "3.0.0"
+    ],
+    "otstask": [
+      "3.0.0"
+    ]
+  },
+  "warnings": []
+}

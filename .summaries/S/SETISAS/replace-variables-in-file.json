@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "SETISAS",
+  "extension": "replace-variables-in-file",
+  "sourceTree": "6b5fa9ec1b12f09fdcd419bcc9f276ff340bb9f3",
+  "tasks": {
+    "498f07a9-f778-4edb-b197-432b7cbd2e8c": [
+      "1.0.0",
+      "1.0.1",
+      "1.1.0"
+    ],
+    "replace-variables-in-file": [
+      "1.0.0",
+      "1.0.1",
+      "1.1.0"
+    ],
+    "setisas.replace-variables-in-file.custom-build-release-task.498f07a9-f778-4edb-b197-432b7cbd2e8c": [
+      "1.0.0",
+      "1.0.1",
+      "1.1.0"
+    ],
+    "setisas.replace-variables-in-file.custom-build-release-task.replace-variables-in-file": [
+      "1.0.0",
+      "1.0.1",
+      "1.1.0"
+    ]
+  },
+  "warnings": []
+}

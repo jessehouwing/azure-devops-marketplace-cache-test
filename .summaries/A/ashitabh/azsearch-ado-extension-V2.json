@@ -1,0 +1,104 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "ashitabh",
+  "extension": "azsearch-ado-extension-V2",
+  "sourceTree": "d6365e1374720b13b60b5bdc1071c7a49af798ad",
+  "tasks": {
+    "4094078f-748d-4440-a15b-5b961f7c9632": [
+      "1.0.3",
+      "2.0.3",
+      "3.0.1",
+      "4.0.1"
+    ],
+    "64edebe0-267b-484c-891d-1d4256050733": [
+      "1.0.3",
+      "2.0.3"
+    ],
+    "79a61bea-f46f-4694-aab8-08ce39162f34": [
+      "1.0.3",
+      "2.0.3"
+    ],
+    "a7773296-2290-4fd7-9de1-c8da4e853d30": [
+      "1.0.3",
+      "2.0.3"
+    ],
+    "ashitabh.azsearch-ado-extension-v2.azsearch-doc-operation-task-v2.79a61bea-f46f-4694-aab8-08ce39162f34": [
+      "1.0.3",
+      "2.0.3"
+    ],
+    "ashitabh.azsearch-ado-extension-v2.azsearch-doc-operation-task-v2.azuresearchdocumentoperation-v2": [
+      "1.0.3",
+      "2.0.3"
+    ],
+    "ashitabh.azsearch-ado-extension-v2.azsearch-index-operation-task-v2.64edebe0-267b-484c-891d-1d4256050733": [
+      "1.0.3",
+      "2.0.3"
+    ],
+    "ashitabh.azsearch-ado-extension-v2.azsearch-index-operation-task-v2.azuresearchindexoperation-v2": [
+      "1.0.3",
+      "2.0.3"
+    ],
+    "ashitabh.azsearch-ado-extension-v2.azsearch-indexer-operation-task-v2.a7773296-2290-4fd7-9de1-c8da4e853d30": [
+      "1.0.3",
+      "2.0.3"
+    ],
+    "ashitabh.azsearch-ado-extension-v2.azsearch-indexer-operation-task-v2.azuresearchindexeroperation-v2": [
+      "1.0.3",
+      "2.0.3"
+    ],
+    "ashitabh.azsearch-ado-extension-v2.azsearch-skillset-operation-task-v2.4094078f-748d-4440-a15b-5b961f7c9632": [
+      "1.0.3",
+      "2.0.3",
+      "3.0.1",
+      "4.0.1"
+    ],
+    "ashitabh.azsearch-ado-extension-v2.azsearch-skillset-operation-task-v2.azuresearchskillsetoperation": [
+      "1.0.3"
+    ],
+    "ashitabh.azsearch-ado-extension-v2.azsearch-skillset-operation-task-v2.azuresearchskillsetoperation-v2": [
+      "1.0.3",
+      "2.0.3",
+      "3.0.1",
+      "4.0.1"
+    ],
+    "ashitabh.azsearch-ado-extension-v2.azsearch-synonym-operation-task-v2.azuresearchsynonymmapoperation-v2": [
+      "1.0.3",
+      "2.0.3"
+    ],
+    "ashitabh.azsearch-ado-extension-v2.azsearch-synonym-operation-task-v2.f702cbfe-5cee-4adc-9a79-cfb9b0679231": [
+      "1.0.3",
+      "2.0.3"
+    ],
+    "azuresearchdocumentoperation-v2": [
+      "1.0.3",
+      "2.0.3"
+    ],
+    "azuresearchindexeroperation-v2": [
+      "1.0.3",
+      "2.0.3"
+    ],
+    "azuresearchindexoperation-v2": [
+      "1.0.3",
+      "2.0.3"
+    ],
+    "azuresearchskillsetoperation": [
+      "1.0.3"
+    ],
+    "azuresearchskillsetoperation-v2": [
+      "1.0.3",
+      "2.0.3",
+      "3.0.1",
+      "4.0.1"
+    ],
+    "azuresearchsynonymmapoperation-v2": [
+      "1.0.3",
+      "2.0.3"
+    ],
+    "f702cbfe-5cee-4adc-9a79-cfb9b0679231": [
+      "1.0.3",
+      "2.0.3"
+    ]
+  },
+  "warnings": []
+}

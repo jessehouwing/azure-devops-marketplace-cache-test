@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "PRASENJITKUMARPAUL",
+  "extension": "APICallExtension",
+  "sourceTree": "e182c09f1d8e9d21cdf2449dc9e547155e58c82f",
+  "tasks": {
+    "apicalltask": [
+      "1.0.3",
+      "1.0.4",
+      "1.0.5",
+      "1.0.6",
+      "1.0.7",
+      "1.0.8",
+      "1.0.9"
+    ],
+    "f181fab3-e4a9-4f75-9c59-610e1774ee3d": [
+      "1.0.3",
+      "1.0.4",
+      "1.0.5",
+      "1.0.6",
+      "1.0.7",
+      "1.0.8",
+      "1.0.9"
+    ],
+    "prasenjitkumarpaul.apicallextension.custom-build-release-task.apicalltask": [
+      "1.0.3",
+      "1.0.4",
+      "1.0.5",
+      "1.0.6",
+      "1.0.7",
+      "1.0.8",
+      "1.0.9"
+    ],
+    "prasenjitkumarpaul.apicallextension.custom-build-release-task.f181fab3-e4a9-4f75-9c59-610e1774ee3d": [
+      "1.0.3",
+      "1.0.4",
+      "1.0.5",
+      "1.0.6",
+      "1.0.7",
+      "1.0.8",
+      "1.0.9"
+    ]
+  },
+  "warnings": []
+}

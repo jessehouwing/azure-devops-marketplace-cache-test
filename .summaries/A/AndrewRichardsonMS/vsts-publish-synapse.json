@@ -1,0 +1,122 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "AndrewRichardsonMS",
+  "extension": "vsts-publish-synapse",
+  "sourceTree": "4c432171c2a95f5636c29e42bd39931a91af1c8a",
+  "tasks": {
+    "andrewrichardsonms.vsts-publish-synapse.deploy-artifacts.bf3b9233-0a55-4611-95ce-771ccc2c2cf0": [
+      "1.0.0",
+      "1.1.0",
+      "1.2.0",
+      "1.2.1",
+      "1.3.0",
+      "1.3.1",
+      "1.4.0",
+      "1.4.1",
+      "1.5.0",
+      "1.5.1",
+      "1.6.4",
+      "1.6.5"
+    ],
+    "andrewrichardsonms.vsts-publish-synapse.deploy-artifacts.deploy-artifacts": [
+      "1.0.0"
+    ],
+    "andrewrichardsonms.vsts-publish-synapse.deploy-artifacts.deploy-synapse-json": [
+      "1.0.0",
+      "1.1.0",
+      "1.2.0",
+      "1.2.1",
+      "1.3.0",
+      "1.3.1",
+      "1.4.0",
+      "1.4.1",
+      "1.5.0",
+      "1.5.1",
+      "1.6.4",
+      "1.6.5"
+    ],
+    "andrewrichardsonms.vsts-publish-synapse.deploy-synapse.cd2fb168-80b3-462a-808e-da9d7cc3924c": [
+      "0.1.0"
+    ],
+    "andrewrichardsonms.vsts-publish-synapse.deploy-synapse.deploy-synapse-json": [
+      "0.1.0"
+    ],
+    "andrewrichardsonms.vsts-publish-synapse.toggle-triggers.azure-synapse-toggle-triggers-json": [
+      "1.0.0",
+      "1.0.1",
+      "1.0.2",
+      "1.0.3",
+      "1.1.0",
+      "1.1.1",
+      "1.1.6",
+      "1.1.7"
+    ],
+    "andrewrichardsonms.vsts-publish-synapse.toggle-triggers.ca5d1b06-3bab-452d-9db0-7128760aa44b": [
+      "1.0.0",
+      "1.0.1",
+      "1.0.2",
+      "1.0.3",
+      "1.1.0",
+      "1.1.1",
+      "1.1.6",
+      "1.1.7"
+    ],
+    "azure-synapse-toggle-triggers-json": [
+      "1.0.0",
+      "1.0.1",
+      "1.0.2",
+      "1.0.3",
+      "1.1.0",
+      "1.1.1",
+      "1.1.6",
+      "1.1.7"
+    ],
+    "bf3b9233-0a55-4611-95ce-771ccc2c2cf0": [
+      "1.0.0",
+      "1.1.0",
+      "1.2.0",
+      "1.2.1",
+      "1.3.0",
+      "1.3.1",
+      "1.4.0",
+      "1.4.1",
+      "1.5.0",
+      "1.5.1",
+      "1.6.4",
+      "1.6.5"
+    ],
+    "ca5d1b06-3bab-452d-9db0-7128760aa44b": [
+      "1.0.0",
+      "1.0.1",
+      "1.0.2",
+      "1.0.3",
+      "1.1.0",
+      "1.1.1",
+      "1.1.6",
+      "1.1.7"
+    ],
+    "cd2fb168-80b3-462a-808e-da9d7cc3924c": [
+      "0.1.0"
+    ],
+    "deploy-artifacts": [
+      "1.0.0"
+    ],
+    "deploy-synapse-json": [
+      "0.1.0",
+      "1.0.0",
+      "1.1.0",
+      "1.2.0",
+      "1.2.1",
+      "1.3.0",
+      "1.3.1",
+      "1.4.0",
+      "1.4.1",
+      "1.5.0",
+      "1.5.1",
+      "1.6.4",
+      "1.6.5"
+    ]
+  },
+  "warnings": []
+}

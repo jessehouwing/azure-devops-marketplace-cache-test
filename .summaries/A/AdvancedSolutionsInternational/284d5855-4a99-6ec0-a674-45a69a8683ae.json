@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "AdvancedSolutionsInternational",
+  "extension": "284d5855-4a99-6ec0-a674-45a69a8683ae",
+  "sourceTree": "bc178682625d5e6cc26fe0b6b6f85bf8f2a48dd0",
+  "tasks": {
+    "60f0817a-2857-4b90-92fd-1a9dcc92ce86": [
+      "1.0.0",
+      "1.0.2"
+    ],
+    "advancedsolutionsinternational.284d5855-4a99-6ec0-a674-45a69a8683ae.custom-build-release-task.60f0817a-2857-4b90-92fd-1a9dcc92ce86": [
+      "1.0.0",
+      "1.0.2"
+    ],
+    "advancedsolutionsinternational.284d5855-4a99-6ec0-a674-45a69a8683ae.custom-build-release-task.openaicodereview": [
+      "1.0.0",
+      "1.0.2"
+    ],
+    "openaicodereview": [
+      "1.0.0",
+      "1.0.2"
+    ]
+  },
+  "warnings": []
+}

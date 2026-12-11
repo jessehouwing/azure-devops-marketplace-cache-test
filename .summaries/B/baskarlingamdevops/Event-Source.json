@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "baskarlingamdevops",
+  "extension": "Event-Source",
+  "sourceTree": "6b88c31dd7ab2ee1421a850dbf60ba9bb29b0a5f",
+  "tasks": {
+    "baskarlingamdevops.event-source.manage event log sources.c6e03830-0f0f-4a14-a8e1-bf346ed737e4": [
+      "1.0.10",
+      "1.0.11",
+      "1.0.12",
+      "1.0.13",
+      "1.0.14"
+    ],
+    "baskarlingamdevops.event-source.manage event log sources.eventlogsource": [
+      "1.0.10",
+      "1.0.11",
+      "1.0.12",
+      "1.0.13",
+      "1.0.14"
+    ],
+    "c6e03830-0f0f-4a14-a8e1-bf346ed737e4": [
+      "1.0.10",
+      "1.0.11",
+      "1.0.12",
+      "1.0.13",
+      "1.0.14"
+    ],
+    "eventlogsource": [
+      "1.0.10",
+      "1.0.11",
+      "1.0.12",
+      "1.0.13",
+      "1.0.14"
+    ]
+  },
+  "warnings": []
+}

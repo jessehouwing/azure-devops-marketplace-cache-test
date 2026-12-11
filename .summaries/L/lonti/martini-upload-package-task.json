@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "lonti",
+  "extension": "martini-upload-package-task",
+  "sourceTree": "e15471f025b6e4e6574f15c00ab0b387da744f7c",
+  "tasks": {
+    "18f9b72e-cc07-42d3-b654-16e55609e35b": [
+      "1.1.2",
+      "1.2.0",
+      "1.2.1",
+      "1.2.2",
+      "1.2.3",
+      "1.2.4",
+      "2.0.0"
+    ],
+    "f5c6a7b0-dfc5-4ec4-b0b3-2cf83c87ad3e": [
+      "2.0.1"
+    ],
+    "lonti.martini-upload-package-task.custom-martini-upload-package-task.18f9b72e-cc07-42d3-b654-16e55609e35b": [
+      "1.1.2",
+      "1.2.0",
+      "1.2.1",
+      "1.2.2",
+      "1.2.3",
+      "1.2.4",
+      "2.0.0"
+    ],
+    "lonti.martini-upload-package-task.custom-martini-upload-package-task.f5c6a7b0-dfc5-4ec4-b0b3-2cf83c87ad3e": [
+      "2.0.1"
+    ],
+    "lonti.martini-upload-package-task.custom-martini-upload-package-task.martiniuploadpackagetask": [
+      "1.1.2",
+      "1.2.0",
+      "1.2.1",
+      "1.2.2",
+      "1.2.3",
+      "1.2.4",
+      "2.0.0",
+      "2.0.1"
+    ],
+    "martiniuploadpackagetask": [
+      "1.1.2",
+      "1.2.0",
+      "1.2.1",
+      "1.2.2",
+      "1.2.3",
+      "1.2.4",
+      "2.0.0",
+      "2.0.1"
+    ]
+  },
+  "warnings": []
+}

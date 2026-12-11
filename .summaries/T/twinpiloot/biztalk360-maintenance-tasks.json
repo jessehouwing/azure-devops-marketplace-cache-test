@@ -1,0 +1,142 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "twinpiloot",
+  "extension": "biztalk360-maintenance-tasks",
+  "sourceTree": "8562e8fa85755d0b6b1ab672701995c9e87a9a5d",
+  "tasks": {
+    "2a3c83f6-95f0-4ae0-a7f9-15c4c551fc60": [
+      "1.0.0",
+      "1.0.1"
+    ],
+    "690b8a22-cea9-4b9d-ba27-c021b1dd229d": [
+      "0.1.0",
+      "0.1.1",
+      "1.0.0",
+      "1.0.1",
+      "1.0.2",
+      "2.0.0",
+      "2.0.1",
+      "2.0.2",
+      "2.0.3",
+      "2.0.4",
+      "2.0.5"
+    ],
+    "6bfcb1cd-a7fe-46e6-abdb-e60c1cbd6906": [
+      "0.1.0",
+      "0.1.1",
+      "1.0.0",
+      "1.0.1",
+      "1.0.2",
+      "1.0.3",
+      "1.0.4",
+      "1.0.5",
+      "2.0.0",
+      "2.0.1",
+      "2.0.2",
+      "2.0.3",
+      "2.0.4",
+      "2.0.5"
+    ],
+    "removealertmaintenance": [
+      "0.1.0",
+      "0.1.1",
+      "1.0.0",
+      "1.0.1",
+      "1.0.2",
+      "1.0.3",
+      "1.0.4",
+      "1.0.5",
+      "2.0.0",
+      "2.0.1",
+      "2.0.2",
+      "2.0.3",
+      "2.0.4",
+      "2.0.5"
+    ],
+    "setalertmaintenance": [
+      "0.1.0",
+      "0.1.1",
+      "1.0.0",
+      "1.0.1",
+      "1.0.2",
+      "2.0.0",
+      "2.0.1",
+      "2.0.2",
+      "2.0.3",
+      "2.0.4",
+      "2.0.5"
+    ],
+    "twinpiloot.biztalk360-maintenance-tasks.removealertmaintenance.6bfcb1cd-a7fe-46e6-abdb-e60c1cbd6906": [
+      "0.1.0",
+      "0.1.1",
+      "1.0.0",
+      "1.0.1",
+      "1.0.2",
+      "1.0.3",
+      "1.0.4",
+      "1.0.5",
+      "2.0.0",
+      "2.0.1",
+      "2.0.2",
+      "2.0.3",
+      "2.0.4",
+      "2.0.5"
+    ],
+    "twinpiloot.biztalk360-maintenance-tasks.removealertmaintenance.removealertmaintenance": [
+      "0.1.0",
+      "0.1.1",
+      "1.0.0",
+      "1.0.1",
+      "1.0.2",
+      "1.0.3",
+      "1.0.4",
+      "1.0.5",
+      "2.0.0",
+      "2.0.1",
+      "2.0.2",
+      "2.0.3",
+      "2.0.4",
+      "2.0.5"
+    ],
+    "twinpiloot.biztalk360-maintenance-tasks.setalertmaintenance.690b8a22-cea9-4b9d-ba27-c021b1dd229d": [
+      "0.1.0",
+      "0.1.1",
+      "1.0.0",
+      "1.0.1",
+      "1.0.2",
+      "2.0.0",
+      "2.0.1",
+      "2.0.2",
+      "2.0.3",
+      "2.0.4",
+      "2.0.5"
+    ],
+    "twinpiloot.biztalk360-maintenance-tasks.setalertmaintenance.setalertmaintenance": [
+      "0.1.0",
+      "0.1.1",
+      "1.0.0",
+      "1.0.1",
+      "1.0.2",
+      "2.0.0",
+      "2.0.1",
+      "2.0.2",
+      "2.0.3",
+      "2.0.4",
+      "2.0.5"
+    ],
+    "twinpiloot.biztalk360-maintenance-tasks.updatebiztalk360mappings.2a3c83f6-95f0-4ae0-a7f9-15c4c551fc60": [
+      "1.0.0",
+      "1.0.1"
+    ],
+    "twinpiloot.biztalk360-maintenance-tasks.updatebiztalk360mappings.updatebiztalk360mappings": [
+      "1.0.0",
+      "1.0.1"
+    ],
+    "updatebiztalk360mappings": [
+      "1.0.0",
+      "1.0.1"
+    ]
+  },
+  "warnings": []
+}

@@ -1,0 +1,84 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "DistnieManuel",
+  "extension": "7e2b45ad-7bd8-4319-b713-1cc0be255275",
+  "sourceTree": "052c19787dbd2e530537ba4c3a462eac7f144c31",
+  "tasks": {
+    "09d98ca8-a315-431a-bcb4-30c9c6d140ab": [
+      "1.0.5",
+      "1.0.6",
+      "1.0.9",
+      "1.0.10",
+      "1.0.11",
+      "1.0.12",
+      "1.0.13"
+    ],
+    "67795a29-e3af-4b09-b08b-67f48a1593d7": [
+      "1.0.5"
+    ],
+    "81e2f045-dfc5-4c2b-8ef0-a6221324c281": [
+      "1.0.5"
+    ],
+    "azurepullrequest": [
+      "1.0.5",
+      "1.0.6",
+      "1.0.9",
+      "1.0.10",
+      "1.0.11"
+    ],
+    "azurepullrequest1": [
+      "1.0.12"
+    ],
+    "azurepullrequest2": [
+      "1.0.13"
+    ],
+    "demobuild": [
+      "1.0.5"
+    ],
+    "distniemanuel.7e2b45ad-7bd8-4319-b713-1cc0be255275.buildtask.09d98ca8-a315-431a-bcb4-30c9c6d140ab": [
+      "1.0.5",
+      "1.0.6",
+      "1.0.9",
+      "1.0.10",
+      "1.0.11",
+      "1.0.12",
+      "1.0.13"
+    ],
+    "distniemanuel.7e2b45ad-7bd8-4319-b713-1cc0be255275.buildtask.azurepullrequest": [
+      "1.0.5",
+      "1.0.6",
+      "1.0.9",
+      "1.0.10",
+      "1.0.11"
+    ],
+    "distniemanuel.7e2b45ad-7bd8-4319-b713-1cc0be255275.buildtask.azurepullrequest1": [
+      "1.0.12"
+    ],
+    "distniemanuel.7e2b45ad-7bd8-4319-b713-1cc0be255275.buildtask.azurepullrequest2": [
+      "1.0.13"
+    ],
+    "distniemanuel.7e2b45ad-7bd8-4319-b713-1cc0be255275.buildtask.demobuild": [
+      "1.0.5"
+    ],
+    "distniemanuel.7e2b45ad-7bd8-4319-b713-1cc0be255275.releasetask.81e2f045-dfc5-4c2b-8ef0-a6221324c281": [
+      "1.0.5"
+    ],
+    "distniemanuel.7e2b45ad-7bd8-4319-b713-1cc0be255275.releasetask.azurepullrequest": [
+      "1.0.5"
+    ],
+    "distniemanuel.7e2b45ad-7bd8-4319-b713-1cc0be255275.releasetask.demobuild": [
+      "1.0.5"
+    ],
+    "distniemanuel.7e2b45ad-7bd8-4319-b713-1cc0be255275.testtask.67795a29-e3af-4b09-b08b-67f48a1593d7": [
+      "1.0.5"
+    ],
+    "distniemanuel.7e2b45ad-7bd8-4319-b713-1cc0be255275.testtask.azurepullrequest": [
+      "1.0.5"
+    ],
+    "distniemanuel.7e2b45ad-7bd8-4319-b713-1cc0be255275.testtask.demobuild": [
+      "1.0.5"
+    ]
+  },
+  "warnings": []
+}

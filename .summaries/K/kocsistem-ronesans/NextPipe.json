@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "kocsistem-ronesans",
+  "extension": "NextPipe",
+  "sourceTree": "417fe185bb377dc2816739edcf885513b3ab2e94",
+  "tasks": {
+    "3b2e43cb-75a0-4a1e-9233-04f07c0d4d11": [
+      "7.0.3",
+      "7.0.4",
+      "7.0.5"
+    ],
+    "kocsistem-ronesans.nextpipe.databaseautomation-extension.3b2e43cb-75a0-4a1e-9233-04f07c0d4d11": [
+      "7.0.3",
+      "7.0.4",
+      "7.0.5"
+    ],
+    "kocsistem-ronesans.nextpipe.databaseautomation-extension.nextpipe": [
+      "7.0.3",
+      "7.0.4",
+      "7.0.5"
+    ],
+    "nextpipe": [
+      "7.0.3",
+      "7.0.4",
+      "7.0.5"
+    ]
+  },
+  "warnings": []
+}

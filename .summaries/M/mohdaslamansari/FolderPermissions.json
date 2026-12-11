@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "mohdaslamansari",
+  "extension": "FolderPermissions",
+  "sourceTree": "ca67077ed4b4a6d24eb92841a0c24e543ecfa2a4",
+  "tasks": {
+    "{e12651ad-c43f-497d-9060-47c3de0eed90}": [
+      "2.0.1"
+    ],
+    "folderpermissions": [
+      "2.0.1"
+    ],
+    "mohdaslamansari.folderpermissions.custom-build-task.{e12651ad-c43f-497d-9060-47c3de0eed90}": [
+      "2.0.1"
+    ],
+    "mohdaslamansari.folderpermissions.custom-build-task.folderpermissions": [
+      "2.0.1"
+    ]
+  },
+  "warnings": []
+}

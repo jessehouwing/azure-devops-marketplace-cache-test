@@ -1,0 +1,100 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "SpeedTechSolutions",
+  "extension": "AppCenter-CustomDistribution-Extension",
+  "sourceTree": "69ee39931370552d9197cdf36b255cd048375a4d",
+  "tasks": {
+    "b16f21fa-e0ec-4b76-81f5-ca5af7d6a8bc": [
+      "0.1.0",
+      "0.1.2",
+      "0.1.3",
+      "0.1.4",
+      "0.1.5",
+      "0.1.6",
+      "0.1.8"
+    ],
+    "b16f21fa-e0ec-4b76-81f5-ca5af7d6a8bd": [
+      "0.1.9",
+      "0.1.30",
+      "0.1.31",
+      "0.1.38",
+      "0.1.40"
+    ],
+    "b16f21fa-e0ec-4b76-81f5-ca5af7d6a8be": [
+      "0.1.30",
+      "0.1.31",
+      "0.1.38",
+      "0.1.40"
+    ],
+    "hellotask": [
+      "0.1.0"
+    ],
+    "promotetodistributiongroup": [
+      "0.1.2",
+      "0.1.3",
+      "0.1.4",
+      "0.1.5",
+      "0.1.6",
+      "0.1.8",
+      "0.1.9",
+      "0.1.30",
+      "0.1.31",
+      "0.1.38",
+      "0.1.40"
+    ],
+    "speedtechsolutions.appcenter-customdistribution-extension.custom-build-release-task.b16f21fa-e0ec-4b76-81f5-ca5af7d6a8bc": [
+      "0.1.0",
+      "0.1.2",
+      "0.1.3",
+      "0.1.4",
+      "0.1.5",
+      "0.1.6",
+      "0.1.8"
+    ],
+    "speedtechsolutions.appcenter-customdistribution-extension.custom-build-release-task.hellotask": [
+      "0.1.0"
+    ],
+    "speedtechsolutions.appcenter-customdistribution-extension.custom-build-release-task.promotetodistributiongroup": [
+      "0.1.2",
+      "0.1.3",
+      "0.1.4",
+      "0.1.5",
+      "0.1.6",
+      "0.1.8"
+    ],
+    "speedtechsolutions.appcenter-customdistribution-extension.promotetodistributiongroup.b16f21fa-e0ec-4b76-81f5-ca5af7d6a8bd": [
+      "0.1.9",
+      "0.1.30",
+      "0.1.31",
+      "0.1.38",
+      "0.1.40"
+    ],
+    "speedtechsolutions.appcenter-customdistribution-extension.promotetodistributiongroup.promotetodistributiongroup": [
+      "0.1.9",
+      "0.1.30",
+      "0.1.31",
+      "0.1.38",
+      "0.1.40"
+    ],
+    "speedtechsolutions.appcenter-customdistribution-extension.updatereleasenotes.b16f21fa-e0ec-4b76-81f5-ca5af7d6a8be": [
+      "0.1.30",
+      "0.1.31",
+      "0.1.38",
+      "0.1.40"
+    ],
+    "speedtechsolutions.appcenter-customdistribution-extension.updatereleasenotes.updatereleasenotes": [
+      "0.1.30",
+      "0.1.31",
+      "0.1.38",
+      "0.1.40"
+    ],
+    "updatereleasenotes": [
+      "0.1.30",
+      "0.1.31",
+      "0.1.38",
+      "0.1.40"
+    ]
+  },
+  "warnings": []
+}

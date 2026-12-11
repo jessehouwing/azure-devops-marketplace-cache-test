@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "knom",
+  "extension": "vsts-debughelper-tasks",
+  "sourceTree": "2bf1c4c054361dbb63fc01dd37aca056c0114ad3",
+  "tasks": {
+    "a8caceab-8551-48ad-925d-20a178904e10": [
+      "1.0.0",
+      "1.0.1",
+      "1.0.2",
+      "1.0.3",
+      "1.0.4"
+    ],
+    "a8caceab-8551-48ad-925d-20a178904e11": [
+      "1.0.0",
+      "1.0.1",
+      "1.0.2",
+      "1.0.3",
+      "1.0.4"
+    ],
+    "knom.vsts-debughelper-tasks.print-env-task.a8caceab-8551-48ad-925d-20a178904e10": [
+      "1.0.0",
+      "1.0.1",
+      "1.0.2",
+      "1.0.3",
+      "1.0.4"
+    ],
+    "knom.vsts-debughelper-tasks.print-env-task.print-env-task": [
+      "1.0.0",
+      "1.0.1",
+      "1.0.2",
+      "1.0.3",
+      "1.0.4"
+    ],
+    "knom.vsts-debughelper-tasks.print-fs-structure-task.a8caceab-8551-48ad-925d-20a178904e11": [
+      "1.0.0",
+      "1.0.1",
+      "1.0.2",
+      "1.0.3",
+      "1.0.4"
+    ],
+    "knom.vsts-debughelper-tasks.print-fs-structure-task.print-fs-structure-task": [
+      "1.0.0",
+      "1.0.1",
+      "1.0.2",
+      "1.0.3",
+      "1.0.4"
+    ],
+    "print-env-task": [
+      "1.0.0",
+      "1.0.1",
+      "1.0.2",
+      "1.0.3",
+      "1.0.4"
+    ],
+    "print-fs-structure-task": [
+      "1.0.0",
+      "1.0.1",
+      "1.0.2",
+      "1.0.3",
+      "1.0.4"
+    ]
+  },
+  "warnings": []
+}

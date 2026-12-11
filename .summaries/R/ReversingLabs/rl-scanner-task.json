@@ -1,0 +1,78 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "ReversingLabs",
+  "extension": "rl-scanner-task",
+  "sourceTree": "55ab8462e09ffd102ed534f9c4048a2ade9829d2",
+  "tasks": {
+    "08f13401-77c7-42b1-95b5-70ac82197634": [
+      "1.0.0",
+      "1.0.1",
+      "1.0.2",
+      "1.0.3",
+      "1.0.4",
+      "1.0.5",
+      "1.0.6",
+      "1.0.7",
+      "1.0.8",
+      "1.0.9",
+      "1.0.10",
+      "1.0.11",
+      "1.0.12",
+      "1.0.14"
+    ],
+    "reversinglabs rl-scanner-task": [
+      "1.0.8",
+      "1.0.9"
+    ],
+    "reversinglabs.rl-scanner-task.custom-build-release-task.08f13401-77c7-42b1-95b5-70ac82197634": [
+      "1.0.0",
+      "1.0.1",
+      "1.0.2",
+      "1.0.3",
+      "1.0.4",
+      "1.0.5",
+      "1.0.6",
+      "1.0.7",
+      "1.0.8",
+      "1.0.9",
+      "1.0.10",
+      "1.0.11",
+      "1.0.12",
+      "1.0.14"
+    ],
+    "reversinglabs.rl-scanner-task.custom-build-release-task.reversinglabs rl-scanner-task": [
+      "1.0.8",
+      "1.0.9"
+    ],
+    "reversinglabs.rl-scanner-task.custom-build-release-task.rl-scanner-task": [
+      "1.0.0",
+      "1.0.1",
+      "1.0.2",
+      "1.0.3",
+      "1.0.4",
+      "1.0.5",
+      "1.0.6",
+      "1.0.7",
+      "1.0.10",
+      "1.0.11",
+      "1.0.12",
+      "1.0.14"
+    ],
+    "rl-scanner-task": [
+      "1.0.0",
+      "1.0.1",
+      "1.0.2",
+      "1.0.3",
+      "1.0.4",
+      "1.0.5",
+      "1.0.6",
+      "1.0.7",
+      "1.0.10",
+      "1.0.11",
+      "1.0.12",
+      "1.0.14"
+    ]
+  },
+  "warnings": []
+}

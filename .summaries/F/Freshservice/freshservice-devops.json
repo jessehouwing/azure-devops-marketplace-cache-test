@@ -1,0 +1,184 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "Freshservice",
+  "extension": "freshservice-devops",
+  "sourceTree": "b1b363d084e4dafe90c6119c0757114a6cbca646",
+  "tasks": {
+    "391fab9e-5115-425d-b6f9-65c907bcc47f": [
+      "1.0.0",
+      "1.0.1",
+      "1.0.2"
+    ],
+    "4d5d760d-f197-4ca7-b60a-d90709c566c7": [
+      "1.0.0",
+      "1.0.1",
+      "1.0.2",
+      "1.0.3"
+    ],
+    "4d5d760d-f197-4ca7-b60a-d90709c566c8": [
+      "1.0.14",
+      "1.0.15"
+    ],
+    "808237a2-2b50-4cad-9906-b4704fce30aa": [
+      "1.1.0",
+      "1.1.1",
+      "1.1.2"
+    ],
+    "8f8bcaa1-08b6-42f3-8cd9-b74cf9afa4a0": [
+      "1.0.17",
+      "1.0.18"
+    ],
+    "a91df9e8-be69-44ee-97ae-eda20328a36b": [
+      "1.1.0",
+      "1.1.1",
+      "1.1.2",
+      "1.1.3",
+      "1.1.4"
+    ],
+    "f0222730-2a77-4da1-b372-54530b2e8c5f": [
+      "1.0.0",
+      "1.0.1",
+      "1.0.2",
+      "1.0.3",
+      "1.0.4",
+      "1.0.5",
+      "1.0.6",
+      "1.0.7",
+      "1.0.8"
+    ],
+    "freshservice_devops_release_gate": [
+      "1.0.0",
+      "1.0.1",
+      "1.0.2",
+      "1.0.3",
+      "1.0.4",
+      "1.0.5",
+      "1.0.6",
+      "1.0.7",
+      "1.0.8"
+    ],
+    "freshservice-add-note-to-change": [
+      "1.0.17",
+      "1.0.18"
+    ],
+    "freshservice-agent-associate-pipeline-run": [
+      "1.1.0",
+      "1.1.1",
+      "1.1.2"
+    ],
+    "freshservice-agent-change-creation": [
+      "1.0.0",
+      "1.0.1",
+      "1.0.2",
+      "1.0.3"
+    ],
+    "freshservice-agent-change-update": [
+      "1.0.14",
+      "1.0.15"
+    ],
+    "freshservice-associate-pipeline-run": [
+      "1.1.0",
+      "1.1.1",
+      "1.1.2",
+      "1.1.3",
+      "1.1.4"
+    ],
+    "freshservice-devops-release-gate": [
+      "1.0.1"
+    ],
+    "freshservice-server-change-creation": [
+      "1.0.0",
+      "1.0.1",
+      "1.0.2"
+    ],
+    "freshservice.freshservice-devops.freshservice-change-management-agent-add-note-to-change-task.8f8bcaa1-08b6-42f3-8cd9-b74cf9afa4a0": [
+      "1.0.17",
+      "1.0.18"
+    ],
+    "freshservice.freshservice-devops.freshservice-change-management-agent-add-note-to-change-task.freshservice-add-note-to-change": [
+      "1.0.17",
+      "1.0.18"
+    ],
+    "freshservice.freshservice-devops.freshservice-change-management-agent-associate-pipeline-task.808237a2-2b50-4cad-9906-b4704fce30aa": [
+      "1.1.0",
+      "1.1.1",
+      "1.1.2"
+    ],
+    "freshservice.freshservice-devops.freshservice-change-management-agent-associate-pipeline-task.freshservice-agent-associate-pipeline-run": [
+      "1.1.0",
+      "1.1.1",
+      "1.1.2"
+    ],
+    "freshservice.freshservice-devops.freshservice-change-management-agent-change-creation-task.4d5d760d-f197-4ca7-b60a-d90709c566c7": [
+      "1.0.0",
+      "1.0.1",
+      "1.0.2",
+      "1.0.3"
+    ],
+    "freshservice.freshservice-devops.freshservice-change-management-agent-change-creation-task.freshservice-agent-change-creation": [
+      "1.0.0",
+      "1.0.1",
+      "1.0.2",
+      "1.0.3"
+    ],
+    "freshservice.freshservice-devops.freshservice-change-management-agent-change-update-task.4d5d760d-f197-4ca7-b60a-d90709c566c8": [
+      "1.0.14",
+      "1.0.15"
+    ],
+    "freshservice.freshservice-devops.freshservice-change-management-agent-change-update-task.freshservice-agent-change-update": [
+      "1.0.14",
+      "1.0.15"
+    ],
+    "freshservice.freshservice-devops.freshservice-change-management-release-gate-task.f0222730-2a77-4da1-b372-54530b2e8c5f": [
+      "1.0.0",
+      "1.0.1",
+      "1.0.2",
+      "1.0.3",
+      "1.0.4",
+      "1.0.5",
+      "1.0.6",
+      "1.0.7",
+      "1.0.8"
+    ],
+    "freshservice.freshservice-devops.freshservice-change-management-release-gate-task.freshservice_devops_release_gate": [
+      "1.0.0",
+      "1.0.1",
+      "1.0.2",
+      "1.0.3",
+      "1.0.4",
+      "1.0.5",
+      "1.0.6",
+      "1.0.7",
+      "1.0.8"
+    ],
+    "freshservice.freshservice-devops.freshservice-change-management-release-gate-task.freshservice-devops-release-gate": [
+      "1.0.1"
+    ],
+    "freshservice.freshservice-devops.freshservice-change-management-server-associate-pipeline-task.a91df9e8-be69-44ee-97ae-eda20328a36b": [
+      "1.1.0",
+      "1.1.1",
+      "1.1.2",
+      "1.1.3",
+      "1.1.4"
+    ],
+    "freshservice.freshservice-devops.freshservice-change-management-server-associate-pipeline-task.freshservice-associate-pipeline-run": [
+      "1.1.0",
+      "1.1.1",
+      "1.1.2",
+      "1.1.3",
+      "1.1.4"
+    ],
+    "freshservice.freshservice-devops.freshservice-change-management-server-change-creation-task.391fab9e-5115-425d-b6f9-65c907bcc47f": [
+      "1.0.0",
+      "1.0.1",
+      "1.0.2"
+    ],
+    "freshservice.freshservice-devops.freshservice-change-management-server-change-creation-task.freshservice-server-change-creation": [
+      "1.0.0",
+      "1.0.1",
+      "1.0.2"
+    ]
+  },
+  "warnings": []
+}

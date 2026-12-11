@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "TonyLandi",
+  "extension": "WinVICEc154DiskImage",
+  "sourceTree": "394f1df8b4822b264ab80d61ed14559c6293a966",
+  "tasks": {
+    "452d20bc-cc20-4e93-8652-333696af24bf": [
+      "0.1.0",
+      "0.2.0"
+    ],
+    "d44d30a8-0a8c-4b9b-a8b7-78e12a9f7cc6": [
+      "0.1.0"
+    ],
+    "tonylandi.winvicec154diskimage.custom-build-release-task.452d20bc-cc20-4e93-8652-333696af24bf": [
+      "0.1.0",
+      "0.2.0"
+    ],
+    "tonylandi.winvicec154diskimage.custom-build-release-task.d44d30a8-0a8c-4b9b-a8b7-78e12a9f7cc6": [
+      "0.1.0"
+    ],
+    "tonylandi.winvicec154diskimage.custom-build-release-task.winvicec154diskimage": [
+      "0.1.0",
+      "0.2.0"
+    ],
+    "winvicec154diskimage": [
+      "0.1.0",
+      "0.2.0"
+    ]
+  },
+  "warnings": []
+}

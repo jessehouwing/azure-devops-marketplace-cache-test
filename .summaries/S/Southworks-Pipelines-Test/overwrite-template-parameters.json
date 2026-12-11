@@ -1,0 +1,34 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "Southworks-Pipelines-Test",
+  "extension": "overwrite-template-parameters",
+  "sourceTree": "e5c47a6155bc6cb3cf2dbe0cde4436fcd789af3c",
+  "tasks": {
+    "3d750df2-5349-45a3-aa59-166dd72ed2ab": [
+      "0.0.1",
+      "0.0.11",
+      "0.0.12",
+      "0.0.13"
+    ],
+    "overwrite-template-parameters": [
+      "0.0.1",
+      "0.0.11",
+      "0.0.12",
+      "0.0.13"
+    ],
+    "southworks-pipelines-test.overwrite-template-parameters.overwrite-template-parameters.3d750df2-5349-45a3-aa59-166dd72ed2ab": [
+      "0.0.1",
+      "0.0.11",
+      "0.0.12",
+      "0.0.13"
+    ],
+    "southworks-pipelines-test.overwrite-template-parameters.overwrite-template-parameters.overwrite-template-parameters": [
+      "0.0.1",
+      "0.0.11",
+      "0.0.12",
+      "0.0.13"
+    ]
+  },
+  "warnings": []
+}

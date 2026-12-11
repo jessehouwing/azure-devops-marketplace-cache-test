@@ -1,0 +1,70 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "kasunkodagoda",
+  "extension": "regex-match-replace",
+  "sourceTree": "78b630f0fcfbb352d486e33ac417d568fd7d9b13",
+  "tasks": {
+    "86e3367d-c1d2-40a3-ab67-abd1924ce49f": [
+      "1.0.0",
+      "1.0.1",
+      "1.0.2",
+      "1.0.3",
+      "1.0.4",
+      "2.0.0",
+      "2.0.1",
+      "2.0.2",
+      "2.0.3",
+      "2.0.4",
+      "2.1.2",
+      "2.1.4",
+      "2.1.5"
+    ],
+    "kasunkodagoda.regex-match-replace.regex-match-replace.86e3367d-c1d2-40a3-ab67-abd1924ce49f": [
+      "1.0.0",
+      "1.0.1",
+      "1.0.2",
+      "1.0.3",
+      "1.0.4",
+      "2.0.0",
+      "2.0.1",
+      "2.0.2",
+      "2.0.3",
+      "2.0.4",
+      "2.1.2",
+      "2.1.4",
+      "2.1.5"
+    ],
+    "kasunkodagoda.regex-match-replace.regex-match-replace.regexmatchreplace": [
+      "1.0.0",
+      "1.0.1",
+      "1.0.2",
+      "1.0.3",
+      "1.0.4",
+      "2.0.0",
+      "2.0.1",
+      "2.0.2",
+      "2.0.3",
+      "2.0.4",
+      "2.1.2",
+      "2.1.4",
+      "2.1.5"
+    ],
+    "regexmatchreplace": [
+      "1.0.0",
+      "1.0.1",
+      "1.0.2",
+      "1.0.3",
+      "1.0.4",
+      "2.0.0",
+      "2.0.1",
+      "2.0.2",
+      "2.0.3",
+      "2.0.4",
+      "2.1.2",
+      "2.1.4",
+      "2.1.5"
+    ]
+  },
+  "warnings": []
+}

@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "AldoMendez",
+  "extension": "hugo-amendez-1",
+  "sourceTree": "24534cda84c8c03c4e2e7db75da77dfdfa3770d1",
+  "tasks": {
+    "aldomendez.hugo-amendez-1.hugo-build-task-ajsdhfliad-v2.f6486609-8213-4438-a679-1fb1be07256f": [
+      "2.0.0",
+      "2.0.1",
+      "2.0.2",
+      "2.0.3",
+      "2.0.4",
+      "2.0.5"
+    ],
+    "aldomendez.hugo-amendez-1.hugo-build-task-ajsdhfliad-v2.hugoamendeztask": [
+      "2.0.0",
+      "2.0.1",
+      "2.0.2",
+      "2.0.3",
+      "2.0.4",
+      "2.0.5"
+    ],
+    "aldomendez.hugo-amendez-1.hugo-build-task-ajsdhfliad.c4862bf0-bb10-4b61-aab5-9b472fe62d5d": [
+      "1.1.2"
+    ],
+    "aldomendez.hugo-amendez-1.hugo-build-task-ajsdhfliad.hugoamendeztask": [
+      "1.1.2"
+    ],
+    "c4862bf0-bb10-4b61-aab5-9b472fe62d5d": [
+      "1.1.2"
+    ],
+    "f6486609-8213-4438-a679-1fb1be07256f": [
+      "2.0.0",
+      "2.0.1",
+      "2.0.2",
+      "2.0.3",
+      "2.0.4",
+      "2.0.5"
+    ],
+    "hugoamendeztask": [
+      "1.1.2",
+      "2.0.0",
+      "2.0.1",
+      "2.0.2",
+      "2.0.3",
+      "2.0.4",
+      "2.0.5"
+    ]
+  },
+  "warnings": []
+}

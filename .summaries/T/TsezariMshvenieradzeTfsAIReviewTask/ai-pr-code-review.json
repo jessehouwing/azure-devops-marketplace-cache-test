@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "TsezariMshvenieradzeTfsAIReviewTask",
+  "extension": "ai-pr-code-review",
+  "sourceTree": "619b7573389a0409af411b9139e9ebcbbd7bdff2",
+  "tasks": {
+    "009cef35-80b3-4030-a24a-d2db433ba4f6": [
+      "1.0.6",
+      "1.0.7",
+      "2.0.3",
+      "2.0.4",
+      "3.0.0"
+    ],
+    "claudeaicodereview": [
+      "1.0.6",
+      "1.0.7",
+      "2.0.3",
+      "2.0.4",
+      "3.0.0"
+    ],
+    "tsezarimshvenieradzetfsaireviewtask.ai-pr-code-review.claude-code-review-task.009cef35-80b3-4030-a24a-d2db433ba4f6": [
+      "1.0.6",
+      "1.0.7",
+      "2.0.3",
+      "2.0.4",
+      "3.0.0"
+    ],
+    "tsezarimshvenieradzetfsaireviewtask.ai-pr-code-review.claude-code-review-task.claudeaicodereview": [
+      "1.0.6",
+      "1.0.7",
+      "2.0.3",
+      "2.0.4",
+      "3.0.0"
+    ]
+  },
+  "warnings": []
+}

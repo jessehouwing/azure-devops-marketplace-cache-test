@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "Mohamed-Elarousy",
+  "extension": "ManageWindowService",
+  "sourceTree": "16365dc7ee459187bc4c7da23bb2587ccf0c822b",
+  "tasks": {
+    "9b6a0743-078f-48b0-901e-f35c5c1ecb81": [
+      "0.3.0",
+      "1.0.0"
+    ],
+    "managewindowservice": [
+      "0.3.0",
+      "1.0.0"
+    ],
+    "mohamed-elarousy.managewindowservice.managewindowservice.9b6a0743-078f-48b0-901e-f35c5c1ecb81": [
+      "0.3.0",
+      "1.0.0"
+    ],
+    "mohamed-elarousy.managewindowservice.managewindowservice.managewindowservice": [
+      "0.3.0",
+      "1.0.0"
+    ]
+  },
+  "warnings": []
+}

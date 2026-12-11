@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "PrasadAdhav4565",
+  "extension": "ReplaceJSONConfigV4",
+  "sourceTree": "3082a8cd41d1272db80f6e56d0494f4ee975ff5a",
+  "tasks": {
+    "8403bd41-b26e-4d40-a31b-f08b428c3953": [
+      "1.0.3",
+      "1.0.5"
+    ],
+    "prasadadhav4565.replacejsonconfigv4.replace-json-config-task.8403bd41-b26e-4d40-a31b-f08b428c3953": [
+      "1.0.3",
+      "1.0.5"
+    ],
+    "prasadadhav4565.replacejsonconfigv4.replace-json-config-task.replacejsonconfig": [
+      "1.0.3",
+      "1.0.5"
+    ],
+    "replacejsonconfig": [
+      "1.0.3",
+      "1.0.5"
+    ]
+  },
+  "warnings": []
+}

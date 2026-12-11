@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "CodeStreamSystems",
+  "extension": "scale-sql-azure-database-task",
+  "sourceTree": "d695a9ba50e7c4f249856f6880ba8f1bc99f5e4d",
+  "tasks": {
+    "codestreamsystems.scale-sql-azure-database-task.scalesqlazuredatabasetask.e2450612-3a85-413e-8ab6-a4098bf5bebe": [
+      "0.3.0",
+      "0.4.0",
+      "0.5.0",
+      "1.0.6",
+      "1.0.7",
+      "1.0.8"
+    ],
+    "codestreamsystems.scale-sql-azure-database-task.scalesqlazuredatabasetask.scalesqlazuredatabase": [
+      "0.3.0",
+      "0.4.0",
+      "0.5.0",
+      "1.0.6",
+      "1.0.7",
+      "1.0.8"
+    ],
+    "e2450612-3a85-413e-8ab6-a4098bf5bebe": [
+      "0.3.0",
+      "0.4.0",
+      "0.5.0",
+      "1.0.6",
+      "1.0.7",
+      "1.0.8"
+    ],
+    "scalesqlazuredatabase": [
+      "0.3.0",
+      "0.4.0",
+      "0.5.0",
+      "1.0.6",
+      "1.0.7",
+      "1.0.8"
+    ]
+  },
+  "warnings": []
+}

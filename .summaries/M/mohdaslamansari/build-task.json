@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "mohdaslamansari",
+  "extension": "build-task",
+  "sourceTree": "069051c6b663f9db24b6025a8f0457220b99178c",
+  "tasks": {
+    "{d1776ee2-1edf-45de-bdf2-3cba8cbf35e3}": [
+      "2.0.3",
+      "2.0.7"
+    ],
+    "apppoolstopstart": [
+      "2.0.3",
+      "2.0.7"
+    ],
+    "mohdaslamansari.build-task.custom-build-task.{d1776ee2-1edf-45de-bdf2-3cba8cbf35e3}": [
+      "2.0.3",
+      "2.0.7"
+    ],
+    "mohdaslamansari.build-task.custom-build-task.apppoolstopstart": [
+      "2.0.3",
+      "2.0.7"
+    ]
+  },
+  "warnings": []
+}

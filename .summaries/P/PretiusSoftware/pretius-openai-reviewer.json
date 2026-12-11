@@ -1,0 +1,88 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "PretiusSoftware",
+  "extension": "pretius-openai-reviewer",
+  "sourceTree": "de38a5057d0d49216af946e31a28ef25cf7c92d9",
+  "tasks": {
+    "19f75621-6931-482a-92b5-e9ff3206e602": [
+      "0.0.1",
+      "0.0.2",
+      "0.0.3",
+      "0.0.4",
+      "0.0.5",
+      "0.0.6",
+      "0.0.7",
+      "0.0.8",
+      "0.0.9",
+      "0.0.10",
+      "0.0.11",
+      "0.0.12"
+    ],
+    "c2f20803-1172-4b24-9a14-cbc4f6ba0c78": [
+      "0.0.14",
+      "0.0.15",
+      "0.0.16"
+    ],
+    "pretius-openai-reviewer": [
+      "0.0.1",
+      "0.0.2",
+      "0.0.3",
+      "0.0.4",
+      "0.0.5",
+      "0.0.6",
+      "0.0.7",
+      "0.0.8",
+      "0.0.11",
+      "0.0.12",
+      "0.0.14",
+      "0.0.15",
+      "0.0.16"
+    ],
+    "pretiussoftware.pretius-openai-reviewer.openai-reviewer.19f75621-6931-482a-92b5-e9ff3206e602": [
+      "0.0.1",
+      "0.0.2",
+      "0.0.3",
+      "0.0.4",
+      "0.0.5",
+      "0.0.6",
+      "0.0.7",
+      "0.0.8",
+      "0.0.9",
+      "0.0.10",
+      "0.0.11",
+      "0.0.12"
+    ],
+    "pretiussoftware.pretius-openai-reviewer.openai-reviewer.pretius-openai-reviewer": [
+      "0.0.1",
+      "0.0.2",
+      "0.0.3",
+      "0.0.4",
+      "0.0.5",
+      "0.0.6",
+      "0.0.7",
+      "0.0.8",
+      "0.0.11",
+      "0.0.12"
+    ],
+    "pretiussoftware.pretius-openai-reviewer.openai-reviewer.test-pretius-openai-reviewer": [
+      "0.0.9",
+      "0.0.10"
+    ],
+    "pretiussoftware.pretius-openai-reviewer.pretius-openai-reviewer.c2f20803-1172-4b24-9a14-cbc4f6ba0c78": [
+      "0.0.14",
+      "0.0.15",
+      "0.0.16"
+    ],
+    "pretiussoftware.pretius-openai-reviewer.pretius-openai-reviewer.pretius-openai-reviewer": [
+      "0.0.14",
+      "0.0.15",
+      "0.0.16"
+    ],
+    "test-pretius-openai-reviewer": [
+      "0.0.9",
+      "0.0.10"
+    ]
+  },
+  "warnings": []
+}

@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "42Crunch",
+  "extension": "42c-cicd-audit-freemium",
+  "sourceTree": "9477c5e7e4e38c12140e40106d0f04f374d75a6f",
+  "tasks": {
+    "42crunch.42c-cicd-audit-freemium.apicontractsecurityauditfreemium.apisecurityauditfreemium": [
+      "1.0.4"
+    ],
+    "42crunch.42c-cicd-audit-freemium.apicontractsecurityauditfreemium.d296fb1e-4c5a-4cf4-b690-49da4043d322": [
+      "1.0.4"
+    ],
+    "apisecurityauditfreemium": [
+      "1.0.4"
+    ],
+    "d296fb1e-4c5a-4cf4-b690-49da4043d322": [
+      "1.0.4"
+    ]
+  },
+  "warnings": []
+}

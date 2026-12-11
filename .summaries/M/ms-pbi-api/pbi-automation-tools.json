@@ -1,0 +1,158 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "ms-pbi-api",
+  "extension": "pbi-automation-tools",
+  "sourceTree": "8537ffb2da4a4af4a295041eb31ad6591ecfd61d",
+  "tasks": {
+    "28b29874-dcba-4f63-81ba-231865844dc5": [
+      "1.0.0",
+      "1.0.3",
+      "1.1.0"
+    ],
+    "387b9cad-cfe0-4502-b150-301f8942e8b7": [
+      "1.0.0",
+      "1.0.3",
+      "1.0.10",
+      "1.1.0",
+      "1.2.0"
+    ],
+    "8e2d6b0b-71a0-4740-84c4-ad2c3f229867": [
+      "1.0.0",
+      "1.0.3",
+      "1.1.0"
+    ],
+    "8e5938ef-e118-40d8-8051-5b8569fe0bf3": [
+      "1.0.0",
+      "1.0.3",
+      "1.1.0"
+    ],
+    "b8d7b861-415f-4624-9b09-1672e5e88992": [
+      "1.0.0",
+      "1.0.3",
+      "1.1.0"
+    ],
+    "ca3acdf1-d22f-49a2-9276-60c1793c8cf9": [
+      "1.0.0",
+      "1.0.3",
+      "1.1.0"
+    ],
+    "deploymentpipelines-adduser": [
+      "1.0.0",
+      "1.0.3",
+      "1.1.0"
+    ],
+    "deploymentpipelines-assign": [
+      "1.0.0",
+      "1.0.3",
+      "1.1.0"
+    ],
+    "deploymentpipelines-create": [
+      "1.0.0",
+      "1.0.3",
+      "1.1.0"
+    ],
+    "deploymentpipelines-delete": [
+      "1.0.0",
+      "1.0.3",
+      "1.1.0"
+    ],
+    "deploymentpipelines-deploy": [
+      "1.0.0",
+      "1.0.3",
+      "1.0.10",
+      "1.1.0",
+      "1.2.0"
+    ],
+    "deploymentpipelines-unassign": [
+      "1.0.0",
+      "1.0.3",
+      "1.1.0"
+    ],
+    "ffac4d1b-1421-404e-9db2-f454303c7d6b": [
+      "1.0.0",
+      "1.0.3",
+      "1.1.0"
+    ],
+    "ms-pbi-api.pbi-automation-tools.pipelines_adduser.b8d7b861-415f-4624-9b09-1672e5e88992": [
+      "1.0.0",
+      "1.0.3",
+      "1.1.0"
+    ],
+    "ms-pbi-api.pbi-automation-tools.pipelines_adduser.deploymentpipelines-adduser": [
+      "1.0.0",
+      "1.0.3",
+      "1.1.0"
+    ],
+    "ms-pbi-api.pbi-automation-tools.pipelines_assign.28b29874-dcba-4f63-81ba-231865844dc5": [
+      "1.0.0",
+      "1.0.3",
+      "1.1.0"
+    ],
+    "ms-pbi-api.pbi-automation-tools.pipelines_assign.deploymentpipelines-assign": [
+      "1.0.0",
+      "1.0.3",
+      "1.1.0"
+    ],
+    "ms-pbi-api.pbi-automation-tools.pipelines_create.deploymentpipelines-create": [
+      "1.0.0",
+      "1.0.3",
+      "1.1.0"
+    ],
+    "ms-pbi-api.pbi-automation-tools.pipelines_create.ffac4d1b-1421-404e-9db2-f454303c7d6b": [
+      "1.0.0",
+      "1.0.3",
+      "1.1.0"
+    ],
+    "ms-pbi-api.pbi-automation-tools.pipelines_delete.ca3acdf1-d22f-49a2-9276-60c1793c8cf9": [
+      "1.0.0",
+      "1.0.3",
+      "1.1.0"
+    ],
+    "ms-pbi-api.pbi-automation-tools.pipelines_delete.deploymentpipelines-delete": [
+      "1.0.0",
+      "1.0.3",
+      "1.1.0"
+    ],
+    "ms-pbi-api.pbi-automation-tools.pipelines_deploy.387b9cad-cfe0-4502-b150-301f8942e8b7": [
+      "1.0.0",
+      "1.0.3",
+      "1.0.10",
+      "1.1.0",
+      "1.2.0"
+    ],
+    "ms-pbi-api.pbi-automation-tools.pipelines_deploy.deploymentpipelines-deploy": [
+      "1.0.0",
+      "1.0.3",
+      "1.0.10",
+      "1.1.0",
+      "1.2.0"
+    ],
+    "ms-pbi-api.pbi-automation-tools.pipelines_unassign.8e2d6b0b-71a0-4740-84c4-ad2c3f229867": [
+      "1.0.0",
+      "1.0.3",
+      "1.1.0"
+    ],
+    "ms-pbi-api.pbi-automation-tools.pipelines_unassign.deploymentpipelines-unassign": [
+      "1.0.0",
+      "1.0.3",
+      "1.1.0"
+    ],
+    "ms-pbi-api.pbi-automation-tools.workspaces_adduser.8e5938ef-e118-40d8-8051-5b8569fe0bf3": [
+      "1.0.0",
+      "1.0.3",
+      "1.1.0"
+    ],
+    "ms-pbi-api.pbi-automation-tools.workspaces_adduser.workspaces-adduser": [
+      "1.0.0",
+      "1.0.3",
+      "1.1.0"
+    ],
+    "workspaces-adduser": [
+      "1.0.0",
+      "1.0.3",
+      "1.1.0"
+    ]
+  },
+  "warnings": []
+}

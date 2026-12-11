@@ -1,0 +1,34 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "CPICQ-SpadeOps",
+  "extension": "BuildPriority",
+  "sourceTree": "48beb16173ab2cc426467f9760767b11c94b3cdf",
+  "tasks": {
+    "886bc99b-edcc-4350-ab7e-bffe4a37ed70": [
+      "1.0.1",
+      "1.0.4",
+      "1.0.5",
+      "1.0.6"
+    ],
+    "buildpriority": [
+      "1.0.1",
+      "1.0.4",
+      "1.0.5",
+      "1.0.6"
+    ],
+    "cpicq-spadeops.buildpriority.buildpriority-task.886bc99b-edcc-4350-ab7e-bffe4a37ed70": [
+      "1.0.1",
+      "1.0.4",
+      "1.0.5",
+      "1.0.6"
+    ],
+    "cpicq-spadeops.buildpriority.buildpriority-task.buildpriority": [
+      "1.0.1",
+      "1.0.4",
+      "1.0.5",
+      "1.0.6"
+    ]
+  },
+  "warnings": []
+}

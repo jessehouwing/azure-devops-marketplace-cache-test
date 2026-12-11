@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "PawelS",
+  "extension": "GPTREVIEWMEDIUS",
+  "sourceTree": "5f4df4185adabf061ebbf75e99d9152dcb4569c1",
+  "tasks": {
+    "3e125006-f10a-41de-93f4-d2368fa0c8f4": [
+      "0.12.3"
+    ],
+    "gptpullrequestreviewmedius": [
+      "0.12.3"
+    ],
+    "pawels.gptreviewmedius.gptpullrequestreviewmedius.3e125006-f10a-41de-93f4-d2368fa0c8f4": [
+      "0.12.3"
+    ],
+    "pawels.gptreviewmedius.gptpullrequestreviewmedius.gptpullrequestreviewmedius": [
+      "0.12.3"
+    ]
+  },
+  "warnings": []
+}

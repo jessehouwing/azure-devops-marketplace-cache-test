@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "jorge-codes",
+  "extension": "azure-backend-terraform-state-lock-waiter",
+  "sourceTree": "14c3033a74e188c2ea0f5241d86c31b1c3125eb6",
+  "tasks": {
+    "a1b2c3d4-e5f6-7890-abcd-ef1234567890": [
+      "1.0.0",
+      "1.0.1",
+      "1.0.2",
+      "1.0.3",
+      "1.0.4"
+    ],
+    "azurebackendterraformstatelockwaiter": [
+      "1.0.1",
+      "1.0.2",
+      "1.0.3",
+      "1.0.4"
+    ],
+    "azurebackendterraformstatelockwaiterv2": [
+      "1.0.8",
+      "1.0.9"
+    ],
+    "b35b4ebf-2548-43eb-a938-5bd78d0e873c": [
+      "1.0.8",
+      "1.0.9"
+    ],
+    "jorge-codes.azure-backend-terraform-state-lock-waiter.azure-backend-terraform-state-lock-waiter.a1b2c3d4-e5f6-7890-abcd-ef1234567890": [
+      "1.0.0",
+      "1.0.1",
+      "1.0.2",
+      "1.0.3",
+      "1.0.4"
+    ],
+    "jorge-codes.azure-backend-terraform-state-lock-waiter.azure-backend-terraform-state-lock-waiter.azurebackendterraformstatelockwaiter": [
+      "1.0.1",
+      "1.0.2",
+      "1.0.3",
+      "1.0.4"
+    ],
+    "jorge-codes.azure-backend-terraform-state-lock-waiter.azure-backend-terraform-state-lock-waiter.azurebackendterraformstatelockwaiterv2": [
+      "1.0.8",
+      "1.0.9"
+    ],
+    "jorge-codes.azure-backend-terraform-state-lock-waiter.azure-backend-terraform-state-lock-waiter.b35b4ebf-2548-43eb-a938-5bd78d0e873c": [
+      "1.0.8",
+      "1.0.9"
+    ],
+    "jorge-codes.azure-backend-terraform-state-lock-waiter.azure-backend-terraform-state-lock-waiter.terraformstateleasechecker": [
+      "1.0.0"
+    ],
+    "terraformstateleasechecker": [
+      "1.0.0"
+    ]
+  },
+  "warnings": []
+}

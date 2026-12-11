@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "AlmaToolBoxCE",
+  "extension": "ExternalGitWIIntegration",
+  "sourceTree": "9eee7cdfcbd0b68393eb6cf945d4b974f417fb39",
+  "tasks": {
+    "almatoolboxce.externalgitwiintegration.custom-build-task.d57ab29a-be69-431f-8523-e4bd1b170eb9": [
+      "1.0.0",
+      "1.1.10"
+    ],
+    "almatoolboxce.externalgitwiintegration.custom-build-task.externalgitwiintegration": [
+      "1.0.0",
+      "1.1.10"
+    ],
+    "d57ab29a-be69-431f-8523-e4bd1b170eb9": [
+      "1.0.0",
+      "1.1.10"
+    ],
+    "externalgitwiintegration": [
+      "1.0.0",
+      "1.1.10"
+    ]
+  },
+  "warnings": []
+}

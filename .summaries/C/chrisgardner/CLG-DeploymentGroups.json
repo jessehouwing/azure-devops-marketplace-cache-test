@@ -1,0 +1,70 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "chrisgardner",
+  "extension": "CLG-DeploymentGroups",
+  "sourceTree": "47d7e877856543651dd2cff48ca95d09ce555b2f",
+  "tasks": {
+    "0576d3f8-e906-4151-8405-60b878a875fb": [
+      "0.1.6",
+      "0.1.8",
+      "0.1.9",
+      "0.1.13",
+      "0.1.18",
+      "0.1.20",
+      "0.1.22",
+      "0.1.23",
+      "0.1.26",
+      "0.1.33",
+      "0.1.35",
+      "0.2.2",
+      "0.2.4"
+    ],
+    "adddeploymentgroupmachine": [
+      "0.1.6",
+      "0.1.8",
+      "0.1.9",
+      "0.1.13",
+      "0.1.18",
+      "0.1.20",
+      "0.1.22",
+      "0.1.23",
+      "0.1.26",
+      "0.1.33",
+      "0.1.35",
+      "0.2.2",
+      "0.2.4"
+    ],
+    "chrisgardner.clg-deploymentgroups.adddeploymentgroupmachine-task.0576d3f8-e906-4151-8405-60b878a875fb": [
+      "0.1.6",
+      "0.1.8",
+      "0.1.9",
+      "0.1.13",
+      "0.1.18",
+      "0.1.20",
+      "0.1.22",
+      "0.1.23",
+      "0.1.26",
+      "0.1.33",
+      "0.1.35",
+      "0.2.2",
+      "0.2.4"
+    ],
+    "chrisgardner.clg-deploymentgroups.adddeploymentgroupmachine-task.adddeploymentgroupmachine": [
+      "0.1.6",
+      "0.1.8",
+      "0.1.9",
+      "0.1.13",
+      "0.1.18",
+      "0.1.20",
+      "0.1.22",
+      "0.1.23",
+      "0.1.26",
+      "0.1.33",
+      "0.1.35",
+      "0.2.2",
+      "0.2.4"
+    ]
+  },
+  "warnings": []
+}

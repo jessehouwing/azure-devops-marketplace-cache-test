@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "Virto-Commerce",
+  "extension": "virtocommerce-backend-pack",
+  "sourceTree": "b688116e420ec61f9549adb2a947b42a1d275081",
+  "tasks": {
+    "2d984e26-2173-493f-b55d-57858ef496fc": [
+      "0.1.15",
+      "0.1.16",
+      "0.1.17",
+      "0.1.18",
+      "0.1.19",
+      "1.0.7",
+      "1.0.8",
+      "1.0.9"
+    ],
+    "backendpack": [
+      "0.1.18",
+      "0.1.19",
+      "1.0.7",
+      "1.0.8",
+      "1.0.9"
+    ],
+    "bulkdownload": [
+      "0.1.15",
+      "0.1.16",
+      "0.1.17"
+    ],
+    "virto-commerce.virtocommerce-backend-pack.virtocommerce-backend-pack-task.2d984e26-2173-493f-b55d-57858ef496fc": [
+      "0.1.15",
+      "0.1.16",
+      "0.1.17",
+      "0.1.18",
+      "0.1.19",
+      "1.0.7",
+      "1.0.8",
+      "1.0.9"
+    ],
+    "virto-commerce.virtocommerce-backend-pack.virtocommerce-backend-pack-task.backendpack": [
+      "0.1.18",
+      "0.1.19",
+      "1.0.7",
+      "1.0.8",
+      "1.0.9"
+    ],
+    "virto-commerce.virtocommerce-backend-pack.virtocommerce-backend-pack-task.bulkdownload": [
+      "0.1.15",
+      "0.1.16",
+      "0.1.17"
+    ]
+  },
+  "warnings": []
+}

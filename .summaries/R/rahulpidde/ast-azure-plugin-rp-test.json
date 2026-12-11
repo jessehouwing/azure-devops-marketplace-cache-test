@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "rahulpidde",
+  "extension": "ast-azure-plugin-rp-test",
+  "sourceTree": "668e795e31edb32869769344048a4bbd6d1a602e",
+  "tasks": {
+    "checkmarx ast": [
+      "0.0.0",
+      "3.0.20",
+      "3.0.21",
+      "3.0.22",
+      "3.0.23"
+    ],
+    "d394cf2b-be58-4a61-88e5-8a8a13885fe2": [
+      "0.0.0",
+      "3.0.20",
+      "3.0.21",
+      "3.0.22",
+      "3.0.23"
+    ],
+    "rahulpidde.ast-azure-plugin-rp-test.cx-scan-task.checkmarx ast": [
+      "0.0.0",
+      "3.0.20",
+      "3.0.21",
+      "3.0.22",
+      "3.0.23"
+    ],
+    "rahulpidde.ast-azure-plugin-rp-test.cx-scan-task.d394cf2b-be58-4a61-88e5-8a8a13885fe2": [
+      "0.0.0",
+      "3.0.20",
+      "3.0.21",
+      "3.0.22",
+      "3.0.23"
+    ]
+  },
+  "warnings": []
+}

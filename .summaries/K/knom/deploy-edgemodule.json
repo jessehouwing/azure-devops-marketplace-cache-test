@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "knom",
+  "extension": "deploy-edgemodule",
+  "sourceTree": "8ea196497a8a9cd1987ac9cfd4cdc60a9c4b1bc5",
+  "tasks": {
+    "a8ef694b-5a8a-4a4c-8f59-f6b7d671fa9b": [
+      "0.1.0"
+    ],
+    "deploy-edgemodule": [
+      "0.1.0"
+    ],
+    "knom.deploy-edgemodule.deploy-edgemodule.a8ef694b-5a8a-4a4c-8f59-f6b7d671fa9b": [
+      "0.1.0"
+    ],
+    "knom.deploy-edgemodule.deploy-edgemodule.deploy-edgemodule": [
+      "0.1.0"
+    ]
+  },
+  "warnings": []
+}

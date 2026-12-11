@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "youngr6",
+  "extension": "docdb-tasks",
+  "sourceTree": "443155ec02c34c1f4db259beb1ab3bcd19277e8f",
+  "tasks": {
+    "30d91c30-33de-11e6-81f0-0925e571e9a3": [
+      "0.1.9",
+      "0.2.0"
+    ],
+    "updatedocumentdb": [
+      "0.1.9",
+      "0.2.0"
+    ],
+    "youngr6.docdb-tasks.updatedocumentdb.30d91c30-33de-11e6-81f0-0925e571e9a3": [
+      "0.1.9",
+      "0.2.0"
+    ],
+    "youngr6.docdb-tasks.updatedocumentdb.updatedocumentdb": [
+      "0.1.9",
+      "0.2.0"
+    ]
+  },
+  "warnings": []
+}

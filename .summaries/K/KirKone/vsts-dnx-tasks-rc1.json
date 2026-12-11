@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "KirKone",
+  "extension": "vsts-dnx-tasks-rc1",
+  "sourceTree": "9bde71440c88dad7501fe71e3ed26b2a5b845930",
+  "tasks": {
+    "03943746-c0f7-4aca-92eb-5f20eb9c130f": [
+      "0.0.5"
+    ],
+    "18e7af2f-a100-4868-9c88-bb3a07b3b3be": [
+      "0.0.11"
+    ],
+    "71122729-1785-444e-b9ef-bf62f4074a62": [
+      "0.0.5"
+    ],
+    "787f5aa8-6065-4756-9247-235596a98cf9": [
+      "0.0.6"
+    ],
+    "b091a6cc-3772-4e34-9733-2801ca99df39": [
+      "0.0.12"
+    ],
+    "dnx.tasks.buildnugetpackage": [
+      "0.0.5",
+      "0.0.6"
+    ],
+    "dnx.tasks.buildwebpackage": [
+      "0.0.11",
+      "0.0.12"
+    ],
+    "dnx.tasks.publishwebpackage": [
+      "0.0.7",
+      "0.0.8"
+    ],
+    "dnx.tasks.slotswap": [
+      "0.0.4",
+      "0.0.5"
+    ],
+    "e13091f0-44d7-4891-bf4a-a73e09231422": [
+      "0.0.8"
+    ],
+    "e49fa2e6-90e8-4747-9f9b-ad15aecc0f05": [
+      "0.0.4"
+    ],
+    "edee4d57-fd49-466b-bfc3-1cbba4e8c24a": [
+      "0.0.7"
+    ],
+    "kirkone.vsts-dnx-tasks-rc1.vsts.dnx.tasks.buildnugetpackage.03943746-c0f7-4aca-92eb-5f20eb9c130f": [
+      "0.0.5"
+    ],
+    "kirkone.vsts-dnx-tasks-rc1.vsts.dnx.tasks.buildnugetpackage.787f5aa8-6065-4756-9247-235596a98cf9": [
+      "0.0.6"
+    ],
+    "kirkone.vsts-dnx-tasks-rc1.vsts.dnx.tasks.buildnugetpackage.dnx.tasks.buildnugetpackage": [
+      "0.0.5",
+      "0.0.6"
+    ],
+    "kirkone.vsts-dnx-tasks-rc1.vsts.dnx.tasks.buildwebpackage.18e7af2f-a100-4868-9c88-bb3a07b3b3be": [
+      "0.0.11"
+    ],
+    "kirkone.vsts-dnx-tasks-rc1.vsts.dnx.tasks.buildwebpackage.b091a6cc-3772-4e34-9733-2801ca99df39": [
+      "0.0.12"
+    ],
+    "kirkone.vsts-dnx-tasks-rc1.vsts.dnx.tasks.buildwebpackage.dnx.tasks.buildwebpackage": [
+      "0.0.11",
+      "0.0.12"
+    ],
+    "kirkone.vsts-dnx-tasks-rc1.vsts.dnx.tasks.publishwebpackage.dnx.tasks.publishwebpackage": [
+      "0.0.7",
+      "0.0.8"
+    ],
+    "kirkone.vsts-dnx-tasks-rc1.vsts.dnx.tasks.publishwebpackage.e13091f0-44d7-4891-bf4a-a73e09231422": [
+      "0.0.8"
+    ],
+    "kirkone.vsts-dnx-tasks-rc1.vsts.dnx.tasks.publishwebpackage.edee4d57-fd49-466b-bfc3-1cbba4e8c24a": [
+      "0.0.7"
+    ],
+    "kirkone.vsts-dnx-tasks-rc1.vsts.dnx.tasks.slotswap.71122729-1785-444e-b9ef-bf62f4074a62": [
+      "0.0.5"
+    ],
+    "kirkone.vsts-dnx-tasks-rc1.vsts.dnx.tasks.slotswap.dnx.tasks.slotswap": [
+      "0.0.4",
+      "0.0.5"
+    ],
+    "kirkone.vsts-dnx-tasks-rc1.vsts.dnx.tasks.slotswap.e49fa2e6-90e8-4747-9f9b-ad15aecc0f05": [
+      "0.0.4"
+    ]
+  },
+  "warnings": []
+}

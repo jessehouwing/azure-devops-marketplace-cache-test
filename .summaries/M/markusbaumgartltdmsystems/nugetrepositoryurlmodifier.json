@@ -1,0 +1,34 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "markusbaumgartltdmsystems",
+  "extension": "nugetrepositoryurlmodifier",
+  "sourceTree": "c60fd2c3c4ccba1952c90caaf660535152824ec5",
+  "tasks": {
+    "f6c26fdc-ba0d-4408-b820-7b7a3c0285bf": [
+      "1.0.0",
+      "1.0.1",
+      "1.0.2",
+      "1.0.3"
+    ],
+    "markusbaumgartltdmsystems.nugetrepositoryurlmodifier.tdmnugetrepositoryurlmodifier.f6c26fdc-ba0d-4408-b820-7b7a3c0285bf": [
+      "1.0.0",
+      "1.0.1",
+      "1.0.2",
+      "1.0.3"
+    ],
+    "markusbaumgartltdmsystems.nugetrepositoryurlmodifier.tdmnugetrepositoryurlmodifier.nugetrepositoryurlmodifier": [
+      "1.0.0",
+      "1.0.1",
+      "1.0.2",
+      "1.0.3"
+    ],
+    "nugetrepositoryurlmodifier": [
+      "1.0.0",
+      "1.0.1",
+      "1.0.2",
+      "1.0.3"
+    ]
+  },
+  "warnings": []
+}

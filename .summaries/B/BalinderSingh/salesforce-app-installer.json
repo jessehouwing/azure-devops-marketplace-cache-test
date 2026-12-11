@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "BalinderSingh",
+  "extension": "salesforce-app-installer",
+  "sourceTree": "66cf580385084f979628e0a24863385c037a4351",
+  "tasks": {
+    "02a46a61-9ec0-448d-b217-92a10a7e663f": [
+      "0.1.0",
+      "0.2.0",
+      "0.3.0"
+    ],
+    "balindersingh.salesforce-app-installer.salesforce-app-installer-task.02a46a61-9ec0-448d-b217-92a10a7e663f": [
+      "0.1.0",
+      "0.2.0",
+      "0.3.0"
+    ],
+    "balindersingh.salesforce-app-installer.salesforce-app-installer-task.salesforce-app-installer": [
+      "0.1.0",
+      "0.2.0",
+      "0.3.0"
+    ],
+    "salesforce-app-installer": [
+      "0.1.0",
+      "0.2.0",
+      "0.3.0"
+    ]
+  },
+  "warnings": []
+}

@@ -1,0 +1,94 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "jungeriusit",
+  "extension": "jungit-choco",
+  "sourceTree": "62bb47b541b663758c31b678ce69f3e0e5ca806d",
+  "tasks": {
+    "5a0c2b6f-5503-4ec8-9d79-8d78f31eb1fb": [
+      "1.0.1",
+      "1.0.2",
+      "1.0.3",
+      "1.0.5",
+      "1.0.7",
+      "1.0.8",
+      "1.1.0",
+      "1.1.1"
+    ],
+    "chocoinstallpackage": [
+      "1.0.1",
+      "1.0.2",
+      "1.0.3",
+      "1.0.5",
+      "1.0.7",
+      "1.0.8",
+      "1.1.0",
+      "1.1.1"
+    ],
+    "chocolateyinstalled": [
+      "1.0.1",
+      "1.0.2"
+    ],
+    "chocolateyinstaller": [
+      "1.0.3",
+      "1.0.6",
+      "1.0.7",
+      "1.0.8",
+      "1.1.0",
+      "1.1.1"
+    ],
+    "e199cc5f-e83c-4ca1-875c-90f30ae23560": [
+      "1.0.1",
+      "1.0.2",
+      "1.0.3",
+      "1.0.6",
+      "1.0.7",
+      "1.0.8",
+      "1.1.0",
+      "1.1.1"
+    ],
+    "jungeriusit.jungit-choco.jungit-chocoinstalled.chocolateyinstalled": [
+      "1.0.1",
+      "1.0.2"
+    ],
+    "jungeriusit.jungit-choco.jungit-chocoinstalled.chocolateyinstaller": [
+      "1.0.3",
+      "1.0.6",
+      "1.0.7",
+      "1.0.8",
+      "1.1.0",
+      "1.1.1"
+    ],
+    "jungeriusit.jungit-choco.jungit-chocoinstalled.e199cc5f-e83c-4ca1-875c-90f30ae23560": [
+      "1.0.1",
+      "1.0.2",
+      "1.0.3",
+      "1.0.6",
+      "1.0.7",
+      "1.0.8",
+      "1.1.0",
+      "1.1.1"
+    ],
+    "jungeriusit.jungit-choco.jungit-chocoinstaller.5a0c2b6f-5503-4ec8-9d79-8d78f31eb1fb": [
+      "1.0.1",
+      "1.0.2",
+      "1.0.3",
+      "1.0.5",
+      "1.0.7",
+      "1.0.8",
+      "1.1.0",
+      "1.1.1"
+    ],
+    "jungeriusit.jungit-choco.jungit-chocoinstaller.chocoinstallpackage": [
+      "1.0.1",
+      "1.0.2",
+      "1.0.3",
+      "1.0.5",
+      "1.0.7",
+      "1.0.8",
+      "1.1.0",
+      "1.1.1"
+    ]
+  },
+  "warnings": []
+}

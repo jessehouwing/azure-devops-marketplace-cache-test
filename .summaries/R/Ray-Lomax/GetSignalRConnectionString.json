@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "Ray-Lomax",
+  "extension": "GetSignalRConnectionString",
+  "sourceTree": "b28153764d7e3e935b4f41835cb831c5121efba0",
+  "tasks": {
+    "61e3079b-2fe8-4c57-9863-71740530ac01": [
+      "0.0.1",
+      "0.0.2"
+    ],
+    "getsignalrconnectionstring": [
+      "0.0.1",
+      "0.0.2"
+    ],
+    "ray-lomax.getsignalrconnectionstring.custom-build-task.61e3079b-2fe8-4c57-9863-71740530ac01": [
+      "0.0.1",
+      "0.0.2"
+    ],
+    "ray-lomax.getsignalrconnectionstring.custom-build-task.getsignalrconnectionstring": [
+      "0.0.1",
+      "0.0.2"
+    ]
+  },
+  "warnings": []
+}

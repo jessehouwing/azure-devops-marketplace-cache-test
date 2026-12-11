@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "release-flow",
+  "extension": "release-flow-tools",
+  "sourceTree": "435bf0c40583e2b9613a1bb06723b0f239c76ba9",
+  "tasks": {
+    "4af5fcd1-88f7-57f6-a1b9-898cc57aaf73": [
+      "0.1.0"
+    ],
+    "release-flow.release-flow-tools.release-flow-git-version.4af5fcd1-88f7-57f6-a1b9-898cc57aaf73": [
+      "0.1.0"
+    ],
+    "release-flow.release-flow-tools.release-flow-git-version.releaseflowgitversion": [
+      "0.1.0"
+    ],
+    "releaseflowgitversion": [
+      "0.1.0"
+    ]
+  },
+  "warnings": []
+}

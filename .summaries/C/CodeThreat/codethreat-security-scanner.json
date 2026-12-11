@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "CodeThreat",
+  "extension": "codethreat-security-scanner",
+  "sourceTree": "7477362e68c0cad315ebb8fe49f4674e84e0afc0",
+  "tasks": {
+    "a1b2c3d4-e5f6-4a7b-8c9d-0e1f2a3b4c5d": [
+      "1.0.3"
+    ],
+    "codethreat.codethreat-security-scanner.codethreat-security-scan-task.a1b2c3d4-e5f6-4a7b-8c9d-0e1f2a3b4c5d": [
+      "1.0.3"
+    ],
+    "codethreat.codethreat-security-scanner.codethreat-security-scan-task.codethreatsecurityscan": [
+      "1.0.3"
+    ],
+    "codethreatsecurityscan": [
+      "1.0.3"
+    ]
+  },
+  "warnings": []
+}

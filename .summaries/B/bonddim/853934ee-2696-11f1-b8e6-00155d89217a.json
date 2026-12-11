@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "bonddim",
+  "extension": "853934ee-2696-11f1-b8e6-00155d89217a",
+  "sourceTree": "c692de18b6fd6274a54412fab8a4c40cf7c0730a",
+  "tasks": {
+    "914668a7-6bf4-460f-bca3-83db76741c0c": [
+      "0.0.1",
+      "0.0.13",
+      "0.0.26",
+      "0.0.30",
+      "0.0.43",
+      "0.0.64"
+    ],
+    "bonddim.853934ee-2696-11f1-b8e6-00155d89217a.githubtoolinstaller.914668a7-6bf4-460f-bca3-83db76741c0c": [
+      "0.0.1",
+      "0.0.13",
+      "0.0.26",
+      "0.0.30",
+      "0.0.43",
+      "0.0.64"
+    ],
+    "bonddim.853934ee-2696-11f1-b8e6-00155d89217a.githubtoolinstaller.githubtoolinstaller": [
+      "0.0.1",
+      "0.0.13",
+      "0.0.26",
+      "0.0.30",
+      "0.0.43",
+      "0.0.64"
+    ],
+    "githubtoolinstaller": [
+      "0.0.1",
+      "0.0.13",
+      "0.0.26",
+      "0.0.30",
+      "0.0.43",
+      "0.0.64"
+    ]
+  },
+  "warnings": []
+}

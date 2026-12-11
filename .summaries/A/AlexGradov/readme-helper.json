@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "AlexGradov",
+  "extension": "readme-helper",
+  "sourceTree": "92766abd08fdd32581a187531b3696bb9c71f628",
+  "tasks": {
+    "75d7bb7b-e2c7-4cf5-b09b-c58cc0742a26": [
+      "1.0.0"
+    ],
+    "adsnugetsnapshot": [
+      "1.0.0"
+    ],
+    "alexgradov.readme-helper.ads-nuget-snapshot-task.75d7bb7b-e2c7-4cf5-b09b-c58cc0742a26": [
+      "1.0.0"
+    ],
+    "alexgradov.readme-helper.ads-nuget-snapshot-task.adsnugetsnapshot": [
+      "1.0.0"
+    ]
+  },
+  "warnings": []
+}

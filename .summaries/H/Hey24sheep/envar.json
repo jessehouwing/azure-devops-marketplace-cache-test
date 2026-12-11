@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "Hey24sheep",
+  "extension": "envar",
+  "sourceTree": "b3e68151329c50b815b71bae393e9c5395463e30",
+  "tasks": {
+    "ba15421e-d1b3-4be9-92a2-c5cb7f914e28": [
+      "0.1.0",
+      "0.1.1"
+    ],
+    "environmentvariables": [
+      "0.1.0",
+      "0.1.1"
+    ],
+    "hey24sheep.envar.environmentvariables.ba15421e-d1b3-4be9-92a2-c5cb7f914e28": [
+      "0.1.0",
+      "0.1.1"
+    ],
+    "hey24sheep.envar.environmentvariables.environmentvariables": [
+      "0.1.0",
+      "0.1.1"
+    ]
+  },
+  "warnings": []
+}

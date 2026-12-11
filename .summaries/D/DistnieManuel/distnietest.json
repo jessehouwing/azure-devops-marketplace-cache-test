@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "DistnieManuel",
+  "extension": "distnietest",
+  "sourceTree": "3b23d343fd16bf9702aa532f67bd894a69222322",
+  "tasks": {
+    "0e968cb0-6bce-11eb-8577-cd64038e734a": [
+      "0.1.1"
+    ],
+    "distniemanuel.distnietest.passwordgenerator.0e968cb0-6bce-11eb-8577-cd64038e734a": [
+      "0.1.1"
+    ],
+    "distniemanuel.distnietest.passwordgenerator.passwordgenerator": [
+      "0.1.1"
+    ],
+    "passwordgenerator": [
+      "0.1.1"
+    ]
+  },
+  "warnings": []
+}

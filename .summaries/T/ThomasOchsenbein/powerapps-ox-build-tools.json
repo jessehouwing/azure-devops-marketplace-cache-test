@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "ThomasOchsenbein",
+  "extension": "powerapps-ox-build-tools",
+  "sourceTree": "880685dbcf80290e5f1e329c39b39a4852dfc109",
+  "tasks": {
+    "4112ac31-7658-4e3d-afac-bfc0ce478f80": [
+      "1.5.0",
+      "1.6.0"
+    ],
+    "b9904ee8-69bc-423d-9053-f569621262a0": [
+      "1.0.0",
+      "1.1.0"
+    ],
+    "configureservicebusendpoint": [
+      "1.5.0",
+      "1.6.0"
+    ],
+    "configurewebhook": [
+      "1.0.0",
+      "1.1.0"
+    ],
+    "thomasochsenbein.powerapps-ox-build-tools.configureservicebusendpoint-task.4112ac31-7658-4e3d-afac-bfc0ce478f80": [
+      "1.5.0",
+      "1.6.0"
+    ],
+    "thomasochsenbein.powerapps-ox-build-tools.configureservicebusendpoint-task.configureservicebusendpoint": [
+      "1.5.0",
+      "1.6.0"
+    ],
+    "thomasochsenbein.powerapps-ox-build-tools.configurewebhook-task.b9904ee8-69bc-423d-9053-f569621262a0": [
+      "1.0.0",
+      "1.1.0"
+    ],
+    "thomasochsenbein.powerapps-ox-build-tools.configurewebhook-task.configurewebhook": [
+      "1.0.0",
+      "1.1.0"
+    ]
+  },
+  "warnings": []
+}

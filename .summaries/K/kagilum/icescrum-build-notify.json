@@ -1,0 +1,110 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "kagilum",
+  "extension": "icescrum-build-notify",
+  "sourceTree": "9efdd63764cbfafec979162d98d907deb31a3556",
+  "tasks": {
+    "8fc5bab6-7d3d-44f6-bdc0-8ccccbb8f1b1": [
+      "0.1.7",
+      "0.1.9",
+      "0.2.0",
+      "0.2.1",
+      "0.3.0",
+      "0.3.1",
+      "0.4.4",
+      "1.0.0",
+      "1.0.1",
+      "1.0.2",
+      "1.0.3",
+      "1.0.5",
+      "1.0.6",
+      "1.0.7"
+    ],
+    "aa614562-18ba-4e3d-bb76-676101abf82c": [
+      "0.1.0",
+      "0.1.4",
+      "0.1.6",
+      "0.1.7",
+      "0.1.9"
+    ],
+    "icescrum-build-notify": [
+      "0.1.0",
+      "0.1.4",
+      "0.1.6",
+      "0.1.7",
+      "0.1.9",
+      "0.2.0",
+      "0.2.1",
+      "0.3.0",
+      "0.3.1",
+      "0.4.4",
+      "1.0.0",
+      "1.0.1",
+      "1.0.2",
+      "1.0.3",
+      "1.0.5",
+      "1.0.6",
+      "1.0.7"
+    ],
+    "icescrum-build-notify-ps": [
+      "0.1.0",
+      "0.1.6",
+      "0.1.7",
+      "0.1.9"
+    ],
+    "kagilum.icescrum-build-notify.icescrum-build-notify-ps.aa614562-18ba-4e3d-bb76-676101abf82c": [
+      "0.1.0",
+      "0.1.6",
+      "0.1.7",
+      "0.1.9"
+    ],
+    "kagilum.icescrum-build-notify.icescrum-build-notify-ps.icescrum-build-notify-ps": [
+      "0.1.0",
+      "0.1.6",
+      "0.1.7",
+      "0.1.9"
+    ],
+    "kagilum.icescrum-build-notify.icescrum-build-notify.8fc5bab6-7d3d-44f6-bdc0-8ccccbb8f1b1": [
+      "0.1.7",
+      "0.1.9",
+      "0.2.0",
+      "0.2.1",
+      "0.3.0",
+      "0.3.1",
+      "0.4.4",
+      "1.0.0",
+      "1.0.1",
+      "1.0.2",
+      "1.0.3",
+      "1.0.5",
+      "1.0.6",
+      "1.0.7"
+    ],
+    "kagilum.icescrum-build-notify.icescrum-build-notify.aa614562-18ba-4e3d-bb76-676101abf82c": [
+      "0.1.0",
+      "0.1.4",
+      "0.1.6"
+    ],
+    "kagilum.icescrum-build-notify.icescrum-build-notify.icescrum-build-notify": [
+      "0.1.0",
+      "0.1.4",
+      "0.1.6",
+      "0.1.7",
+      "0.1.9",
+      "0.2.0",
+      "0.2.1",
+      "0.3.0",
+      "0.3.1",
+      "0.4.4",
+      "1.0.0",
+      "1.0.1",
+      "1.0.2",
+      "1.0.3",
+      "1.0.5",
+      "1.0.6",
+      "1.0.7"
+    ]
+  },
+  "warnings": []
+}

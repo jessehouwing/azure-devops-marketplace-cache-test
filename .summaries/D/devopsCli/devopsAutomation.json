@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "devopsCli",
+  "extension": "devopsAutomation",
+  "sourceTree": "3a916577b71cec7458c6e53543d6cb27244db658",
+  "tasks": {
+    "93d3b67e-7ee6-4405-b47b-ee597ac58c61": [
+      "0.1.1"
+    ],
+    "devopscli.devopsautomation.custom-build-release-task.93d3b67e-7ee6-4405-b47b-ee597ac58c61": [
+      "0.1.1"
+    ],
+    "devopscli.devopsautomation.custom-build-release-task.staleworkitem": [
+      "0.1.1"
+    ],
+    "staleworkitem": [
+      "0.1.1"
+    ]
+  },
+  "warnings": []
+}

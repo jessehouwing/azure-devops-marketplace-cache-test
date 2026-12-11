@@ -1,0 +1,62 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "abozar",
+  "extension": "GenAIAdvancedPRReviewerBeta",
+  "sourceTree": "5b90e6bba77a05b071aa7f3ae2f1e4521cf5ddb8",
+  "tasks": {
+    "abozar.genaiadvancedprreviewerbeta.genaiadvancedprreviewerbeta.b1b2c3d4-c4a6-11ed-87f6-d1f44a1fead2": [
+      "3.0.0",
+      "3.1.0",
+      "3.2.0",
+      "3.3.0",
+      "3.4.0",
+      "3.5.0",
+      "3.6.0",
+      "3.7.0",
+      "3.8.0",
+      "3.9.0",
+      "3.10.0"
+    ],
+    "abozar.genaiadvancedprreviewerbeta.genaiadvancedprreviewerbeta.genaiadvancedprreviewerbeta": [
+      "3.0.0",
+      "3.1.0",
+      "3.2.0",
+      "3.3.0",
+      "3.4.0",
+      "3.5.0",
+      "3.6.0",
+      "3.7.0",
+      "3.8.0",
+      "3.9.0",
+      "3.10.0"
+    ],
+    "b1b2c3d4-c4a6-11ed-87f6-d1f44a1fead2": [
+      "3.0.0",
+      "3.1.0",
+      "3.2.0",
+      "3.3.0",
+      "3.4.0",
+      "3.5.0",
+      "3.6.0",
+      "3.7.0",
+      "3.8.0",
+      "3.9.0",
+      "3.10.0"
+    ],
+    "genaiadvancedprreviewerbeta": [
+      "3.0.0",
+      "3.1.0",
+      "3.2.0",
+      "3.3.0",
+      "3.4.0",
+      "3.5.0",
+      "3.6.0",
+      "3.7.0",
+      "3.8.0",
+      "3.9.0",
+      "3.10.0"
+    ]
+  },
+  "warnings": []
+}

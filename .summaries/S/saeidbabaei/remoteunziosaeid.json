@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "saeidbabaei",
+  "extension": "remoteunziosaeid",
+  "sourceTree": "43fe263b416ea82b22c53d4ab904c4e6d77dfc38",
+  "tasks": {
+    "f249e4c0-fce8-11e6-98ef-7f35e49b2dc4": [
+      "1.0.0"
+    ],
+    "remoteunzip": [
+      "1.0.0"
+    ],
+    "saeidbabaei.remoteunziosaeid.remoteunzip-saeidbabaei.f249e4c0-fce8-11e6-98ef-7f35e49b2dc4": [
+      "1.0.0"
+    ],
+    "saeidbabaei.remoteunziosaeid.remoteunzip-saeidbabaei.remoteunzip": [
+      "1.0.0"
+    ]
+  },
+  "warnings": []
+}

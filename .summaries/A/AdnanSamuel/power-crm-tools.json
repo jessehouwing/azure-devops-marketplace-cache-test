@@ -1,0 +1,126 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "AdnanSamuel",
+  "extension": "power-crm-tools",
+  "sourceTree": "922f30792b5e374651534ebd77865b3f408ed537",
+  "tasks": {
+    "122796cd-516d-1023-aff1-ca58da24e2b7": [
+      "1.0.5",
+      "1.0.14"
+    ],
+    "1267a6d2-4ccf-4247-99ea-5231286a4573": [
+      "1.1.0",
+      "1.1.1"
+    ],
+    "1567a6d2-4ccf-4247-99ea-5231286a4573": [
+      "1.0.0"
+    ],
+    "8ddb9295-7a56-4c85-95ad-7bdd31b8c49f": [
+      "1.0.3"
+    ],
+    "942765cd-526d-4024-aff1-cd58da54e2b4": [
+      "1.0.5"
+    ],
+    "adnansamuel.power-crm-tools.power-crm-service-endpoint-task.ddcc8973-36eb-47fb-8d52-0ac405ef1d65": [
+      "1.0.3"
+    ],
+    "adnansamuel.power-crm-tools.power-crm-service-endpoint-task.power-crm-service-endpoint-task": [
+      "1.0.3"
+    ],
+    "adnansamuel.power-crm-tools.power-crm-tools-installer-task.1567a6d2-4ccf-4247-99ea-5231286a4573": [
+      "1.0.0"
+    ],
+    "adnansamuel.power-crm-tools.power-crm-tools-installer-task.power-crm-tools-installer-task": [
+      "1.0.0"
+    ],
+    "adnansamuel.power-crm-tools.power-crm-tools-register-image1.fb61ed1d-442b-4018-bb46-e54afe16e262": [
+      "1.0.3",
+      "1.0.4"
+    ],
+    "adnansamuel.power-crm-tools.power-crm-tools-register-image1.power-crm-tools-register-image1": [
+      "1.0.3",
+      "1.0.4"
+    ],
+    "adnansamuel.power-crm-tools.power-crm-tools-register-step.122796cd-516d-1023-aff1-ca58da24e2b7": [
+      "1.0.5",
+      "1.0.14"
+    ],
+    "adnansamuel.power-crm-tools.power-crm-tools-register-step.power-crm-tools-register-step": [
+      "1.0.5",
+      "1.0.14"
+    ],
+    "adnansamuel.power-crm-tools.power-crm-tools-register-webhook.942765cd-526d-4024-aff1-cd58da54e2b4": [
+      "1.0.5"
+    ],
+    "adnansamuel.power-crm-tools.power-crm-tools-register-webhook.power-crm-tools-register-webhook": [
+      "1.0.5"
+    ],
+    "adnansamuel.power-crm-tools.power-crm-tools-webapi-installer.1267a6d2-4ccf-4247-99ea-5231286a4573": [
+      "1.1.0",
+      "1.1.1"
+    ],
+    "adnansamuel.power-crm-tools.power-crm-tools-webapi-installer.power-crm-tools-webapi-installer": [
+      "1.1.0",
+      "1.1.1"
+    ],
+    "adnansamuel.power-crm-tools.power-crm-tools-webapi-register-image.8ddb9295-7a56-4c85-95ad-7bdd31b8c49f": [
+      "1.0.3"
+    ],
+    "adnansamuel.power-crm-tools.power-crm-tools-webapi-register-image.power-crm-tools-webapi-register-image": [
+      "1.0.3"
+    ],
+    "adnansamuel.power-crm-tools.power-crm-tools-webapi-register-step.d2e221af-671c-4a4c-9f8b-49dc1c77a696": [
+      "1.0.8",
+      "1.2.7",
+      "1.2.9"
+    ],
+    "adnansamuel.power-crm-tools.power-crm-tools-webapi-register-step.power-crm-tools-webapi-register-step": [
+      "1.0.8",
+      "1.2.7",
+      "1.2.9"
+    ],
+    "d2e221af-671c-4a4c-9f8b-49dc1c77a696": [
+      "1.0.8",
+      "1.2.7",
+      "1.2.9"
+    ],
+    "ddcc8973-36eb-47fb-8d52-0ac405ef1d65": [
+      "1.0.3"
+    ],
+    "fb61ed1d-442b-4018-bb46-e54afe16e262": [
+      "1.0.3",
+      "1.0.4"
+    ],
+    "power-crm-service-endpoint-task": [
+      "1.0.3"
+    ],
+    "power-crm-tools-installer-task": [
+      "1.0.0"
+    ],
+    "power-crm-tools-register-image1": [
+      "1.0.3",
+      "1.0.4"
+    ],
+    "power-crm-tools-register-step": [
+      "1.0.5",
+      "1.0.14"
+    ],
+    "power-crm-tools-register-webhook": [
+      "1.0.5"
+    ],
+    "power-crm-tools-webapi-installer": [
+      "1.1.0",
+      "1.1.1"
+    ],
+    "power-crm-tools-webapi-register-image": [
+      "1.0.3"
+    ],
+    "power-crm-tools-webapi-register-step": [
+      "1.0.8",
+      "1.2.7",
+      "1.2.9"
+    ]
+  },
+  "warnings": []
+}

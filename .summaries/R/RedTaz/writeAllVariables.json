@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "RedTaz",
+  "extension": "writeAllVariables",
+  "sourceTree": "f02fe2a21a8cf2421549962d04a28c069870938e",
+  "tasks": {
+    "b2e0a66a-1021-4eea-b6df-0e5340fb555b": [
+      "1.0.0"
+    ],
+    "redtaz.writeallvariables.writeallvariables.b2e0a66a-1021-4eea-b6df-0e5340fb555b": [
+      "1.0.0"
+    ],
+    "redtaz.writeallvariables.writeallvariables.writeallvariables": [
+      "1.0.0"
+    ],
+    "writeallvariables": [
+      "1.0.0"
+    ]
+  },
+  "warnings": []
+}

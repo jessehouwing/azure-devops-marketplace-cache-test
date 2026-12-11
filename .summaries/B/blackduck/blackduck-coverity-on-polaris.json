@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "blackduck",
+  "extension": "blackduck-coverity-on-polaris",
+  "sourceTree": "d31b4f5e9a9cf1713d5d56f49db9015249cf715a",
+  "tasks": {
+    "blackduck.blackduck-coverity-on-polaris.blackduck-coverity-on-polaris-task.blackduckcoverityonpolaris": [
+      "2.0.0",
+      "2.0.1"
+    ],
+    "blackduck.blackduck-coverity-on-polaris.blackduck-coverity-on-polaris-task.d601ab42-d5b3-470c-b1af-0a80fb80c8be": [
+      "2.0.0",
+      "2.0.1"
+    ],
+    "blackduckcoverityonpolaris": [
+      "2.0.0",
+      "2.0.1"
+    ],
+    "d601ab42-d5b3-470c-b1af-0a80fb80c8be": [
+      "2.0.0",
+      "2.0.1"
+    ]
+  },
+  "warnings": []
+}

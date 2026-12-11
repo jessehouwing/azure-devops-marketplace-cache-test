@@ -1,0 +1,82 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "Massdriver",
+  "extension": "mass-cli",
+  "sourceTree": "f1db2aeed6e2aa76cf522689406b19ce3ab681d2",
+  "tasks": {
+    "4a917ff7-b14b-4015-98fa-1fd0f084cb7e": [
+      "0.1.0"
+    ],
+    "586c62b2-a7bc-4b3d-8468-4095a3cea9e7": [
+      "0.1.0"
+    ],
+    "67cace92-3e6d-45a5-a486-1ba7c27ace48": [
+      "0.1.0",
+      "0.1.1"
+    ],
+    "8c5ba229-94e9-434c-86d0-f10f1e54fc26": [
+      "0.1.0",
+      "0.2.0",
+      "0.2.1"
+    ],
+    "e47034a5-a5e4-4159-ac8e-26aa1981b1ec": [
+      "0.1.0"
+    ],
+    "mass-app-deploy": [
+      "0.1.0"
+    ],
+    "mass-app-patch": [
+      "0.1.0",
+      "0.1.1"
+    ],
+    "mass-bundle-publish": [
+      "0.1.0"
+    ],
+    "mass-cli-install": [
+      "0.1.0"
+    ],
+    "mass-image-push": [
+      "0.1.0",
+      "0.2.0",
+      "0.2.1"
+    ],
+    "massdriver.mass-cli.mass-app-deploy.4a917ff7-b14b-4015-98fa-1fd0f084cb7e": [
+      "0.1.0"
+    ],
+    "massdriver.mass-cli.mass-app-deploy.mass-app-deploy": [
+      "0.1.0"
+    ],
+    "massdriver.mass-cli.mass-app-patch.67cace92-3e6d-45a5-a486-1ba7c27ace48": [
+      "0.1.0",
+      "0.1.1"
+    ],
+    "massdriver.mass-cli.mass-app-patch.mass-app-patch": [
+      "0.1.0",
+      "0.1.1"
+    ],
+    "massdriver.mass-cli.mass-bundle-publish.e47034a5-a5e4-4159-ac8e-26aa1981b1ec": [
+      "0.1.0"
+    ],
+    "massdriver.mass-cli.mass-bundle-publish.mass-bundle-publish": [
+      "0.1.0"
+    ],
+    "massdriver.mass-cli.mass-cli-install.586c62b2-a7bc-4b3d-8468-4095a3cea9e7": [
+      "0.1.0"
+    ],
+    "massdriver.mass-cli.mass-cli-install.mass-cli-install": [
+      "0.1.0"
+    ],
+    "massdriver.mass-cli.mass-image-push.8c5ba229-94e9-434c-86d0-f10f1e54fc26": [
+      "0.1.0",
+      "0.2.0",
+      "0.2.1"
+    ],
+    "massdriver.mass-cli.mass-image-push.mass-image-push": [
+      "0.1.0",
+      "0.2.0",
+      "0.2.1"
+    ]
+  },
+  "warnings": []
+}

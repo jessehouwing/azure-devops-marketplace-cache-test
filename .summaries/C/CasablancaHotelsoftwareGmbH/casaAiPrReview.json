@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "CasablancaHotelsoftwareGmbH",
+  "extension": "casaAiPrReview",
+  "sourceTree": "d706e2cf8f254bd5e8bff5ab41e04e3b4088c511",
+  "tasks": {
+    "5432c400-2bcf-4cb8-ab1a-0025ae0c3560": [
+      "0.1.10",
+      "0.1.11",
+      "0.1.12"
+    ],
+    "962a2b6e-0555-477b-b8dc-40a7af3f0c8b": [
+      "0.1.10"
+    ],
+    "aipullrequestreview": [
+      "0.1.10"
+    ],
+    "casaaiprreview": [
+      "0.1.10",
+      "0.1.11",
+      "0.1.12"
+    ],
+    "casablancahotelsoftwaregmbh.casaaiprreview.casaaiprreview.5432c400-2bcf-4cb8-ab1a-0025ae0c3560": [
+      "0.1.10",
+      "0.1.11",
+      "0.1.12"
+    ],
+    "casablancahotelsoftwaregmbh.casaaiprreview.casaaiprreview.casaaiprreview": [
+      "0.1.10",
+      "0.1.11",
+      "0.1.12"
+    ],
+    "casablancahotelsoftwaregmbh.casaaiprreview.gptpullrequestreview.962a2b6e-0555-477b-b8dc-40a7af3f0c8b": [
+      "0.1.10"
+    ],
+    "casablancahotelsoftwaregmbh.casaaiprreview.gptpullrequestreview.aipullrequestreview": [
+      "0.1.10"
+    ]
+  },
+  "warnings": []
+}

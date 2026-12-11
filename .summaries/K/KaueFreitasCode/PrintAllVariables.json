@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "KaueFreitasCode",
+  "extension": "PrintAllVariables",
+  "sourceTree": "cfb791f8d3b6b4241368b6b31c018b163d0d99c8",
+  "tasks": {
+    "e24e79be-5447-45e2-8387-13bed879d2f4": [
+      "1.0.0",
+      "1.0.6",
+      "1.0.7",
+      "1.0.8",
+      "1.0.9"
+    ],
+    "kauefreitascode.printallvariables.printallvariables.e24e79be-5447-45e2-8387-13bed879d2f4": [
+      "1.0.0",
+      "1.0.6",
+      "1.0.7",
+      "1.0.8",
+      "1.0.9"
+    ],
+    "kauefreitascode.printallvariables.printallvariables.printallvariables": [
+      "1.0.0",
+      "1.0.6",
+      "1.0.7",
+      "1.0.8",
+      "1.0.9"
+    ],
+    "printallvariables": [
+      "1.0.0",
+      "1.0.6",
+      "1.0.7",
+      "1.0.8",
+      "1.0.9"
+    ]
+  },
+  "warnings": []
+}

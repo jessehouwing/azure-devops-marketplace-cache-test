@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "Lemoinek",
+  "extension": "IISutilities",
+  "sourceTree": "8bc5ab963ef430b23ee0413891c7f6410619f5de",
+  "tasks": {
+    "07b4d0b0-ff24-40ca-a97a-24a8ded84422": [
+      "0.1.0",
+      "0.1.55",
+      "0.1.56",
+      "0.1.57",
+      "0.1.58",
+      "0.1.59",
+      "0.1.60",
+      "0.1.61"
+    ],
+    "iisutilities": [
+      "0.1.0",
+      "0.1.55",
+      "0.1.56",
+      "0.1.57",
+      "0.1.58",
+      "0.1.59",
+      "0.1.60",
+      "0.1.61"
+    ],
+    "lemoinek.iisutilities.iisutilities.07b4d0b0-ff24-40ca-a97a-24a8ded84422": [
+      "0.1.0",
+      "0.1.55",
+      "0.1.56",
+      "0.1.57",
+      "0.1.58",
+      "0.1.59",
+      "0.1.60",
+      "0.1.61"
+    ],
+    "lemoinek.iisutilities.iisutilities.iisutilities": [
+      "0.1.0",
+      "0.1.55",
+      "0.1.56",
+      "0.1.57",
+      "0.1.58",
+      "0.1.59",
+      "0.1.60",
+      "0.1.61"
+    ]
+  },
+  "warnings": []
+}

@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "SalusaSecundus",
+  "extension": "salusa-secundus-training-grounds",
+  "sourceTree": "e3fba8df24b9143344f4516db44991565dc60c17",
+  "tasks": {
+    "a0d38a2c-522d-4ece-973f-1cf9b6ea158c": [
+      "0.202.0"
+    ],
+    "salusainstaller": [
+      "0.202.0"
+    ],
+    "salusasecundus.salusa-secundus-training-grounds.custom-salusa-secundus-installer-task.a0d38a2c-522d-4ece-973f-1cf9b6ea158c": [
+      "0.202.0"
+    ],
+    "salusasecundus.salusa-secundus-training-grounds.custom-salusa-secundus-installer-task.salusainstaller": [
+      "0.202.0"
+    ]
+  },
+  "warnings": []
+}

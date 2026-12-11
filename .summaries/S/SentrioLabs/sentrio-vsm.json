@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "SentrioLabs",
+  "extension": "sentrio-vsm",
+  "sourceTree": "bb2af3bd2ccb42e2e06052a1123f29b4362f1a9b",
+  "tasks": {
+    "858dbeb2-e354-4326-b506-6f506406e164": [
+      "0.1.0"
+    ],
+    "858dbeb2-e354-4326-b506-6f506406e555": [
+      "0.1.0",
+      "0.2.0",
+      "1.0.0",
+      "1.0.1",
+      "1.0.2"
+    ],
+    "sentriodeploy": [
+      "0.1.0"
+    ],
+    "sentriolabs.sentrio-vsm.sentrio-deploy-task.858dbeb2-e354-4326-b506-6f506406e164": [
+      "0.1.0"
+    ],
+    "sentriolabs.sentrio-vsm.sentrio-deploy-task.sentriodeploy": [
+      "0.1.0"
+    ],
+    "sentriolabs.sentrio-vsm.sentrio-sonarqube-task.858dbeb2-e354-4326-b506-6f506406e555": [
+      "0.1.0",
+      "0.2.0",
+      "1.0.0",
+      "1.0.1",
+      "1.0.2"
+    ],
+    "sentriolabs.sentrio-vsm.sentrio-sonarqube-task.sentriosonarqube": [
+      "0.1.0",
+      "0.2.0",
+      "1.0.0",
+      "1.0.1",
+      "1.0.2"
+    ],
+    "sentriosonarqube": [
+      "0.1.0",
+      "0.2.0",
+      "1.0.0",
+      "1.0.1",
+      "1.0.2"
+    ]
+  },
+  "warnings": []
+}

@@ -1,0 +1,218 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "isaacabraham",
+  "extension": "fsharp-helpers-extension",
+  "sourceTree": "36d1ac22163688964e1d0e407ac182e7b2ff2956",
+  "tasks": {
+    "1ba72b0a-f476-4a91-90a0-b8e7a0cc4337": [
+      "0.1.0",
+      "0.1.1",
+      "0.1.2",
+      "0.2.0",
+      "0.3.0",
+      "0.3.1",
+      "0.4.0",
+      "0.4.1",
+      "1.0.0"
+    ],
+    "1ba72b0a-f476-4a91-90a0-b8e7a0cc4338": [
+      "0.1.0",
+      "0.2.0",
+      "0.3.0",
+      "0.4.0",
+      "0.4.5"
+    ],
+    "1ba72b0a-f476-4a91-90a0-b8e7a0cc4339": [
+      "0.1.0",
+      "0.1.1",
+      "0.1.2",
+      "0.1.4",
+      "1.0.0",
+      "1.0.1",
+      "1.0.3",
+      "1.0.4",
+      "1.0.5",
+      "1.0.6",
+      "1.0.7"
+    ],
+    "26d2a628-d5fe-4d5a-943d-33c78b2d76f3": [
+      "1.0.0",
+      "1.0.5"
+    ],
+    "33416f37-5fe8-488d-a2aa-48f52e7a14f9": [
+      "0.1.0",
+      "0.2.0",
+      "0.2.5"
+    ],
+    "5bfdd7ca-9bf4-40f7-b753-fd674e7ff85c": [
+      "0.1.1",
+      "0.2.0",
+      "0.2.5"
+    ],
+    "a2dadf20-1a83-4220-a4ee-b52f6c77f3cf": [
+      "1.0.2",
+      "1.0.8"
+    ],
+    "fake5": [
+      "1.0.2",
+      "1.0.8"
+    ],
+    "fake5vault": [
+      "1.0.0",
+      "1.0.5"
+    ],
+    "fakerunner": [
+      "0.1.0",
+      "1.0.0",
+      "1.0.1",
+      "1.0.3",
+      "1.0.4",
+      "1.0.5",
+      "1.0.6",
+      "1.0.7"
+    ],
+    "faketask": [
+      "0.1.0",
+      "0.1.1",
+      "0.1.2",
+      "0.1.4"
+    ],
+    "fsharpscript": [
+      "0.1.0",
+      "0.1.1",
+      "0.1.2",
+      "0.2.0",
+      "0.3.0",
+      "0.3.1",
+      "0.4.0",
+      "0.4.1",
+      "1.0.0"
+    ],
+    "isaacabraham.fsharp-helpers-extension.1ba72b0a-f476-4a91-90a0-b8e7a0cc4337.1ba72b0a-f476-4a91-90a0-b8e7a0cc4337": [
+      "0.1.0",
+      "0.1.1",
+      "0.1.2",
+      "0.2.0",
+      "0.3.0",
+      "0.3.1",
+      "0.4.0",
+      "0.4.1",
+      "1.0.0"
+    ],
+    "isaacabraham.fsharp-helpers-extension.1ba72b0a-f476-4a91-90a0-b8e7a0cc4337.fsharpscript": [
+      "0.1.0",
+      "0.1.1",
+      "0.1.2",
+      "0.2.0",
+      "0.3.0",
+      "0.3.1",
+      "0.4.0",
+      "0.4.1",
+      "1.0.0"
+    ],
+    "isaacabraham.fsharp-helpers-extension.1ba72b0a-f476-4a91-90a0-b8e7a0cc4338.1ba72b0a-f476-4a91-90a0-b8e7a0cc4338": [
+      "0.1.0",
+      "0.2.0",
+      "0.3.0",
+      "0.4.0",
+      "0.4.5"
+    ],
+    "isaacabraham.fsharp-helpers-extension.1ba72b0a-f476-4a91-90a0-b8e7a0cc4338.paketrestore": [
+      "0.1.0",
+      "0.2.0",
+      "0.3.0",
+      "0.4.0",
+      "0.4.5"
+    ],
+    "isaacabraham.fsharp-helpers-extension.1ba72b0a-f476-4a91-90a0-b8e7a0cc4338.paketrestoretask": [
+      "0.1.0"
+    ],
+    "isaacabraham.fsharp-helpers-extension.1ba72b0a-f476-4a91-90a0-b8e7a0cc4339.1ba72b0a-f476-4a91-90a0-b8e7a0cc4339": [
+      "0.1.0",
+      "0.1.1",
+      "0.1.2",
+      "0.1.4",
+      "1.0.0",
+      "1.0.1",
+      "1.0.3",
+      "1.0.4",
+      "1.0.5",
+      "1.0.6",
+      "1.0.7"
+    ],
+    "isaacabraham.fsharp-helpers-extension.1ba72b0a-f476-4a91-90a0-b8e7a0cc4339.fakerunner": [
+      "0.1.0",
+      "1.0.0",
+      "1.0.1",
+      "1.0.3",
+      "1.0.4",
+      "1.0.5",
+      "1.0.6",
+      "1.0.7"
+    ],
+    "isaacabraham.fsharp-helpers-extension.1ba72b0a-f476-4a91-90a0-b8e7a0cc4339.faketask": [
+      "0.1.0",
+      "0.1.1",
+      "0.1.2",
+      "0.1.4"
+    ],
+    "isaacabraham.fsharp-helpers-extension.26d2a628-d5fe-4d5a-943d-33c78b2d76f3.26d2a628-d5fe-4d5a-943d-33c78b2d76f3": [
+      "1.0.0",
+      "1.0.5"
+    ],
+    "isaacabraham.fsharp-helpers-extension.26d2a628-d5fe-4d5a-943d-33c78b2d76f3.fake5vault": [
+      "1.0.0",
+      "1.0.5"
+    ],
+    "isaacabraham.fsharp-helpers-extension.33416f37-5fe8-488d-a2aa-48f52e7a14f9.33416f37-5fe8-488d-a2aa-48f52e7a14f9": [
+      "0.1.0",
+      "0.2.0",
+      "0.2.5"
+    ],
+    "isaacabraham.fsharp-helpers-extension.33416f37-5fe8-488d-a2aa-48f52e7a14f9.paketcredentialcleanup": [
+      "0.1.0",
+      "0.2.0",
+      "0.2.5"
+    ],
+    "isaacabraham.fsharp-helpers-extension.5bfdd7ca-9bf4-40f7-b753-fd674e7ff85c.5bfdd7ca-9bf4-40f7-b753-fd674e7ff85c": [
+      "0.1.1",
+      "0.2.0",
+      "0.2.5"
+    ],
+    "isaacabraham.fsharp-helpers-extension.5bfdd7ca-9bf4-40f7-b753-fd674e7ff85c.setcredentialmanager": [
+      "0.1.1",
+      "0.2.0",
+      "0.2.5"
+    ],
+    "isaacabraham.fsharp-helpers-extension.a2dadf20-1a83-4220-a4ee-b52f6c77f3cf.a2dadf20-1a83-4220-a4ee-b52f6c77f3cf": [
+      "1.0.2",
+      "1.0.8"
+    ],
+    "isaacabraham.fsharp-helpers-extension.a2dadf20-1a83-4220-a4ee-b52f6c77f3cf.fake5": [
+      "1.0.2",
+      "1.0.8"
+    ],
+    "paketcredentialcleanup": [
+      "0.1.0",
+      "0.2.0",
+      "0.2.5"
+    ],
+    "paketrestore": [
+      "0.1.0",
+      "0.2.0",
+      "0.3.0",
+      "0.4.0",
+      "0.4.5"
+    ],
+    "paketrestoretask": [
+      "0.1.0"
+    ],
+    "setcredentialmanager": [
+      "0.1.1",
+      "0.2.0",
+      "0.2.5"
+    ]
+  },
+  "warnings": []
+}

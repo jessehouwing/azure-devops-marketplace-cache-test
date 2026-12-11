@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "anjalisingh0310",
+  "extension": "cavisson-scanner1",
+  "sourceTree": "9eda1421c9b049dbbbb22228babd23f2edf117e3",
+  "tasks": {
+    "anjalisingh0310.cavisson-scanner1.cavisson-scanner-task.cavissonscanprojects": [
+      "1.0.0",
+      "1.0.7"
+    ],
+    "anjalisingh0310.cavisson-scanner1.cavisson-scanner-task.f3b2a6f2-8c9e-4f5b-9d77-123456789abc": [
+      "1.0.0",
+      "1.0.7"
+    ],
+    "cavissonscanprojects": [
+      "1.0.0",
+      "1.0.7"
+    ],
+    "f3b2a6f2-8c9e-4f5b-9d77-123456789abc": [
+      "1.0.0",
+      "1.0.7"
+    ]
+  },
+  "warnings": []
+}

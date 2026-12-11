@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "finite-state",
+  "extension": "third-party-upload",
+  "sourceTree": "3e4877b29f7c4c9f9fa12bf6a725c91de2a4aefa",
+  "tasks": {
+    "4dab1a3f-7508-4b4e-92ff-4d7a7b653ab8": [
+      "0.0.1",
+      "1.0.0",
+      "1.0.1",
+      "1.0.3",
+      "1.0.4"
+    ],
+    "finite-state-third-party-upload": [
+      "0.0.1",
+      "1.0.0",
+      "1.0.1",
+      "1.0.3",
+      "1.0.4"
+    ],
+    "finite-state.third-party-upload.thirdpartyupload.4dab1a3f-7508-4b4e-92ff-4d7a7b653ab8": [
+      "0.0.1",
+      "1.0.0",
+      "1.0.1",
+      "1.0.3",
+      "1.0.4"
+    ],
+    "finite-state.third-party-upload.thirdpartyupload.finite-state-third-party-upload": [
+      "0.0.1",
+      "1.0.0",
+      "1.0.1",
+      "1.0.3",
+      "1.0.4"
+    ]
+  },
+  "warnings": []
+}

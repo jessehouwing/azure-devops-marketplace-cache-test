@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "RencoreGmbH",
+  "extension": "35D26A04-CE95-461E-B5CE-8438D43792DCSPCAF",
+  "sourceTree": "b129f12be186aa59ca8fab9fce2665a456e4de7c",
+  "tasks": {
+    "35d26a04-ce95-461e-b5ce-8438d43792dc": [
+      "7.8.9",
+      "7.8.10",
+      "7.8.12",
+      "7.8.15",
+      "7.14.1",
+      "7.15.1"
+    ],
+    "rencoregmbh.35d26a04-ce95-461e-b5ce-8438d43792dcspcaf.35d26a04-ce95-461e-b5ce-8438d43792dcspcafcontrib.35d26a04-ce95-461e-b5ce-8438d43792dc": [
+      "7.8.9",
+      "7.8.10",
+      "7.8.12",
+      "7.8.15",
+      "7.14.1",
+      "7.15.1"
+    ],
+    "rencoregmbh.35d26a04-ce95-461e-b5ce-8438d43792dcspcaf.35d26a04-ce95-461e-b5ce-8438d43792dcspcafcontrib.spcafanalysistaskazuredevops": [
+      "7.8.9",
+      "7.8.10",
+      "7.8.12",
+      "7.8.15",
+      "7.14.1",
+      "7.15.1"
+    ],
+    "spcafanalysistaskazuredevops": [
+      "7.8.9",
+      "7.8.10",
+      "7.8.12",
+      "7.8.15",
+      "7.14.1",
+      "7.15.1"
+    ]
+  },
+  "warnings": []
+}

@@ -1,0 +1,114 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "Shiftleft-SecureSoftwareEngineering",
+  "extension": "kiuwan-analysis-extension-Shiftleft",
+  "sourceTree": "d17e0387b73772170d09e3229611a9a441053c81",
+  "tasks": {
+    "ba779fde-74c7-11ee-b962-0242ac120002": [
+      "2.5.3",
+      "2.5.4",
+      "2.5.5",
+      "2.5.6",
+      "2.5.7",
+      "2.6.0",
+      "2.6.1",
+      "2.6.2",
+      "2.6.6",
+      "2.6.7"
+    ],
+    "f2b08b72-74c7-11ee-b962-0242ac120002": [
+      "2.5.3",
+      "2.5.4",
+      "2.5.5",
+      "2.5.6",
+      "2.5.7",
+      "2.6.0",
+      "2.6.1",
+      "2.6.2",
+      "2.6.6",
+      "2.6.7"
+    ],
+    "kiuwan-baseline-analysis-task": [
+      "2.5.3"
+    ],
+    "kiuwan-delivery-analysis-task": [
+      "2.5.3"
+    ],
+    "shiftleft-kiuwan-audit-task": [
+      "2.5.4",
+      "2.5.5",
+      "2.5.6",
+      "2.5.7",
+      "2.6.0",
+      "2.6.1",
+      "2.6.2",
+      "2.6.6",
+      "2.6.7"
+    ],
+    "shiftleft-kiuwan-baseline-analysis-task": [
+      "2.5.4",
+      "2.5.5",
+      "2.5.6",
+      "2.5.7",
+      "2.6.0",
+      "2.6.1",
+      "2.6.2",
+      "2.6.6",
+      "2.6.7"
+    ],
+    "shiftleft-securesoftwareengineering.kiuwan-analysis-extension-shiftleft.kiuwan-bl-analysis-task.ba779fde-74c7-11ee-b962-0242ac120002": [
+      "2.5.3",
+      "2.5.4",
+      "2.5.5",
+      "2.5.6",
+      "2.5.7",
+      "2.6.0",
+      "2.6.1",
+      "2.6.2",
+      "2.6.6",
+      "2.6.7"
+    ],
+    "shiftleft-securesoftwareengineering.kiuwan-analysis-extension-shiftleft.kiuwan-bl-analysis-task.kiuwan-baseline-analysis-task": [
+      "2.5.3"
+    ],
+    "shiftleft-securesoftwareengineering.kiuwan-analysis-extension-shiftleft.kiuwan-bl-analysis-task.shiftleft-kiuwan-baseline-analysis-task": [
+      "2.5.4",
+      "2.5.5",
+      "2.5.6",
+      "2.5.7",
+      "2.6.0",
+      "2.6.1",
+      "2.6.2",
+      "2.6.6",
+      "2.6.7"
+    ],
+    "shiftleft-securesoftwareengineering.kiuwan-analysis-extension-shiftleft.kiuwan-cr-analysis-task.f2b08b72-74c7-11ee-b962-0242ac120002": [
+      "2.5.3",
+      "2.5.4",
+      "2.5.5",
+      "2.5.6",
+      "2.5.7",
+      "2.6.0",
+      "2.6.1",
+      "2.6.2",
+      "2.6.6",
+      "2.6.7"
+    ],
+    "shiftleft-securesoftwareengineering.kiuwan-analysis-extension-shiftleft.kiuwan-cr-analysis-task.kiuwan-delivery-analysis-task": [
+      "2.5.3"
+    ],
+    "shiftleft-securesoftwareengineering.kiuwan-analysis-extension-shiftleft.kiuwan-cr-analysis-task.shiftleft-kiuwan-audit-task": [
+      "2.5.4",
+      "2.5.5",
+      "2.5.6",
+      "2.5.7",
+      "2.6.0",
+      "2.6.1",
+      "2.6.2",
+      "2.6.6",
+      "2.6.7"
+    ]
+  },
+  "warnings": []
+}

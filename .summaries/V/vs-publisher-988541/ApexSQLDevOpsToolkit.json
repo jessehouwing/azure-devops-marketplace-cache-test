@@ -1,0 +1,194 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "vs-publisher-988541",
+  "extension": "ApexSQLDevOpsToolkit",
+  "sourceTree": "4d91617d7642a3329b0d12643cea183c41c38c90",
+  "tasks": {
+    "0f144c64-29c7-4084-a044-d0626ffd8464": [
+      "1.0.1"
+    ],
+    "12fa4359-9c97-46ea-bc65-af045384dade": [
+      "1.0.1",
+      "1.0.2"
+    ],
+    "2e8fe57e-444c-4746-b997-7e035e64a90e": [
+      "1.0.1"
+    ],
+    "3f8cdc5e-2e09-4d36-9015-0c4f94511a44": [
+      "1.0.1",
+      "1.0.3"
+    ],
+    "4445d66f-d439-4a0d-91b2-502344d8cca4": [
+      "1.0.1",
+      "1.0.2"
+    ],
+    "4eb9bad0-fd4b-465b-94cd-94bd4e8543b5": [
+      "1.0.1"
+    ],
+    "6d582ed5-738e-4145-96ac-0cfd20fb1333": [
+      "1.0.1"
+    ],
+    "9d253d9b-38da-4594-9e97-9f7068d023d7": [
+      "1.0.1"
+    ],
+    "ab2326bd-b83b-4a74-a5a5-a3927c5a229c": [
+      "1.0.1"
+    ],
+    "apexsqldotaudit": [
+      "1.0.1",
+      "1.0.2"
+    ],
+    "apexsqldotbuild": [
+      "1.0.1",
+      "1.0.2"
+    ],
+    "apexsqldotcompare": [
+      "1.0.1"
+    ],
+    "apexsqldotdatasync": [
+      "1.0.1",
+      "1.0.3"
+    ],
+    "apexsqldotdeploy": [
+      "1.0.1"
+    ],
+    "apexsqldotdocument": [
+      "1.0.1"
+    ],
+    "apexsqldotmask": [
+      "1.0.1"
+    ],
+    "apexsqldotpackage": [
+      "1.0.1"
+    ],
+    "apexsqldotpopulate": [
+      "1.0.1"
+    ],
+    "apexsqldotprovision": [
+      "1.0.3"
+    ],
+    "apexsqldotpublish": [
+      "1.0.1"
+    ],
+    "apexsqldotreview": [
+      "1.0.1"
+    ],
+    "apexsqldotschemasync": [
+      "1.0.1",
+      "1.0.3"
+    ],
+    "apexsqldottest": [
+      "1.0.1"
+    ],
+    "c0194396-f7c0-4f61-8441-2bd934dac867": [
+      "1.0.1",
+      "1.0.3"
+    ],
+    "ce399001-0aaa-4364-b5f8-50543569449d": [
+      "1.0.1"
+    ],
+    "da327da2-cdb8-4250-b401-4ec8afe36d6c": [
+      "1.0.1"
+    ],
+    "e9997d32-b64a-4191-9c2d-cc601355b8a0": [
+      "1.0.1"
+    ],
+    "f352876e-0593-4475-9ab7-2e3b3885fbc8": [
+      "1.0.3"
+    ],
+    "vs-publisher-988541.apexsqldevopstoolkit.0f144c64-29c7-4084-a044-d0626ffd8464.0f144c64-29c7-4084-a044-d0626ffd8464": [
+      "1.0.1"
+    ],
+    "vs-publisher-988541.apexsqldevopstoolkit.0f144c64-29c7-4084-a044-d0626ffd8464.apexsqldottest": [
+      "1.0.1"
+    ],
+    "vs-publisher-988541.apexsqldevopstoolkit.12fa4359-9c97-46ea-bc65-af045384dade.12fa4359-9c97-46ea-bc65-af045384dade": [
+      "1.0.1",
+      "1.0.2"
+    ],
+    "vs-publisher-988541.apexsqldevopstoolkit.12fa4359-9c97-46ea-bc65-af045384dade.apexsqldotbuild": [
+      "1.0.1",
+      "1.0.2"
+    ],
+    "vs-publisher-988541.apexsqldevopstoolkit.2e8fe57e-444c-4746-b997-7e035e64a90e.2e8fe57e-444c-4746-b997-7e035e64a90e": [
+      "1.0.1"
+    ],
+    "vs-publisher-988541.apexsqldevopstoolkit.2e8fe57e-444c-4746-b997-7e035e64a90e.apexsqldotmask": [
+      "1.0.1"
+    ],
+    "vs-publisher-988541.apexsqldevopstoolkit.3f8cdc5e-2e09-4d36-9015-0c4f94511a44.3f8cdc5e-2e09-4d36-9015-0c4f94511a44": [
+      "1.0.1",
+      "1.0.3"
+    ],
+    "vs-publisher-988541.apexsqldevopstoolkit.3f8cdc5e-2e09-4d36-9015-0c4f94511a44.apexsqldotdatasync": [
+      "1.0.1",
+      "1.0.3"
+    ],
+    "vs-publisher-988541.apexsqldevopstoolkit.4445d66f-d439-4a0d-91b2-502344d8cca4.4445d66f-d439-4a0d-91b2-502344d8cca4": [
+      "1.0.1",
+      "1.0.2"
+    ],
+    "vs-publisher-988541.apexsqldevopstoolkit.4445d66f-d439-4a0d-91b2-502344d8cca4.apexsqldotaudit": [
+      "1.0.1",
+      "1.0.2"
+    ],
+    "vs-publisher-988541.apexsqldevopstoolkit.4eb9bad0-fd4b-465b-94cd-94bd4e8543b5.4eb9bad0-fd4b-465b-94cd-94bd4e8543b5": [
+      "1.0.1"
+    ],
+    "vs-publisher-988541.apexsqldevopstoolkit.4eb9bad0-fd4b-465b-94cd-94bd4e8543b5.apexsqldotcompare": [
+      "1.0.1"
+    ],
+    "vs-publisher-988541.apexsqldevopstoolkit.6d582ed5-738e-4145-96ac-0cfd20fb1333.6d582ed5-738e-4145-96ac-0cfd20fb1333": [
+      "1.0.1"
+    ],
+    "vs-publisher-988541.apexsqldevopstoolkit.6d582ed5-738e-4145-96ac-0cfd20fb1333.apexsqldotpopulate": [
+      "1.0.1"
+    ],
+    "vs-publisher-988541.apexsqldevopstoolkit.9d253d9b-38da-4594-9e97-9f7068d023d7.9d253d9b-38da-4594-9e97-9f7068d023d7": [
+      "1.0.1"
+    ],
+    "vs-publisher-988541.apexsqldevopstoolkit.9d253d9b-38da-4594-9e97-9f7068d023d7.apexsqldotdeploy": [
+      "1.0.1"
+    ],
+    "vs-publisher-988541.apexsqldevopstoolkit.ab2326bd-b83b-4a74-a5a5-a3927c5a229c.ab2326bd-b83b-4a74-a5a5-a3927c5a229c": [
+      "1.0.1"
+    ],
+    "vs-publisher-988541.apexsqldevopstoolkit.ab2326bd-b83b-4a74-a5a5-a3927c5a229c.apexsqldotreview": [
+      "1.0.1"
+    ],
+    "vs-publisher-988541.apexsqldevopstoolkit.c0194396-f7c0-4f61-8441-2bd934dac867.apexsqldotschemasync": [
+      "1.0.1",
+      "1.0.3"
+    ],
+    "vs-publisher-988541.apexsqldevopstoolkit.c0194396-f7c0-4f61-8441-2bd934dac867.c0194396-f7c0-4f61-8441-2bd934dac867": [
+      "1.0.1",
+      "1.0.3"
+    ],
+    "vs-publisher-988541.apexsqldevopstoolkit.ce399001-0aaa-4364-b5f8-50543569449d.apexsqldotdocument": [
+      "1.0.1"
+    ],
+    "vs-publisher-988541.apexsqldevopstoolkit.ce399001-0aaa-4364-b5f8-50543569449d.ce399001-0aaa-4364-b5f8-50543569449d": [
+      "1.0.1"
+    ],
+    "vs-publisher-988541.apexsqldevopstoolkit.da327da2-cdb8-4250-b401-4ec8afe36d6c.apexsqldotpublish": [
+      "1.0.1"
+    ],
+    "vs-publisher-988541.apexsqldevopstoolkit.da327da2-cdb8-4250-b401-4ec8afe36d6c.da327da2-cdb8-4250-b401-4ec8afe36d6c": [
+      "1.0.1"
+    ],
+    "vs-publisher-988541.apexsqldevopstoolkit.e9997d32-b64a-4191-9c2d-cc601355b8a0.apexsqldotpackage": [
+      "1.0.1"
+    ],
+    "vs-publisher-988541.apexsqldevopstoolkit.e9997d32-b64a-4191-9c2d-cc601355b8a0.e9997d32-b64a-4191-9c2d-cc601355b8a0": [
+      "1.0.1"
+    ],
+    "vs-publisher-988541.apexsqldevopstoolkit.f352876e-0593-4475-9ab7-2e3b3885fbc8.apexsqldotprovision": [
+      "1.0.3"
+    ],
+    "vs-publisher-988541.apexsqldevopstoolkit.f352876e-0593-4475-9ab7-2e3b3885fbc8.f352876e-0593-4475-9ab7-2e3b3885fbc8": [
+      "1.0.3"
+    ]
+  },
+  "warnings": []
+}

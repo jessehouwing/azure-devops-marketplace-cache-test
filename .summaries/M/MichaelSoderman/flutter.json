@@ -1,0 +1,86 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "MichaelSoderman",
+  "extension": "flutter",
+  "sourceTree": "34f90092c671bd29fd3fd7b1663ad6bd46ec99f3",
+  "tasks": {
+    "407df01f-a325-4c05-8d2e-38fb2c73eede": [
+      "0.2.22",
+      "0.2.24",
+      "0.2.25",
+      "0.2.27"
+    ],
+    "548584e9-2705-42e8-8790-a2433da266f0": [
+      "0.2.21",
+      "0.2.24",
+      "0.2.25",
+      "0.2.27"
+    ],
+    "9f2de32c-61a2-4c59-8ea9-8573458b9da5": [
+      "0.2.16",
+      "0.2.24",
+      "0.2.25",
+      "0.2.26",
+      "0.2.27"
+    ],
+    "flutterbuild": [
+      "0.2.21",
+      "0.2.24",
+      "0.2.25",
+      "0.2.27"
+    ],
+    "flutterinstall": [
+      "0.2.22",
+      "0.2.24",
+      "0.2.25",
+      "0.2.27"
+    ],
+    "fluttertest": [
+      "0.2.16",
+      "0.2.24",
+      "0.2.25",
+      "0.2.26",
+      "0.2.27"
+    ],
+    "michaelsoderman.flutter.flutter-build.548584e9-2705-42e8-8790-a2433da266f0": [
+      "0.2.21",
+      "0.2.24",
+      "0.2.25",
+      "0.2.27"
+    ],
+    "michaelsoderman.flutter.flutter-build.flutterbuild": [
+      "0.2.21",
+      "0.2.24",
+      "0.2.25",
+      "0.2.27"
+    ],
+    "michaelsoderman.flutter.flutter-install.407df01f-a325-4c05-8d2e-38fb2c73eede": [
+      "0.2.22",
+      "0.2.24",
+      "0.2.25",
+      "0.2.27"
+    ],
+    "michaelsoderman.flutter.flutter-install.flutterinstall": [
+      "0.2.22",
+      "0.2.24",
+      "0.2.25",
+      "0.2.27"
+    ],
+    "michaelsoderman.flutter.flutter-test.9f2de32c-61a2-4c59-8ea9-8573458b9da5": [
+      "0.2.16",
+      "0.2.24",
+      "0.2.25",
+      "0.2.26",
+      "0.2.27"
+    ],
+    "michaelsoderman.flutter.flutter-test.fluttertest": [
+      "0.2.16",
+      "0.2.24",
+      "0.2.25",
+      "0.2.26",
+      "0.2.27"
+    ]
+  },
+  "warnings": []
+}

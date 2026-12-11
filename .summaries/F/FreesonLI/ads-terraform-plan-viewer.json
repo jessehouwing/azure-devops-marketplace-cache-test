@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "FreesonLI",
+  "extension": "ads-terraform-plan-viewer",
+  "sourceTree": "103e5581d9b0bea95c91b1bd8d89fcfb870d40c9",
+  "tasks": {
+    "98e926ad-675f-42d3-8b3b-3b04127102f5": [
+      "1.1.1"
+    ],
+    "freesonli.ads-terraform-plan-viewer.publish-terraform-plan-task.98e926ad-675f-42d3-8b3b-3b04127102f5": [
+      "1.1.1"
+    ],
+    "freesonli.ads-terraform-plan-viewer.publish-terraform-plan-task.publishterraformplan": [
+      "1.1.1"
+    ],
+    "publishterraformplan": [
+      "1.1.1"
+    ]
+  },
+  "warnings": []
+}

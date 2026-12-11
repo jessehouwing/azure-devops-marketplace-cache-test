@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "drsnkrt",
+  "extension": "ps-executor",
+  "sourceTree": "8517c642a68dcfceebf3d3c03e85b408b63a4292",
+  "tasks": {
+    "081e3dd6-13a9-438a-ad2b-b548734bd153": [
+      "0.8.0"
+    ],
+    "drsnkrt.ps-executor.ps-executor.081e3dd6-13a9-438a-ad2b-b548734bd153": [
+      "0.8.0"
+    ],
+    "drsnkrt.ps-executor.ps-executor.ps executor": [
+      "0.8.0"
+    ],
+    "ps executor": [
+      "0.8.0"
+    ]
+  },
+  "warnings": []
+}

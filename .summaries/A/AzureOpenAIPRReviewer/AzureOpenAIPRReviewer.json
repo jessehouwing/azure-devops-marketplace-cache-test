@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "AzureOpenAIPRReviewer",
+  "extension": "AzureOpenAIPRReviewer",
+  "sourceTree": "ddd0b7f7b63716813bd3d602be52b3d7b27d78b0",
+  "tasks": {
+    "39122cae-9229-4e89-9b32-9cde8a6960b7": [
+      "1.0.0",
+      "1.0.1",
+      "1.1.0",
+      "2.0.0",
+      "2.0.1",
+      "2.0.2",
+      "2.0.3",
+      "2.0.4",
+      "2.0.5",
+      "2.1.0"
+    ],
+    "azureopenaiprreviewer": [
+      "1.0.0",
+      "1.0.1",
+      "1.1.0",
+      "2.0.0",
+      "2.0.1",
+      "2.0.2",
+      "2.0.3",
+      "2.0.4",
+      "2.0.5",
+      "2.1.0"
+    ],
+    "azureopenaiprreviewer.azureopenaiprreviewer.azureopenaiprreviewer.39122cae-9229-4e89-9b32-9cde8a6960b7": [
+      "1.0.0",
+      "1.0.1",
+      "1.1.0",
+      "2.0.0",
+      "2.0.1",
+      "2.0.2",
+      "2.0.3",
+      "2.0.4",
+      "2.0.5",
+      "2.1.0"
+    ],
+    "azureopenaiprreviewer.azureopenaiprreviewer.azureopenaiprreviewer.azureopenaiprreviewer": [
+      "1.0.0",
+      "1.0.1",
+      "1.1.0",
+      "2.0.0",
+      "2.0.1",
+      "2.0.2",
+      "2.0.3",
+      "2.0.4",
+      "2.0.5",
+      "2.1.0"
+    ]
+  },
+  "warnings": []
+}

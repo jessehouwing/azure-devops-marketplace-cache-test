@@ -1,0 +1,62 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "miguelcruz",
+  "extension": "vsts-smoke-web-test-task",
+  "sourceTree": "27adba5f2c4bc1df47e11a2da4cb06fff14d1243",
+  "tasks": {
+    "dc2ae2d3-39bd-4b8a-9515-b708bf733a36": [
+      "0.0.1",
+      "1.0.0",
+      "1.1.0",
+      "1.1.2",
+      "1.2.0",
+      "1.2.1",
+      "1.2.2",
+      "1.2.3",
+      "1.3.0",
+      "1.4.3",
+      "1.5.0"
+    ],
+    "miguelcruz.vsts-smoke-web-test-task.smoke-web-test.dc2ae2d3-39bd-4b8a-9515-b708bf733a36": [
+      "0.0.1",
+      "1.0.0",
+      "1.1.0",
+      "1.1.2",
+      "1.2.0",
+      "1.2.1",
+      "1.2.2",
+      "1.2.3",
+      "1.3.0",
+      "1.4.3",
+      "1.5.0"
+    ],
+    "miguelcruz.vsts-smoke-web-test-task.smoke-web-test.smokewebtest": [
+      "0.0.1",
+      "1.0.0",
+      "1.1.0",
+      "1.1.2",
+      "1.2.0",
+      "1.2.1",
+      "1.2.2",
+      "1.2.3",
+      "1.3.0",
+      "1.4.3",
+      "1.5.0"
+    ],
+    "smokewebtest": [
+      "0.0.1",
+      "1.0.0",
+      "1.1.0",
+      "1.1.2",
+      "1.2.0",
+      "1.2.1",
+      "1.2.2",
+      "1.2.3",
+      "1.3.0",
+      "1.4.3",
+      "1.5.0"
+    ]
+  },
+  "warnings": []
+}

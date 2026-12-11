@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "adoprog",
+  "extension": "sitecore-deploy",
+  "sourceTree": "dd77a99abe0da815abbfaf18498f254cf07c6a72",
+  "tasks": {
+    "adoprog.sitecore-deploy.custom-build-release-task.ff568373-37d3-4fd2-9042-a01eef8f84b3": [
+      "0.20.0",
+      "0.21.0",
+      "0.22.0",
+      "0.23.0"
+    ],
+    "adoprog.sitecore-deploy.custom-build-release-task.ff568373-37d3-4fd2-9042-a01eef8f84b4": [
+      "0.24.0",
+      "0.25.0",
+      "0.27.0",
+      "0.28.0",
+      "0.29.0",
+      "0.30.0",
+      "0.31.0"
+    ],
+    "adoprog.sitecore-deploy.custom-build-release-task.package": [
+      "0.20.0",
+      "0.21.0",
+      "0.22.0",
+      "0.23.0",
+      "0.24.0",
+      "0.25.0",
+      "0.27.0",
+      "0.28.0",
+      "0.29.0",
+      "0.30.0",
+      "0.31.0"
+    ],
+    "ff568373-37d3-4fd2-9042-a01eef8f84b3": [
+      "0.20.0",
+      "0.21.0",
+      "0.22.0",
+      "0.23.0"
+    ],
+    "ff568373-37d3-4fd2-9042-a01eef8f84b4": [
+      "0.24.0",
+      "0.25.0",
+      "0.27.0",
+      "0.28.0",
+      "0.29.0",
+      "0.30.0",
+      "0.31.0"
+    ],
+    "package": [
+      "0.20.0",
+      "0.21.0",
+      "0.22.0",
+      "0.23.0",
+      "0.24.0",
+      "0.25.0",
+      "0.27.0",
+      "0.28.0",
+      "0.29.0",
+      "0.30.0",
+      "0.31.0"
+    ]
+  },
+  "warnings": []
+}

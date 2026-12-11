@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "SIMPLIFY3XSOFTWAREPRIVATELIMITED",
+  "extension": "simplifyqa-azuredevops-tools",
+  "sourceTree": "b2d1bed8f634f987dfd160473abda131c0c35de2",
+  "tasks": {
+    "412cdc6e-0b13-4586-8e6e-72e6dca6a4a2": [
+      "1.0.1"
+    ],
+    "758ae37f-7928-4dcd-8f2c-fbd047627e02": [
+      "1.0.0",
+      "1.0.1"
+    ],
+    "e3418e29-9260-4f4f-a91b-5c23dab7ed8d": [
+      "1.0.0",
+      "2.0.0"
+    ],
+    "simplify3xsoftwareprivatelimited.simplifyqa-azuredevops-tools.simplifyqa-pipeline-executor-v1.412cdc6e-0b13-4586-8e6e-72e6dca6a4a2": [
+      "1.0.1"
+    ],
+    "simplify3xsoftwareprivatelimited.simplifyqa-azuredevops-tools.simplifyqa-pipeline-executor-v1.simplifyqa-pipeline-executor": [
+      "1.0.1"
+    ],
+    "simplify3xsoftwareprivatelimited.simplifyqa-azuredevops-tools.simplifyqa-pipeline-executor-v1.simplifyqa-pipeline-executor-v1": [
+      "1.0.1"
+    ],
+    "simplify3xsoftwareprivatelimited.simplifyqa-azuredevops-tools.simplifyqa-pipeline-executor-v2.e3418e29-9260-4f4f-a91b-5c23dab7ed8d": [
+      "1.0.0",
+      "2.0.0"
+    ],
+    "simplify3xsoftwareprivatelimited.simplifyqa-azuredevops-tools.simplifyqa-pipeline-executor-v2.simplifyqa-pipeline-executor-v2": [
+      "1.0.0",
+      "2.0.0"
+    ],
+    "simplify3xsoftwareprivatelimited.simplifyqa-azuredevops-tools.simplifyqa-pipeline-executor.758ae37f-7928-4dcd-8f2c-fbd047627e02": [
+      "1.0.0",
+      "1.0.1"
+    ],
+    "simplify3xsoftwareprivatelimited.simplifyqa-azuredevops-tools.simplifyqa-pipeline-executor.simplifyqa-pipeline-executor": [
+      "1.0.0",
+      "1.0.1"
+    ],
+    "simplifyqa-pipeline-executor": [
+      "1.0.0",
+      "1.0.1"
+    ],
+    "simplifyqa-pipeline-executor-v1": [
+      "1.0.1"
+    ],
+    "simplifyqa-pipeline-executor-v2": [
+      "1.0.0",
+      "2.0.0"
+    ]
+  },
+  "warnings": []
+}

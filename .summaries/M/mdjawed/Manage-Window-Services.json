@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "mdjawed",
+  "extension": "Manage-Window-Services",
+  "sourceTree": "a3163638e1468b5de4b6cead4ffe21abf7b0ddd5",
+  "tasks": {
+    "7441a4c7-34b7-4296-8fb4-ec2363b30bb0": [
+      "1.0.1"
+    ],
+    "managewindowservice": [
+      "1.0.1"
+    ],
+    "mdjawed.manage-window-services.manage.window.services.7441a4c7-34b7-4296-8fb4-ec2363b30bb0": [
+      "1.0.1"
+    ],
+    "mdjawed.manage-window-services.manage.window.services.managewindowservice": [
+      "1.0.1"
+    ]
+  },
+  "warnings": []
+}

@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "mark-zhukovsky",
+  "extension": "synapse-graph-extension",
+  "sourceTree": "835e650706807cd8f2912bafc32069bc98da9d03",
+  "tasks": {
+    "13ee48a4-2714-4a68-abd5-64e07fa5781c": [
+      "0.90.0",
+      "0.90.3",
+      "0.90.4",
+      "0.90.5",
+      "0.90.6",
+      "0.90.7",
+      "0.90.8",
+      "0.90.9"
+    ],
+    "mark-zhukovsky.synapse-graph-extension.synapse-graph-task.13ee48a4-2714-4a68-abd5-64e07fa5781c": [
+      "0.90.0",
+      "0.90.3",
+      "0.90.4",
+      "0.90.5",
+      "0.90.6",
+      "0.90.7",
+      "0.90.8",
+      "0.90.9"
+    ],
+    "mark-zhukovsky.synapse-graph-extension.synapse-graph-task.synapse-graph-task": [
+      "0.90.0",
+      "0.90.3",
+      "0.90.4",
+      "0.90.5",
+      "0.90.6",
+      "0.90.7",
+      "0.90.8",
+      "0.90.9"
+    ],
+    "synapse-graph-task": [
+      "0.90.0",
+      "0.90.3",
+      "0.90.4",
+      "0.90.5",
+      "0.90.6",
+      "0.90.7",
+      "0.90.8",
+      "0.90.9"
+    ]
+  },
+  "warnings": []
+}

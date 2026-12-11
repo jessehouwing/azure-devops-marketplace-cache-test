@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "SaxoBankInternal",
+  "extension": "epe-gitops-Universalimagesigningandpushing",
+  "sourceTree": "9a5ed3fa5c238efb49d2a2c8dc8d3ffea6a31fda",
+  "tasks": {
+    "f031bb2f-3aed-4fc1-a82c-d8337c53ca63": [
+      "1.1.5",
+      "1.1.6",
+      "1.1.12"
+    ],
+    "imagesigningandpushinguniversal": [
+      "1.1.5",
+      "1.1.6",
+      "1.1.12"
+    ],
+    "saxobankinternal.epe-gitops-universalimagesigningandpushing.epe-gitops-imagesigning-universal.f031bb2f-3aed-4fc1-a82c-d8337c53ca63": [
+      "1.1.5",
+      "1.1.6",
+      "1.1.12"
+    ],
+    "saxobankinternal.epe-gitops-universalimagesigningandpushing.epe-gitops-imagesigning-universal.imagesigningandpushinguniversal": [
+      "1.1.5",
+      "1.1.6",
+      "1.1.12"
+    ]
+  },
+  "warnings": []
+}

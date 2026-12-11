@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "Totvs-EngenhariaSaaS",
+  "extension": "azdevops-extension-ai-pr-comments",
+  "sourceTree": "db2fd041339dafb829ac5b158e3e068831ad2b39",
+  "tasks": {
+    "841e0c25-2c8e-4a1e-8f9d-1d6e3c0b2f4a": [
+      "0.1.6"
+    ],
+    "totvs-engenhariasaas.azdevops-extension-ai-pr-comments.pr-comment.841e0c25-2c8e-4a1e-8f9d-1d6e3c0b2f4a": [
+      "0.1.6"
+    ],
+    "totvs-engenhariasaas.azdevops-extension-ai-pr-comments.pr-comment.totvspraicodereview": [
+      "0.1.6"
+    ],
+    "totvspraicodereview": [
+      "0.1.6"
+    ]
+  },
+  "warnings": []
+}

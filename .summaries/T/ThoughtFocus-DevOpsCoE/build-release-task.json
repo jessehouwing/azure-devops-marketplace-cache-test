@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "ThoughtFocus-DevOpsCoE",
+  "extension": "build-release-task",
+  "sourceTree": "919cdbcdef370ab884f584372aa311555ee1aaad",
+  "tasks": {
+    "61599c97-9390-454e-9016-588f3b02a1f3": [
+      "0.1.0",
+      "1.0.0",
+      "1.0.1"
+    ],
+    "tf-buildandreleasetask": [
+      "0.1.0",
+      "1.0.0",
+      "1.0.1"
+    ],
+    "thoughtfocus-devopscoe.build-release-task.custom-build-release-task.61599c97-9390-454e-9016-588f3b02a1f3": [
+      "0.1.0",
+      "1.0.0",
+      "1.0.1"
+    ],
+    "thoughtfocus-devopscoe.build-release-task.custom-build-release-task.tf-buildandreleasetask": [
+      "0.1.0",
+      "1.0.0",
+      "1.0.1"
+    ]
+  },
+  "warnings": []
+}

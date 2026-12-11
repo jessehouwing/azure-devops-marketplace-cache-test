@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "teggno",
+  "extension": "website-validator",
+  "sourceTree": "cb953fc7dcbf17ee57145c22c9b6969ccd72f851",
+  "tasks": {
+    "broken-link-checker": [
+      "0.0.1",
+      "0.0.5"
+    ],
+    "brokenlinkchecker": [
+      "0.0.1"
+    ],
+    "fe75cb21-176e-4cc6-932c-8ae0332885c2": [
+      "0.0.1",
+      "0.0.5"
+    ],
+    "teggno.website-validator.broken-link-checker.broken-link-checker": [
+      "0.0.1",
+      "0.0.5"
+    ],
+    "teggno.website-validator.broken-link-checker.fe75cb21-176e-4cc6-932c-8ae0332885c2": [
+      "0.0.1",
+      "0.0.5"
+    ],
+    "teggno.website-validator.custom-build-release-task.brokenlinkchecker": [
+      "0.0.1"
+    ],
+    "teggno.website-validator.custom-build-release-task.fe75cb21-176e-4cc6-932c-8ae0332885c2": [
+      "0.0.1"
+    ]
+  },
+  "warnings": []
+}

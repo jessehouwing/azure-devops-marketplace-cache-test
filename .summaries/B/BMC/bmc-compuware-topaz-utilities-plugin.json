@@ -1,0 +1,70 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "BMC",
+  "extension": "bmc-compuware-topaz-utilities-plugin",
+  "sourceTree": "6739621ede5324dc666c10b3aa29722fe5c2fd23",
+  "tasks": {
+    "7e39beb7-ef8f-431e-94e4-7052d978705a": [
+      "1.0.0",
+      "1.0.1",
+      "1.0.2",
+      "1.0.3",
+      "1.0.4",
+      "1.0.5",
+      "1.0.6",
+      "1.0.7",
+      "1.0.8",
+      "1.0.9",
+      "2.0.0",
+      "2.0.1",
+      "2.0.2"
+    ],
+    "bmc-compuware-topaz-utilities-plugin": [
+      "1.0.0",
+      "1.0.1",
+      "1.0.2",
+      "1.0.3",
+      "1.0.4",
+      "1.0.5",
+      "1.0.6",
+      "1.0.7",
+      "1.0.8",
+      "1.0.9",
+      "2.0.0",
+      "2.0.1",
+      "2.0.2"
+    ],
+    "bmc.bmc-compuware-topaz-utilities-plugin.custom-build-release-task.7e39beb7-ef8f-431e-94e4-7052d978705a": [
+      "1.0.0",
+      "1.0.1",
+      "1.0.2",
+      "1.0.3",
+      "1.0.4",
+      "1.0.5",
+      "1.0.6",
+      "1.0.7",
+      "1.0.8",
+      "1.0.9",
+      "2.0.0",
+      "2.0.1",
+      "2.0.2"
+    ],
+    "bmc.bmc-compuware-topaz-utilities-plugin.custom-build-release-task.bmc-compuware-topaz-utilities-plugin": [
+      "1.0.0",
+      "1.0.1",
+      "1.0.2",
+      "1.0.3",
+      "1.0.4",
+      "1.0.5",
+      "1.0.6",
+      "1.0.7",
+      "1.0.8",
+      "1.0.9",
+      "2.0.0",
+      "2.0.1",
+      "2.0.2"
+    ]
+  },
+  "warnings": []
+}

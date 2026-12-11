@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "vs-publisher-599079",
+  "extension": "tokenreplacer",
+  "sourceTree": "85a1eb1d5fa1b72ae792ec021aa97b8dee713645",
+  "tasks": {
+    "d6bbb775-026a-4db7-82b3-13a30b0d8398": [
+      "1.0.0"
+    ],
+    "tokenreplacer": [
+      "1.0.0"
+    ],
+    "vs-publisher-599079.tokenreplacer.tokenreplacer-task.d6bbb775-026a-4db7-82b3-13a30b0d8398": [
+      "1.0.0"
+    ],
+    "vs-publisher-599079.tokenreplacer.tokenreplacer-task.tokenreplacer": [
+      "1.0.0"
+    ]
+  },
+  "warnings": []
+}

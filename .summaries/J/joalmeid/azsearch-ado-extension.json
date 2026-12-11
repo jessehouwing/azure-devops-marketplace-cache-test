@@ -1,0 +1,104 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "joalmeid",
+  "extension": "azsearch-ado-extension",
+  "sourceTree": "9b9a8f5634c87e90c24f7c8faa025eb5bfb42b16",
+  "tasks": {
+    "4094078f-748d-4440-a15b-5b961f7c9655": [
+      "0.0.2",
+      "0.0.3"
+    ],
+    "64edebe0-267b-484c-891d-1d425605073a": [
+      "0.0.2",
+      "0.0.3"
+    ],
+    "79a61bea-f46f-4694-aab8-08ce39162f88": [
+      "0.0.2",
+      "0.0.3"
+    ],
+    "a7773296-2290-4fd7-9de1-c8da4e853d4d": [
+      "0.0.1",
+      "0.0.2",
+      "0.0.3",
+      "1.0.1"
+    ],
+    "azuresearchdocumentoperation": [
+      "0.0.2",
+      "0.0.3"
+    ],
+    "azuresearchindexeroperation": [
+      "0.0.2",
+      "0.0.3"
+    ],
+    "azuresearchindexoperation": [
+      "0.0.2",
+      "0.0.3"
+    ],
+    "azuresearchskillsetoperation": [
+      "0.0.2",
+      "0.0.3"
+    ],
+    "azuresearchsynonymmapoperation": [
+      "0.0.2",
+      "0.0.3"
+    ],
+    "datasourceoperation": [
+      "0.0.1",
+      "1.0.1"
+    ],
+    "f702cbfe-5cee-4adc-9a79-cfb9b06792a5": [
+      "0.0.2",
+      "0.0.3"
+    ],
+    "joalmeid.azsearch-ado-extension.azsearch-doc-operation-task.79a61bea-f46f-4694-aab8-08ce39162f88": [
+      "0.0.2",
+      "0.0.3"
+    ],
+    "joalmeid.azsearch-ado-extension.azsearch-doc-operation-task.azuresearchdocumentoperation": [
+      "0.0.2",
+      "0.0.3"
+    ],
+    "joalmeid.azsearch-ado-extension.azsearch-ds-operation-task.a7773296-2290-4fd7-9de1-c8da4e853d4d": [
+      "0.0.1",
+      "1.0.1"
+    ],
+    "joalmeid.azsearch-ado-extension.azsearch-ds-operation-task.datasourceoperation": [
+      "0.0.1",
+      "1.0.1"
+    ],
+    "joalmeid.azsearch-ado-extension.azsearch-index-operation-task.64edebe0-267b-484c-891d-1d425605073a": [
+      "0.0.2",
+      "0.0.3"
+    ],
+    "joalmeid.azsearch-ado-extension.azsearch-index-operation-task.azuresearchindexoperation": [
+      "0.0.2",
+      "0.0.3"
+    ],
+    "joalmeid.azsearch-ado-extension.azsearch-indexer-operation-task.a7773296-2290-4fd7-9de1-c8da4e853d4d": [
+      "0.0.2",
+      "0.0.3"
+    ],
+    "joalmeid.azsearch-ado-extension.azsearch-indexer-operation-task.azuresearchindexeroperation": [
+      "0.0.2",
+      "0.0.3"
+    ],
+    "joalmeid.azsearch-ado-extension.azsearch-skillset-operation-task.4094078f-748d-4440-a15b-5b961f7c9655": [
+      "0.0.2",
+      "0.0.3"
+    ],
+    "joalmeid.azsearch-ado-extension.azsearch-skillset-operation-task.azuresearchskillsetoperation": [
+      "0.0.2",
+      "0.0.3"
+    ],
+    "joalmeid.azsearch-ado-extension.azsearch-synonym-operation-task.azuresearchsynonymmapoperation": [
+      "0.0.2",
+      "0.0.3"
+    ],
+    "joalmeid.azsearch-ado-extension.azsearch-synonym-operation-task.f702cbfe-5cee-4adc-9a79-cfb9b06792a5": [
+      "0.0.2",
+      "0.0.3"
+    ]
+  },
+  "warnings": []
+}

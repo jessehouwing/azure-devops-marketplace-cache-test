@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "seminolehardrock",
+  "extension": "azure-devops-vault",
+  "sourceTree": "314c05820d093e6fe9942434e644fb74158ba1b6",
+  "tasks": {
+    "5174a259-252b-4994-907a-7e777dfeb50a": [
+      "2.4.3",
+      "2.4.5"
+    ],
+    "seminolehardrock.azure-devops-vault.azure.devops.vault.kv.read.5174a259-252b-4994-907a-7e777dfeb50a": [
+      "2.4.3",
+      "2.4.5"
+    ],
+    "seminolehardrock.azure-devops-vault.azure.devops.vault.kv.read.vault": [
+      "2.4.3",
+      "2.4.5"
+    ],
+    "vault": [
+      "2.4.3",
+      "2.4.5"
+    ]
+  },
+  "warnings": []
+}

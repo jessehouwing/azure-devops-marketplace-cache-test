@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "mattlabrum",
+  "extension": "build-task",
+  "sourceTree": "c1305df385545b19921662be03508f93ae6c2399",
+  "tasks": {
+    "c5cac6da-5bcf-4591-a212-0377a8792c4a": [
+      "0.0.7",
+      "0.0.8",
+      "0.0.9"
+    ],
+    "downloadssecurefile": [
+      "0.0.7",
+      "0.0.8",
+      "0.0.9"
+    ],
+    "mattlabrum.build-task.custom-build-task.c5cac6da-5bcf-4591-a212-0377a8792c4a": [
+      "0.0.7",
+      "0.0.8",
+      "0.0.9"
+    ],
+    "mattlabrum.build-task.custom-build-task.downloadssecurefile": [
+      "0.0.7",
+      "0.0.8",
+      "0.0.9"
+    ]
+  },
+  "warnings": []
+}

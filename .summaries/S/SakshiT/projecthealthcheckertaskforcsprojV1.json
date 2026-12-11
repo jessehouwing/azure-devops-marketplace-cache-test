@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "SakshiT",
+  "extension": "projecthealthcheckertaskforcsprojV1",
+  "sourceTree": "81b1fa83cca637a2d4c03100804754cc8990b19c",
+  "tasks": {
+    "542b3566-c07c-431c-9e2c-e9719b6618e1": [
+      "1.0.0",
+      "1.0.2"
+    ],
+    "projecthealthchecker": [
+      "1.0.0",
+      "1.0.2"
+    ],
+    "sakshit.projecthealthcheckertaskforcsprojv1.project-health-checker.542b3566-c07c-431c-9e2c-e9719b6618e1": [
+      "1.0.0",
+      "1.0.2"
+    ],
+    "sakshit.projecthealthcheckertaskforcsprojv1.project-health-checker.projecthealthchecker": [
+      "1.0.0",
+      "1.0.2"
+    ]
+  },
+  "warnings": []
+}

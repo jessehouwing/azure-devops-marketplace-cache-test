@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "Polaris",
+  "extension": "query-mail-extension",
+  "sourceTree": "663551d093261563338566ce1b3701e27de14db5",
+  "tasks": {
+    "083bae48-8bf2-41cf-8470-09e5c7805c49": [
+      "0.92.0"
+    ],
+    "d88524ee-ed57-4d1e-afb9-b007c092eb79": [
+      "0.92.0",
+      "1.0.0",
+      "1.1.0"
+    ],
+    "emailquery": [
+      "0.92.0",
+      "1.0.0",
+      "1.1.0"
+    ],
+    "polaris.query-mail-extension.query-mail-extension.083bae48-8bf2-41cf-8470-09e5c7805c49": [
+      "0.92.0"
+    ],
+    "polaris.query-mail-extension.query-mail-extension.d88524ee-ed57-4d1e-afb9-b007c092eb79": [
+      "0.92.0",
+      "1.0.0",
+      "1.1.0"
+    ],
+    "polaris.query-mail-extension.query-mail-extension.emailquery": [
+      "0.92.0",
+      "1.0.0",
+      "1.1.0"
+    ]
+  },
+  "warnings": []
+}

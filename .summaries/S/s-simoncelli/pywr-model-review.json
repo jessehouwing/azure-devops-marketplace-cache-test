@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "s-simoncelli",
+  "extension": "pywr-model-review",
+  "sourceTree": "c8022d1fbb1e0678dbae257fe0d6b4338c2c31ce",
+  "tasks": {
+    "0dbaafb8-db0e-4e88-981b-7b60c085fce8": [
+      "1.0.0"
+    ],
+    "pywrmodel": [
+      "1.0.0"
+    ],
+    "s-simoncelli.pywr-model-review.pywr-model-task.0dbaafb8-db0e-4e88-981b-7b60c085fce8": [
+      "1.0.0"
+    ],
+    "s-simoncelli.pywr-model-review.pywr-model-task.pywrmodel": [
+      "1.0.0"
+    ]
+  },
+  "warnings": []
+}

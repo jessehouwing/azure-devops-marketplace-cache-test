@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "ovantol",
+  "extension": "tag-build",
+  "sourceTree": "946deaadc0b30f5681ec203bf6b4b8fb2d268b1b",
+  "tasks": {
+    "cb066465-ae3b-4733-a01f-dd1e4e27f37c": [
+      "0.0.1",
+      "0.0.8",
+      "0.0.11",
+      "0.1.0",
+      "0.1.1"
+    ],
+    "ovantol.tag-build.custom-build-release-task.cb066465-ae3b-4733-a01f-dd1e4e27f37c": [
+      "0.0.1",
+      "0.0.8",
+      "0.0.11",
+      "0.1.0",
+      "0.1.1"
+    ],
+    "ovantol.tag-build.custom-build-release-task.tag-build-task": [
+      "0.0.1",
+      "0.0.8",
+      "0.0.11",
+      "0.1.0",
+      "0.1.1"
+    ],
+    "tag-build-task": [
+      "0.0.1",
+      "0.0.8",
+      "0.0.11",
+      "0.1.0",
+      "0.1.1"
+    ]
+  },
+  "warnings": []
+}

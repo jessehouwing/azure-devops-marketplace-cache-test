@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "Sysinternals",
+  "extension": "SysinternalsADOExtension",
+  "sourceTree": "0839e5977613f53276d70047484e19c2af8a5e2e",
+  "tasks": {
+    "051728ea-2c30-475d-9b05-eee1fae88751": [
+      "1.0.22633",
+      "1.0.22684",
+      "1.0.23231"
+    ],
+    "bd5b73ab-d680-45a7-bb72-5008f5029f83": [
+      "1.0.23231"
+    ],
+    "sysinternals.procdump": [
+      "1.0.22633",
+      "1.0.22684",
+      "1.0.23231"
+    ],
+    "sysinternals.procmon": [
+      "1.0.23231"
+    ],
+    "sysinternals.sysinternalsadoextension.sysinternals.procdump.051728ea-2c30-475d-9b05-eee1fae88751": [
+      "1.0.22633",
+      "1.0.22684",
+      "1.0.23231"
+    ],
+    "sysinternals.sysinternalsadoextension.sysinternals.procdump.sysinternals.procdump": [
+      "1.0.22633",
+      "1.0.22684",
+      "1.0.23231"
+    ],
+    "sysinternals.sysinternalsadoextension.sysinternals.procmon.bd5b73ab-d680-45a7-bb72-5008f5029f83": [
+      "1.0.23231"
+    ],
+    "sysinternals.sysinternalsadoextension.sysinternals.procmon.sysinternals.procmon": [
+      "1.0.23231"
+    ]
+  },
+  "warnings": []
+}

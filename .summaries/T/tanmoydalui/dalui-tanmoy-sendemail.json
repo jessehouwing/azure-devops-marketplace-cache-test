@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "tanmoydalui",
+  "extension": "dalui-tanmoy-sendemail",
+  "sourceTree": "efa54d7142d2f92a8dd374bc59b4c2e74ce2267d",
+  "tasks": {
+    "2ddea4bd-453d-4216-a87a-24b4cb44a262": [
+      "0.1.0"
+    ],
+    "sendemail": [
+      "0.1.0"
+    ],
+    "tanmoydalui.dalui-tanmoy-sendemail.custom-build-release-task-sendemail.2ddea4bd-453d-4216-a87a-24b4cb44a262": [
+      "0.1.0"
+    ],
+    "tanmoydalui.dalui-tanmoy-sendemail.custom-build-release-task-sendemail.sendemail": [
+      "0.1.0"
+    ]
+  },
+  "warnings": []
+}

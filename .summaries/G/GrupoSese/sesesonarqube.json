@@ -1,0 +1,148 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "GrupoSese",
+  "extension": "sesesonarqube",
+  "sourceTree": "b2738bb0e055cd58e4b359a7d65c7c8d4e1c2644",
+  "tasks": {
+    "15b84ca1-b62f-4a2a-a403-89b77a000000": [
+      "3.11.0",
+      "3.21.0",
+      "4.8.0",
+      "4.11.0",
+      "4.28.0",
+      "4.36.0",
+      "5.4.0",
+      "5.13.0"
+    ],
+    "291ed61f-1ee4-45d3-b1b0-bf822d000000": [
+      "4.8.1",
+      "4.9.3",
+      "4.9.4",
+      "5.0.1",
+      "5.0.2"
+    ],
+    "291ed61f-1ee4-45d3-b1b0-bf822d900000": [
+      "4.8.1"
+    ],
+    "6d01813a-9589-4b15-8491-8164aeb00000": [
+      "3.11.0",
+      "3.21.0",
+      "4.8.0",
+      "4.11.0",
+      "4.28.0",
+      "4.36.0",
+      "5.4.0",
+      "5.13.0"
+    ],
+    "9f57024b-31f9-4e58-9e39-a47ccc000000": [
+      "3.11.0",
+      "3.12.0"
+    ],
+    "gruposese.sesesonarqube.15b84ca1-b62f-4a2a-a403-89b77a000000.15b84ca1-b62f-4a2a-a403-89b77a000000": [
+      "3.11.0",
+      "3.21.0",
+      "4.8.0",
+      "4.11.0",
+      "4.28.0",
+      "4.36.0",
+      "5.4.0",
+      "5.13.0"
+    ],
+    "gruposese.sesesonarqube.15b84ca1-b62f-4a2a-a403-89b77a000000.sesesonarqubeprepare": [
+      "4.8.0",
+      "4.11.0",
+      "4.28.0",
+      "4.36.0",
+      "5.4.0",
+      "5.13.0"
+    ],
+    "gruposese.sesesonarqube.15b84ca1-b62f-4a2a-a403-89b77a000000.sesesonarqubescannermsbuildbegin": [
+      "3.11.0",
+      "3.21.0"
+    ],
+    "gruposese.sesesonarqube.291ed61f-1ee4-45d3-b1b0-bf822d900000.291ed61f-1ee4-45d3-b1b0-bf822d000000": [
+      "4.8.1",
+      "4.9.3",
+      "4.9.4",
+      "5.0.1",
+      "5.0.2"
+    ],
+    "gruposese.sesesonarqube.291ed61f-1ee4-45d3-b1b0-bf822d900000.291ed61f-1ee4-45d3-b1b0-bf822d900000": [
+      "4.8.1"
+    ],
+    "gruposese.sesesonarqube.291ed61f-1ee4-45d3-b1b0-bf822d900000.sesesonarqubepublish": [
+      "4.8.1",
+      "4.9.3",
+      "4.9.4",
+      "5.0.1",
+      "5.0.2"
+    ],
+    "gruposese.sesesonarqube.6d01813a-9589-4b15-8491-8164aeb00000.6d01813a-9589-4b15-8491-8164aeb00000": [
+      "3.11.0",
+      "3.21.0",
+      "4.8.0",
+      "4.11.0",
+      "4.28.0",
+      "4.36.0",
+      "5.4.0",
+      "5.13.0"
+    ],
+    "gruposese.sesesonarqube.6d01813a-9589-4b15-8491-8164aeb00000.sesesonarqubeanalyze": [
+      "4.8.0",
+      "4.11.0",
+      "4.28.0",
+      "4.36.0",
+      "5.4.0",
+      "5.13.0"
+    ],
+    "gruposese.sesesonarqube.6d01813a-9589-4b15-8491-8164aeb00000.sonarqubescannermsbuildend": [
+      "3.11.0",
+      "3.21.0"
+    ],
+    "gruposese.sesesonarqube.9f57024b-31f9-4e58-9e39-a47ccc000000.9f57024b-31f9-4e58-9e39-a47ccc000000": [
+      "3.11.0",
+      "3.12.0"
+    ],
+    "gruposese.sesesonarqube.9f57024b-31f9-4e58-9e39-a47ccc000000.sesesonarqubescannercli": [
+      "3.11.0",
+      "3.12.0"
+    ],
+    "sesesonarqubeanalyze": [
+      "4.8.0",
+      "4.11.0",
+      "4.28.0",
+      "4.36.0",
+      "5.4.0",
+      "5.13.0"
+    ],
+    "sesesonarqubeprepare": [
+      "4.8.0",
+      "4.11.0",
+      "4.28.0",
+      "4.36.0",
+      "5.4.0",
+      "5.13.0"
+    ],
+    "sesesonarqubepublish": [
+      "4.8.1",
+      "4.9.3",
+      "4.9.4",
+      "5.0.1",
+      "5.0.2"
+    ],
+    "sesesonarqubescannercli": [
+      "3.11.0",
+      "3.12.0"
+    ],
+    "sesesonarqubescannermsbuildbegin": [
+      "3.11.0",
+      "3.21.0"
+    ],
+    "sonarqubescannermsbuildend": [
+      "3.11.0",
+      "3.21.0"
+    ]
+  },
+  "warnings": []
+}

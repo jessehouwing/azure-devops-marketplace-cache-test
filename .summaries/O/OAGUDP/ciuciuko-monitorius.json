@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "OAGUDP",
+  "extension": "ciuciuko-monitorius",
+  "sourceTree": "566c80df3874c37ebd51ef9093b5b41a2b1d6a29",
+  "tasks": {
+    "73e6f621-c3ae-4f00-ad09-0e76d62ab62b": [
+      "0.1.21"
+    ],
+    "datadogeu": [
+      "0.1.21"
+    ],
+    "oagudp.ciuciuko-monitorius.ciuciuko-monitorius.73e6f621-c3ae-4f00-ad09-0e76d62ab62b": [
+      "0.1.21"
+    ],
+    "oagudp.ciuciuko-monitorius.ciuciuko-monitorius.datadogeu": [
+      "0.1.21"
+    ]
+  },
+  "warnings": []
+}

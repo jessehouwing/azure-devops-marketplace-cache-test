@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "Mohamed-Elarousy",
+  "extension": "DeployComplete",
+  "sourceTree": "9889dcf775735720d078f116bbe1964c4ef0338b",
+  "tasks": {
+    "8820225c-43b5-4947-a8f2-e979132cf23a": [
+      "0.1.0",
+      "1.0.0"
+    ],
+    "deploycomplete": [
+      "0.1.0",
+      "1.0.0"
+    ],
+    "mohamed-elarousy.deploycomplete.deploycomplete.8820225c-43b5-4947-a8f2-e979132cf23a": [
+      "0.1.0",
+      "1.0.0"
+    ],
+    "mohamed-elarousy.deploycomplete.deploycomplete.deploycomplete": [
+      "0.1.0",
+      "1.0.0"
+    ]
+  },
+  "warnings": []
+}

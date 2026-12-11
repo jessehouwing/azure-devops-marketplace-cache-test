@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "kasunkodagoda",
+  "extension": "ssl-labs-test",
+  "sourceTree": "664704692a55f0d75311e38025f4d65739a00712",
+  "tasks": {
+    "e8b09a33-b350-45f9-a546-2f4bc926e402": [
+      "0.0.6",
+      "0.0.7",
+      "0.0.8",
+      "1.0.1",
+      "1.0.2",
+      "1.0.3"
+    ],
+    "kasunkodagoda.ssl-labs-test.ssl-labs-test.e8b09a33-b350-45f9-a546-2f4bc926e402": [
+      "0.0.6",
+      "0.0.7",
+      "0.0.8",
+      "1.0.1",
+      "1.0.2",
+      "1.0.3"
+    ],
+    "kasunkodagoda.ssl-labs-test.ssl-labs-test.ssl-labs-test": [
+      "0.0.6",
+      "0.0.7",
+      "0.0.8",
+      "1.0.1",
+      "1.0.2",
+      "1.0.3"
+    ],
+    "ssl-labs-test": [
+      "0.0.6",
+      "0.0.7",
+      "0.0.8",
+      "1.0.1",
+      "1.0.2",
+      "1.0.3"
+    ]
+  },
+  "warnings": []
+}

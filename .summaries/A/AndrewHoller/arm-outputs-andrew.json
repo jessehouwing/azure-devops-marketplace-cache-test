@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "AndrewHoller",
+  "extension": "arm-outputs-andrew",
+  "sourceTree": "488197586b5ceecf38e537ac3601165483bbf3cd",
+  "tasks": {
+    "584bcff2-3353-4f11-872b-6ba01267a972": [
+      "5.1.20"
+    ],
+    "75ad83bb-4a3c-43e8-9d82-665edada223e": [
+      "6.5.0",
+      "6.6.0",
+      "6.6.1"
+    ],
+    "andrewholler.arm-outputs-andrew.arm-outputs.584bcff2-3353-4f11-872b-6ba01267a972": [
+      "5.1.20"
+    ],
+    "andrewholler.arm-outputs-andrew.arm-outputs.75ad83bb-4a3c-43e8-9d82-665edada223e": [
+      "6.5.0",
+      "6.6.0",
+      "6.6.1"
+    ],
+    "andrewholler.arm-outputs-andrew.arm-outputs.arm outputs": [
+      "5.1.20"
+    ],
+    "andrewholler.arm-outputs-andrew.arm-outputs.arm outputs test": [
+      "6.5.0",
+      "6.6.0",
+      "6.6.1"
+    ],
+    "arm outputs": [
+      "5.1.20"
+    ],
+    "arm outputs test": [
+      "6.5.0",
+      "6.6.0",
+      "6.6.1"
+    ]
+  },
+  "warnings": []
+}

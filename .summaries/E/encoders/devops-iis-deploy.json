@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "encoders",
+  "extension": "devops-iis-deploy",
+  "sourceTree": "026a882e0abd689ebb6b685540d0fb32defaaa66",
+  "tasks": {
+    "01f0b624-f4b3-4d9a-93e3-b0fe52db4528": [
+      "1.0.0"
+    ],
+    "devops-iis-deploy": [
+      "1.0.0"
+    ],
+    "encoders.devops-iis-deploy.devops-iis-deploy.01f0b624-f4b3-4d9a-93e3-b0fe52db4528": [
+      "1.0.0"
+    ],
+    "encoders.devops-iis-deploy.devops-iis-deploy.devops-iis-deploy": [
+      "1.0.0"
+    ]
+  },
+  "warnings": []
+}

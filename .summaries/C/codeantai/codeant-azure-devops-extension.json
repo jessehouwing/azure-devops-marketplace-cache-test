@@ -1,0 +1,130 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "codeantai",
+  "extension": "codeant-azure-devops-extension",
+  "sourceTree": "6af97a26676c64c9ac3ae947ce02ab83d22ffd59",
+  "tasks": {
+    "7f3c88b2-1ef7-5b35-ccde-3e5e3dccc44f": [
+      "1.0.14",
+      "1.0.17",
+      "1.0.19",
+      "1.0.20",
+      "1.0.21",
+      "1.0.22",
+      "1.0.24",
+      "1.0.25",
+      "1.0.26",
+      "1.0.27",
+      "1.0.31"
+    ],
+    "8e5a77a1-0df6-4a24-bbaf-2f4f2cbb33e4": [
+      "1.0.14",
+      "1.0.22",
+      "1.0.25",
+      "1.0.26",
+      "1.0.27",
+      "1.0.31"
+    ],
+    "9a4d99c3-2fe8-6c46-ddef-4f6f4eddd55f": [
+      "1.0.14",
+      "1.0.22",
+      "1.0.23",
+      "1.0.25",
+      "1.0.26",
+      "1.0.27",
+      "1.0.31"
+    ],
+    "codeantai.codeant-azure-devops-extension.codeant-ci-scan.7f3c88b2-1ef7-5b35-ccde-3e5e3dccc44f": [
+      "1.0.14",
+      "1.0.17",
+      "1.0.19",
+      "1.0.20",
+      "1.0.21",
+      "1.0.22",
+      "1.0.24",
+      "1.0.25",
+      "1.0.26",
+      "1.0.27",
+      "1.0.31"
+    ],
+    "codeantai.codeant-azure-devops-extension.codeant-ci-scan.codeantciscan": [
+      "1.0.14",
+      "1.0.17",
+      "1.0.19",
+      "1.0.20",
+      "1.0.21",
+      "1.0.22",
+      "1.0.24",
+      "1.0.25",
+      "1.0.26",
+      "1.0.27",
+      "1.0.31"
+    ],
+    "codeantai.codeant-azure-devops-extension.codeant-coverage-upload.9a4d99c3-2fe8-6c46-ddef-4f6f4eddd55f": [
+      "1.0.14",
+      "1.0.22",
+      "1.0.23",
+      "1.0.25",
+      "1.0.26",
+      "1.0.27",
+      "1.0.31"
+    ],
+    "codeantai.codeant-azure-devops-extension.codeant-coverage-upload.codeantcoverageupload": [
+      "1.0.14",
+      "1.0.22",
+      "1.0.23",
+      "1.0.25",
+      "1.0.26",
+      "1.0.27",
+      "1.0.31"
+    ],
+    "codeantai.codeant-azure-devops-extension.codeant-quality-gate.8e5a77a1-0df6-4a24-bbaf-2f4f2cbb33e4": [
+      "1.0.14",
+      "1.0.22",
+      "1.0.25",
+      "1.0.26",
+      "1.0.27",
+      "1.0.31"
+    ],
+    "codeantai.codeant-azure-devops-extension.codeant-quality-gate.codeantqualitygate": [
+      "1.0.14",
+      "1.0.22",
+      "1.0.25",
+      "1.0.26",
+      "1.0.27",
+      "1.0.31"
+    ],
+    "codeantciscan": [
+      "1.0.14",
+      "1.0.17",
+      "1.0.19",
+      "1.0.20",
+      "1.0.21",
+      "1.0.22",
+      "1.0.24",
+      "1.0.25",
+      "1.0.26",
+      "1.0.27",
+      "1.0.31"
+    ],
+    "codeantcoverageupload": [
+      "1.0.14",
+      "1.0.22",
+      "1.0.23",
+      "1.0.25",
+      "1.0.26",
+      "1.0.27",
+      "1.0.31"
+    ],
+    "codeantqualitygate": [
+      "1.0.14",
+      "1.0.22",
+      "1.0.25",
+      "1.0.26",
+      "1.0.27",
+      "1.0.31"
+    ]
+  },
+  "warnings": []
+}

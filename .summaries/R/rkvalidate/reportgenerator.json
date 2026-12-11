@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "rkvalidate",
+  "extension": "reportgenerator",
+  "sourceTree": "23536003059babc46ef9a4bc83619b4502f36f60",
+  "tasks": {
+    "028e3c65-1d7c-448e-b096-d5ee467ee6fb": [
+      "4.8.9",
+      "4.9.1",
+      "4.9.2",
+      "4.9.4",
+      "4.9.5",
+      "4.9.6",
+      "4.9.7",
+      "4.9.8",
+      "4.9.9",
+      "4.9.10",
+      "4.9.11",
+      "4.9.12"
+    ],
+    "reportgenerator": [
+      "4.8.9",
+      "4.9.1",
+      "4.9.2",
+      "4.9.4",
+      "4.9.5",
+      "4.9.6",
+      "4.9.7",
+      "4.9.8",
+      "4.9.9",
+      "4.9.10",
+      "4.9.11",
+      "4.9.12"
+    ],
+    "rkvalidate.reportgenerator.reportgenerator-build-release-task.028e3c65-1d7c-448e-b096-d5ee467ee6fb": [
+      "4.8.9",
+      "4.9.1",
+      "4.9.2",
+      "4.9.4",
+      "4.9.5",
+      "4.9.6",
+      "4.9.7",
+      "4.9.8",
+      "4.9.9",
+      "4.9.10",
+      "4.9.11",
+      "4.9.12"
+    ],
+    "rkvalidate.reportgenerator.reportgenerator-build-release-task.reportgenerator": [
+      "4.8.9",
+      "4.9.1",
+      "4.9.2",
+      "4.9.4",
+      "4.9.5",
+      "4.9.6",
+      "4.9.7",
+      "4.9.8",
+      "4.9.9",
+      "4.9.10",
+      "4.9.11",
+      "4.9.12"
+    ]
+  },
+  "warnings": []
+}

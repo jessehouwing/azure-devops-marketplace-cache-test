@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "JamieTaffurelli",
+  "extension": "azure-key-vault-key-cert-deploy",
+  "sourceTree": "39221fe81246fb923f0f4d0a1f8dbb341a22da31",
+  "tasks": {
+    "5c44ef11-265e-4581-9ec0-f6fdaa0908ef": [
+      "0.4.0",
+      "0.5.0",
+      "0.6.0",
+      "1.0.0"
+    ],
+    "cf37066e-00d0-476d-b1fb-a210a9b765c8": [
+      "0.4.0",
+      "0.5.0",
+      "0.6.0",
+      "1.0.0"
+    ],
+    "jamietaffurelli.azure-key-vault-key-cert-deploy.key-vault-certificate-generation.5c44ef11-265e-4581-9ec0-f6fdaa0908ef": [
+      "0.4.0",
+      "0.5.0",
+      "0.6.0",
+      "1.0.0"
+    ],
+    "jamietaffurelli.azure-key-vault-key-cert-deploy.key-vault-certificate-generation.key-vault-certificate-generation": [
+      "0.4.0",
+      "0.5.0",
+      "0.6.0",
+      "1.0.0"
+    ],
+    "jamietaffurelli.azure-key-vault-key-cert-deploy.key-vault-key-generation.cf37066e-00d0-476d-b1fb-a210a9b765c8": [
+      "0.4.0",
+      "0.5.0",
+      "0.6.0",
+      "1.0.0"
+    ],
+    "jamietaffurelli.azure-key-vault-key-cert-deploy.key-vault-key-generation.key-vault-key-generation": [
+      "0.4.0",
+      "0.5.0",
+      "0.6.0",
+      "1.0.0"
+    ],
+    "key-vault-certificate-generation": [
+      "0.4.0",
+      "0.5.0",
+      "0.6.0",
+      "1.0.0"
+    ],
+    "key-vault-key-generation": [
+      "0.4.0",
+      "0.5.0",
+      "0.6.0",
+      "1.0.0"
+    ]
+  },
+  "warnings": []
+}

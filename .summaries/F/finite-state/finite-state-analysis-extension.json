@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "finite-state",
+  "extension": "finite-state-analysis-extension",
+  "sourceTree": "71b988399d03b5469d6982ede8c6eb504d8e72bf",
+  "tasks": {
+    "a2f5f0b4-7a8a-4c05-8a2a-73f1cfb0b7a1": [
+      "1.0.0",
+      "2.0.0"
+    ],
+    "c9a3c1cf-3f1e-4c31-8a2b-6aa62a7c0ab1": [
+      "1.0.0",
+      "1.1.0",
+      "2.0.0",
+      "2.0.1"
+    ],
+    "e8b6b9c9-2d1a-470b-8a8a-4b7e6a9f0e22": [
+      "1.0.0",
+      "2.0.0"
+    ],
+    "finite-state-analyze-binary": [
+      "1.0.0",
+      "1.1.0",
+      "2.0.0",
+      "2.0.1"
+    ],
+    "finite-state-import-sbom": [
+      "1.0.0",
+      "2.0.0"
+    ],
+    "finite-state-import-third-party": [
+      "1.0.0",
+      "2.0.0"
+    ],
+    "finite-state.finite-state-analysis-extension.analyze-binary-task.c9a3c1cf-3f1e-4c31-8a2b-6aa62a7c0ab1": [
+      "1.0.0",
+      "1.1.0",
+      "2.0.0",
+      "2.0.1"
+    ],
+    "finite-state.finite-state-analysis-extension.analyze-binary-task.finite-state-analyze-binary": [
+      "1.0.0",
+      "1.1.0",
+      "2.0.0",
+      "2.0.1"
+    ],
+    "finite-state.finite-state-analysis-extension.import-sbom-task.e8b6b9c9-2d1a-470b-8a8a-4b7e6a9f0e22": [
+      "1.0.0",
+      "2.0.0"
+    ],
+    "finite-state.finite-state-analysis-extension.import-sbom-task.finite-state-import-sbom": [
+      "1.0.0",
+      "2.0.0"
+    ],
+    "finite-state.finite-state-analysis-extension.import-third-party-task.a2f5f0b4-7a8a-4c05-8a2a-73f1cfb0b7a1": [
+      "1.0.0",
+      "2.0.0"
+    ],
+    "finite-state.finite-state-analysis-extension.import-third-party-task.finite-state-import-third-party": [
+      "1.0.0",
+      "2.0.0"
+    ]
+  },
+  "warnings": []
+}

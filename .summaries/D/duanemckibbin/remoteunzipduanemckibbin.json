@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "duanemckibbin",
+  "extension": "remoteunzipduanemckibbin",
+  "sourceTree": "db8df5ac7b1650a57fcb076ef1d24b9e615a2640",
+  "tasks": {
+    "duanemckibbin.remoteunzipduanemckibbin.remoteunzip-duanemckibbin.fa86882a-0ebb-4d7c-9463-526130e3165e": [
+      "1.0.5"
+    ],
+    "duanemckibbin.remoteunzipduanemckibbin.remoteunzip-duanemckibbin.remoteunzip": [
+      "1.0.5"
+    ],
+    "fa86882a-0ebb-4d7c-9463-526130e3165e": [
+      "1.0.5"
+    ],
+    "remoteunzip": [
+      "1.0.5"
+    ]
+  },
+  "warnings": []
+}

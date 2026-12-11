@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "Revenera",
+  "extension": "CodeInsight",
+  "sourceTree": "c09a7f829861ea8cba0a75322c8b3f1aac48cbc3",
+  "tasks": {
+    "b35a84b6-16c3-4d53-9593-53e8ff6e28ca": [
+      "2.0.0",
+      "2.1.0",
+      "3.1.0",
+      "3.2.0",
+      "4.0.1"
+    ],
+    "code insight scan": [
+      "2.0.0",
+      "2.1.0",
+      "3.1.0",
+      "3.2.0"
+    ],
+    "codeinsightscan": [
+      "4.0.1"
+    ],
+    "revenera.codeinsight.buildtask.b35a84b6-16c3-4d53-9593-53e8ff6e28ca": [
+      "2.0.0",
+      "2.1.0",
+      "3.1.0",
+      "3.2.0",
+      "4.0.1"
+    ],
+    "revenera.codeinsight.buildtask.code insight scan": [
+      "2.0.0",
+      "2.1.0",
+      "3.1.0",
+      "3.2.0"
+    ],
+    "revenera.codeinsight.buildtask.codeinsightscan": [
+      "4.0.1"
+    ]
+  },
+  "warnings": []
+}

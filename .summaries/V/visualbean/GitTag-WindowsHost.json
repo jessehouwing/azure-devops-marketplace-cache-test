@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "visualbean",
+  "extension": "GitTag-WindowsHost",
+  "sourceTree": "58278204bb23aabdd1ee59438b5a50d6a0c9f930",
+  "tasks": {
+    "c0b4d432-e6c7-4909-87b2-d99bdb974a27": [
+      "1.1.10"
+    ],
+    "gittag": [
+      "1.1.10"
+    ],
+    "visualbean.gittag-windowshost.gittag.c0b4d432-e6c7-4909-87b2-d99bdb974a27": [
+      "1.1.10"
+    ],
+    "visualbean.gittag-windowshost.gittag.gittag": [
+      "1.1.10"
+    ]
+  },
+  "warnings": []
+}

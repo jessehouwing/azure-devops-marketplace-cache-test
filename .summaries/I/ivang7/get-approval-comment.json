@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "ivang7",
+  "extension": "get-approval-comment",
+  "sourceTree": "ebfb71b93de4c2828d1b45c76c3a90162043a112",
+  "tasks": {
+    "4c26fbaa-3552-4eca-a383-1f151681b720": [
+      "0.1.9",
+      "0.1.10",
+      "0.1.11",
+      "0.1.12",
+      "0.1.13"
+    ],
+    "getapprovalcomment": [
+      "0.1.9",
+      "0.1.10",
+      "0.1.11",
+      "0.1.12",
+      "0.1.13"
+    ],
+    "ivang7.get-approval-comment.custom-build-release-task.4c26fbaa-3552-4eca-a383-1f151681b720": [
+      "0.1.9",
+      "0.1.10",
+      "0.1.11",
+      "0.1.12",
+      "0.1.13"
+    ],
+    "ivang7.get-approval-comment.custom-build-release-task.getapprovalcomment": [
+      "0.1.9",
+      "0.1.10",
+      "0.1.11",
+      "0.1.12",
+      "0.1.13"
+    ]
+  },
+  "warnings": []
+}

@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "zoujian",
+  "extension": "zou-xamarin-android-tasks",
+  "sourceTree": "405813893f7d4ca0e02a40333b81ac5c44e58247",
+  "tasks": {
+    "f1821fab-78d1-4c22-a0e4-f98f40fd7070": [
+      "1.0.4"
+    ],
+    "zou-extract-xamarin-android-manifest": [
+      "1.0.4"
+    ],
+    "zoujian.zou-xamarin-android-tasks.zou-extract-xamarin-android-manifest.f1821fab-78d1-4c22-a0e4-f98f40fd7070": [
+      "1.0.4"
+    ],
+    "zoujian.zou-xamarin-android-tasks.zou-extract-xamarin-android-manifest.zou-extract-xamarin-android-manifest": [
+      "1.0.4"
+    ]
+  },
+  "warnings": []
+}

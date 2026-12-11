@@ -1,0 +1,114 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "uhgdevops",
+  "extension": "sql-toolkit-uhg",
+  "sourceTree": "0e4d87ea3145349cbe799a1e29f6a0589cfa6591",
+  "tasks": {
+    "6cf13cc2-b9c7-4164-af9e-1d5a0db47a6c": [
+      "2.1.2",
+      "2.1.4"
+    ],
+    "75e0df60-f8c3-44b5-a48f-83f4ff71ae4c": [
+      "2.4.1",
+      "2.4.3",
+      "2.4.4"
+    ],
+    "a614c885-96bc-42ed-9369-ea36103dd899": [
+      "2.6.2",
+      "2.6.5",
+      "2.6.6"
+    ],
+    "a8b696ba-d31e-402f-9815-69a7de733e13": [
+      "2.1.6",
+      "2.1.8"
+    ],
+    "fda5a2a7-b40f-4f19-a145-f76b8ae00dcb": [
+      "2.1.5",
+      "2.1.7"
+    ],
+    "feb5748e-3b40-43ee-b904-47494ad62488": [
+      "2.1.3",
+      "2.1.4"
+    ],
+    "run_dacpac": [
+      "2.1.3",
+      "2.1.4"
+    ],
+    "run_single_sql_script": [
+      "2.4.1",
+      "2.4.3",
+      "2.4.4"
+    ],
+    "run_sql_command": [
+      "2.1.5",
+      "2.1.7"
+    ],
+    "run_sql_scripts": [
+      "2.6.2",
+      "2.6.5",
+      "2.6.6"
+    ],
+    "run_stored_sql_script": [
+      "2.1.2",
+      "2.1.4"
+    ],
+    "sql_backup": [
+      "2.1.6",
+      "2.1.8"
+    ],
+    "uhgdevops.sql-toolkit-uhg.run_dacpac.feb5748e-3b40-43ee-b904-47494ad62488": [
+      "2.1.3",
+      "2.1.4"
+    ],
+    "uhgdevops.sql-toolkit-uhg.run_dacpac.run_dacpac": [
+      "2.1.3",
+      "2.1.4"
+    ],
+    "uhgdevops.sql-toolkit-uhg.run_single_sql_script.75e0df60-f8c3-44b5-a48f-83f4ff71ae4c": [
+      "2.4.1",
+      "2.4.3",
+      "2.4.4"
+    ],
+    "uhgdevops.sql-toolkit-uhg.run_single_sql_script.run_single_sql_script": [
+      "2.4.1",
+      "2.4.3",
+      "2.4.4"
+    ],
+    "uhgdevops.sql-toolkit-uhg.run_sql_command.fda5a2a7-b40f-4f19-a145-f76b8ae00dcb": [
+      "2.1.5",
+      "2.1.7"
+    ],
+    "uhgdevops.sql-toolkit-uhg.run_sql_command.run_sql_command": [
+      "2.1.5",
+      "2.1.7"
+    ],
+    "uhgdevops.sql-toolkit-uhg.run_sql_scripts.a614c885-96bc-42ed-9369-ea36103dd899": [
+      "2.6.2",
+      "2.6.5",
+      "2.6.6"
+    ],
+    "uhgdevops.sql-toolkit-uhg.run_sql_scripts.run_sql_scripts": [
+      "2.6.2",
+      "2.6.5",
+      "2.6.6"
+    ],
+    "uhgdevops.sql-toolkit-uhg.run_stored_procedure.6cf13cc2-b9c7-4164-af9e-1d5a0db47a6c": [
+      "2.1.2",
+      "2.1.4"
+    ],
+    "uhgdevops.sql-toolkit-uhg.run_stored_procedure.run_stored_sql_script": [
+      "2.1.2",
+      "2.1.4"
+    ],
+    "uhgdevops.sql-toolkit-uhg.sql_backup.a8b696ba-d31e-402f-9815-69a7de733e13": [
+      "2.1.6",
+      "2.1.8"
+    ],
+    "uhgdevops.sql-toolkit-uhg.sql_backup.sql_backup": [
+      "2.1.6",
+      "2.1.8"
+    ]
+  },
+  "warnings": []
+}

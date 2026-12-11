@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "ivanboyko",
+  "extension": "release-master-build",
+  "sourceTree": "4c3c1818477b6fecce9e61f63bf92dbe80466423",
+  "tasks": {
+    "a9889483-d913-4e6e-bbb7-648442b683b3": [
+      "0.2.0",
+      "0.2.1"
+    ],
+    "ivanboyko.release-master-build.vsts.trigger.releasetrigger.a9889483-d913-4e6e-bbb7-648442b683b3": [
+      "0.2.0",
+      "0.2.1"
+    ],
+    "ivanboyko.release-master-build.vsts.trigger.releasetrigger.releasemasterbuild": [
+      "0.2.0",
+      "0.2.1"
+    ],
+    "releasemasterbuild": [
+      "0.2.0",
+      "0.2.1"
+    ]
+  },
+  "warnings": []
+}

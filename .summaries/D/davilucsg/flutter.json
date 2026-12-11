@@ -1,0 +1,70 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "davilucsg",
+  "extension": "flutter",
+  "sourceTree": "eaf6334a9e633ad159703d3b5a193e4de8d52109",
+  "tasks": {
+    "208d58c8-7ebd-42a9-b21b-5a61f0c13a1e": [
+      "0.1.0"
+    ],
+    "5b5dbd11-352d-4fb9-bb37-c95bc556ce9b": [
+      "0.1.0"
+    ],
+    "5d57f4e0-6fcd-4a6e-9d29-28e60297b850": [
+      "0.1.0"
+    ],
+    "a9bbedee-2b6a-4518-83c6-e30905924da1": [
+      "0.1.0"
+    ],
+    "davilucsg.flutter.flutter-analyze.5d57f4e0-6fcd-4a6e-9d29-28e60297b850": [
+      "0.1.0"
+    ],
+    "davilucsg.flutter.flutter-analyze.flutteranalyzetask": [
+      "0.1.0"
+    ],
+    "davilucsg.flutter.flutter-build.a9bbedee-2b6a-4518-83c6-e30905924da1": [
+      "0.1.0"
+    ],
+    "davilucsg.flutter.flutter-build.flutterbuild": [
+      "0.1.0"
+    ],
+    "davilucsg.flutter.flutter-command.e0ada07e-360c-47f9-80aa-071bc8fced7f": [
+      "0.1.0"
+    ],
+    "davilucsg.flutter.flutter-command.fluttercommand": [
+      "0.1.0"
+    ],
+    "davilucsg.flutter.flutter-install.5b5dbd11-352d-4fb9-bb37-c95bc556ce9b": [
+      "0.1.0"
+    ],
+    "davilucsg.flutter.flutter-install.flutterinstall": [
+      "0.1.0"
+    ],
+    "davilucsg.flutter.flutter-test.208d58c8-7ebd-42a9-b21b-5a61f0c13a1e": [
+      "0.1.0"
+    ],
+    "davilucsg.flutter.flutter-test.fluttertest": [
+      "0.1.0"
+    ],
+    "e0ada07e-360c-47f9-80aa-071bc8fced7f": [
+      "0.1.0"
+    ],
+    "flutteranalyzetask": [
+      "0.1.0"
+    ],
+    "flutterbuild": [
+      "0.1.0"
+    ],
+    "fluttercommand": [
+      "0.1.0"
+    ],
+    "flutterinstall": [
+      "0.1.0"
+    ],
+    "fluttertest": [
+      "0.1.0"
+    ]
+  },
+  "warnings": []
+}

@@ -1,0 +1,158 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "andremarques023",
+  "extension": "DiagnosticTasks",
+  "sourceTree": "69c4eb01ef6b1cc83697c01a637216ffd9f69214",
+  "tasks": {
+    "3e60d9f0-9802-11e6-b269-cfa127bd08b1": [
+      "1.0.0",
+      "1.0.1"
+    ],
+    "7e520ba0-59ce-11e6-8b09-25a31114de37": [
+      "0.1.0",
+      "1.0.0",
+      "1.0.1",
+      "1.0.3"
+    ],
+    "80dadf00-238c-11e6-9ae9-11caaaee5cf8": [
+      "0.1.0",
+      "0.1.1",
+      "0.1.2",
+      "0.1.3",
+      "0.1.4",
+      "0.1.5",
+      "1.0.0",
+      "1.0.1",
+      "1.0.3"
+    ],
+    "a644dfb0-569b-11e6-b805-6d0a316a3311": [
+      "0.1.0",
+      "0.1.1",
+      "0.1.2",
+      "1.0.0",
+      "1.0.1",
+      "1.0.2"
+    ],
+    "addbuildtag": [
+      "0.1.0",
+      "0.1.1",
+      "0.1.2",
+      "1.0.0",
+      "1.0.1",
+      "1.0.2"
+    ],
+    "andremarques023.diagnostictasks.diagnostictasks.addbuildtag.addbuildtag": [
+      "0.1.0",
+      "0.1.1",
+      "0.1.2",
+      "1.0.0",
+      "1.0.1",
+      "1.0.2"
+    ],
+    "andremarques023.diagnostictasks.diagnostictasks.addbuildtag.cc3fd650-56d4-11e6-8258-d3f2fd672f0b": [
+      "0.1.0",
+      "0.1.1",
+      "0.1.2",
+      "1.0.0",
+      "1.0.1",
+      "1.0.2"
+    ],
+    "andremarques023.diagnostictasks.diagnostictasks.attachsummarymarkdown.7e520ba0-59ce-11e6-8b09-25a31114de37": [
+      "0.1.0",
+      "1.0.0",
+      "1.0.1",
+      "1.0.3"
+    ],
+    "andremarques023.diagnostictasks.diagnostictasks.attachsummarymarkdown.attachsummarymarkdown": [
+      "0.1.0",
+      "1.0.0",
+      "1.0.1",
+      "1.0.3"
+    ],
+    "andremarques023.diagnostictasks.diagnostictasks.logvariables.80dadf00-238c-11e6-9ae9-11caaaee5cf8": [
+      "0.1.0",
+      "0.1.1",
+      "0.1.2",
+      "0.1.3",
+      "0.1.4",
+      "0.1.5",
+      "1.0.0",
+      "1.0.1",
+      "1.0.3"
+    ],
+    "andremarques023.diagnostictasks.diagnostictasks.logvariables.logvariables": [
+      "0.1.0",
+      "0.1.1",
+      "0.1.2",
+      "0.1.3",
+      "0.1.4",
+      "0.1.5",
+      "1.0.0",
+      "1.0.1",
+      "1.0.3"
+    ],
+    "andremarques023.diagnostictasks.diagnostictasks.setvariable.3e60d9f0-9802-11e6-b269-cfa127bd08b1": [
+      "1.0.0",
+      "1.0.1"
+    ],
+    "andremarques023.diagnostictasks.diagnostictasks.setvariable.setvariable": [
+      "1.0.0",
+      "1.0.1"
+    ],
+    "andremarques023.diagnostictasks.diagnostictasks.updatebuildnumber.a644dfb0-569b-11e6-b805-6d0a316a3311": [
+      "0.1.0",
+      "0.1.1",
+      "0.1.2",
+      "1.0.0",
+      "1.0.1",
+      "1.0.2"
+    ],
+    "andremarques023.diagnostictasks.diagnostictasks.updatebuildnumber.updatebuildnumber": [
+      "0.1.0",
+      "0.1.1",
+      "0.1.2",
+      "1.0.0",
+      "1.0.1",
+      "1.0.2"
+    ],
+    "attachsummarymarkdown": [
+      "0.1.0",
+      "1.0.0",
+      "1.0.1",
+      "1.0.3"
+    ],
+    "cc3fd650-56d4-11e6-8258-d3f2fd672f0b": [
+      "0.1.0",
+      "0.1.1",
+      "0.1.2",
+      "1.0.0",
+      "1.0.1",
+      "1.0.2"
+    ],
+    "logvariables": [
+      "0.1.0",
+      "0.1.1",
+      "0.1.2",
+      "0.1.3",
+      "0.1.4",
+      "0.1.5",
+      "1.0.0",
+      "1.0.1",
+      "1.0.3"
+    ],
+    "setvariable": [
+      "1.0.0",
+      "1.0.1"
+    ],
+    "updatebuildnumber": [
+      "0.1.0",
+      "0.1.1",
+      "0.1.2",
+      "1.0.0",
+      "1.0.1",
+      "1.0.2"
+    ]
+  },
+  "warnings": []
+}

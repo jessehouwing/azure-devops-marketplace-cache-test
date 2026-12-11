@@ -1,0 +1,158 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "llima",
+  "extension": "code-management",
+  "sourceTree": "0119e0169d44f25f3acb675c244b2cc7a2d69f0e",
+  "tasks": {
+    "3522c94e-933c-4ba7-b229-6faf115820c7": [
+      "1.0.0",
+      "1.0.1",
+      "1.0.2",
+      "1.0.3",
+      "1.0.4",
+      "1.0.5",
+      "1.0.6",
+      "1.0.7",
+      "1.0.8",
+      "1.0.9",
+      "1.0.10",
+      "1.0.11",
+      "1.0.12"
+    ],
+    "9fadd229-48dc-4b97-86dd-0ae2a397cf73": [
+      "1.0.0"
+    ],
+    "9fc0551b-2945-4dbe-8bd0-60be90606e2d": [
+      "1.0.0",
+      "1.0.2",
+      "1.0.3",
+      "1.0.4",
+      "1.0.5",
+      "1.0.6",
+      "1.0.7",
+      "1.0.8",
+      "1.0.9"
+    ],
+    "code-management-mainer": [
+      "1.0.0",
+      "1.0.2",
+      "1.0.3",
+      "1.0.4",
+      "1.0.5",
+      "1.0.6",
+      "1.0.7",
+      "1.0.8",
+      "1.0.9"
+    ],
+    "code-management-markers": [
+      "1.0.0",
+      "1.0.1",
+      "1.0.2",
+      "1.0.3",
+      "1.0.4",
+      "1.0.5"
+    ],
+    "code-management-merges": [
+      "1.0.0",
+      "1.0.1",
+      "1.0.2",
+      "1.0.3",
+      "1.0.4",
+      "1.0.5",
+      "1.0.6",
+      "1.0.7",
+      "1.0.8",
+      "1.0.9",
+      "1.0.10",
+      "1.0.11",
+      "1.0.12"
+    ],
+    "code-management-versions": [
+      "1.0.0"
+    ],
+    "ea4c081e-4c2e-4405-a315-80ed31f4bf67": [
+      "1.0.0",
+      "1.0.1",
+      "1.0.2",
+      "1.0.3",
+      "1.0.4",
+      "1.0.5"
+    ],
+    "llima.code-management.code-management-build-version-task.9fadd229-48dc-4b97-86dd-0ae2a397cf73": [
+      "1.0.0"
+    ],
+    "llima.code-management.code-management-build-version-task.code-management-versions": [
+      "1.0.0"
+    ],
+    "llima.code-management.code-management-main-merge-task.9fc0551b-2945-4dbe-8bd0-60be90606e2d": [
+      "1.0.0",
+      "1.0.2",
+      "1.0.3",
+      "1.0.4",
+      "1.0.5",
+      "1.0.6",
+      "1.0.7",
+      "1.0.8",
+      "1.0.9"
+    ],
+    "llima.code-management.code-management-main-merge-task.code-management-mainer": [
+      "1.0.0",
+      "1.0.2",
+      "1.0.3",
+      "1.0.4",
+      "1.0.5",
+      "1.0.6",
+      "1.0.7",
+      "1.0.8",
+      "1.0.9"
+    ],
+    "llima.code-management.code-management-markers-task.code-management-markers": [
+      "1.0.0",
+      "1.0.1",
+      "1.0.2",
+      "1.0.3",
+      "1.0.4",
+      "1.0.5"
+    ],
+    "llima.code-management.code-management-markers-task.ea4c081e-4c2e-4405-a315-80ed31f4bf67": [
+      "1.0.0",
+      "1.0.1",
+      "1.0.2",
+      "1.0.3",
+      "1.0.4",
+      "1.0.5"
+    ],
+    "llima.code-management.code-management-release-merge-task.3522c94e-933c-4ba7-b229-6faf115820c7": [
+      "1.0.0",
+      "1.0.1",
+      "1.0.2",
+      "1.0.3",
+      "1.0.4",
+      "1.0.5",
+      "1.0.6",
+      "1.0.7",
+      "1.0.8",
+      "1.0.9",
+      "1.0.10",
+      "1.0.11",
+      "1.0.12"
+    ],
+    "llima.code-management.code-management-release-merge-task.code-management-merges": [
+      "1.0.0",
+      "1.0.1",
+      "1.0.2",
+      "1.0.3",
+      "1.0.4",
+      "1.0.5",
+      "1.0.6",
+      "1.0.7",
+      "1.0.8",
+      "1.0.9",
+      "1.0.10",
+      "1.0.11",
+      "1.0.12"
+    ]
+  },
+  "warnings": []
+}

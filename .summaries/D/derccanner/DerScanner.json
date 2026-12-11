@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "derccanner",
+  "extension": "DerScanner",
+  "sourceTree": "ef1f6edfa4b0ee1e77889c591e75b0a4a6e5f9cb",
+  "tasks": {
+    "39e5a0fd-9fdb-4b3d-b95b-75c67cb48f7d": [
+      "12.1.0"
+    ],
+    "b624813e-e2ea-4bc9-a5f8-d6b31fe91757": [
+      "12.1.0"
+    ],
+    "code analysis": [
+      "12.1.0"
+    ],
+    "d6090d4f-cf61-49f5-a557-aec5c54dd80a": [
+      "12.1.0"
+    ],
+    "derccanner.derscanner.39e5a0fd-9fdb-4b3d-b95b-75c67cb48f7d.39e5a0fd-9fdb-4b3d-b95b-75c67cb48f7d": [
+      "12.1.0"
+    ],
+    "derccanner.derscanner.39e5a0fd-9fdb-4b3d-b95b-75c67cb48f7d.code analysis": [
+      "12.1.0"
+    ],
+    "derccanner.derscanner.b624813e-e2ea-4bc9-a5f8-d6b31fe91757.b624813e-e2ea-4bc9-a5f8-d6b31fe91757": [
+      "12.1.0"
+    ],
+    "derccanner.derscanner.b624813e-e2ea-4bc9-a5f8-d6b31fe91757.code analysis": [
+      "12.1.0"
+    ],
+    "derccanner.derscanner.d6090d4f-cf61-49f5-a557-aec5c54dd80a.code analysis": [
+      "12.1.0"
+    ],
+    "derccanner.derscanner.d6090d4f-cf61-49f5-a557-aec5c54dd80a.d6090d4f-cf61-49f5-a557-aec5c54dd80a": [
+      "12.1.0"
+    ]
+  },
+  "warnings": []
+}

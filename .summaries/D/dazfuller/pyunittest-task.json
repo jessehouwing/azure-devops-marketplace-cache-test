@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "dazfuller",
+  "extension": "pyunittest-task",
+  "sourceTree": "b142fe5cc29e19ffeb9934d6fd979fe4bf33e795",
+  "tasks": {
+    "9177f350-4f43-11e7-8a59-cd20d17e2322": [
+      "0.1.0",
+      "0.1.1",
+      "0.2.0"
+    ],
+    "dazfuller.pyunittest-task.pyunittest-task.9177f350-4f43-11e7-8a59-cd20d17e2322": [
+      "0.1.0",
+      "0.1.1",
+      "0.2.0"
+    ],
+    "dazfuller.pyunittest-task.pyunittest-task.python unit test": [
+      "0.1.0",
+      "0.1.1",
+      "0.2.0"
+    ],
+    "dazfuller.pyunittest-task.pyunittest-task.pyunittesttask": [
+      "0.1.0"
+    ],
+    "python unit test": [
+      "0.1.0",
+      "0.1.1",
+      "0.2.0"
+    ],
+    "pyunittesttask": [
+      "0.1.0"
+    ]
+  },
+  "warnings": []
+}

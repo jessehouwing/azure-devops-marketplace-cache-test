@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "jerryoneal",
+  "extension": "cowsay",
+  "sourceTree": "6ccafd1685f0288402611901f267364c6861a027",
+  "tasks": {
+    "cowsay": [
+      "1.1.1"
+    ],
+    "d21cd950-e96a-11e6-a8b4-c728111937ea": [
+      "1.1.1"
+    ],
+    "jerryoneal.cowsay.custom-build-task.cowsay": [
+      "1.1.1"
+    ],
+    "jerryoneal.cowsay.custom-build-task.d21cd950-e96a-11e6-a8b4-c728111937ea": [
+      "1.1.1"
+    ]
+  },
+  "warnings": []
+}

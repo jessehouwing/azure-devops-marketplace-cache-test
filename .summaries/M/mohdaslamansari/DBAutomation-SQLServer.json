@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "mohdaslamansari",
+  "extension": "DBAutomation-SQLServer",
+  "sourceTree": "15d92ac82468072ca4f8426683b6ec96020443a9",
+  "tasks": {
+    "{b41c2ce0-5076-4706-92e0-7f7207fff266}": [
+      "1.0.3"
+    ],
+    "dbautomation-sqlserver-utility": [
+      "1.0.3"
+    ],
+    "mohdaslamansari.dbautomation-sqlserver.custom-build-task.{b41c2ce0-5076-4706-92e0-7f7207fff266}": [
+      "1.0.3"
+    ],
+    "mohdaslamansari.dbautomation-sqlserver.custom-build-task.dbautomation-sqlserver-utility": [
+      "1.0.3"
+    ]
+  },
+  "warnings": []
+}

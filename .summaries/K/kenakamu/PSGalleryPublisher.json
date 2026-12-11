@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "kenakamu",
+  "extension": "PSGalleryPublisher",
+  "sourceTree": "969fe45002f04491d7d6e2e5b1c213eaeacb5315",
+  "tasks": {
+    "04198dfa-8f17-4b7a-86e2-d14ce101f9d4": [
+      "0.1.0"
+    ],
+    "kenakamu.psgallerypublisher.powershell-gallery-publish-task.04198dfa-8f17-4b7a-86e2-d14ce101f9d4": [
+      "0.1.0"
+    ],
+    "kenakamu.psgallerypublisher.powershell-gallery-publish-task.psgallerypackager": [
+      "0.1.0"
+    ],
+    "psgallerypackager": [
+      "0.1.0"
+    ]
+  },
+  "warnings": []
+}

@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "chwebdude",
+  "extension": "badge-creator",
+  "sourceTree": "b0d33f1c00224c2e3a057a08b0c466054199bf73",
+  "tasks": {
+    "7ab49414-b37b-4b64-b96e-b66d76d3ec22": [
+      "1.0.0",
+      "1.1.0"
+    ],
+    "badge-creator": [
+      "1.0.0",
+      "1.1.0"
+    ],
+    "chwebdude.badge-creator.custom-build-task.7ab49414-b37b-4b64-b96e-b66d76d3ec22": [
+      "1.0.0",
+      "1.1.0"
+    ],
+    "chwebdude.badge-creator.custom-build-task.badge-creator": [
+      "1.0.0",
+      "1.1.0"
+    ]
+  },
+  "warnings": []
+}

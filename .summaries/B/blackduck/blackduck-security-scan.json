@@ -1,0 +1,70 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "blackduck",
+  "extension": "blackduck-security-scan",
+  "sourceTree": "7b74ffe2abf6546a6429befc0907b919c6fb8341",
+  "tasks": {
+    "ba467646-b723-4aba-a14d-bdbe8d6d5329": [
+      "2.0.0",
+      "2.1.0",
+      "2.2.0",
+      "2.3.0",
+      "2.3.1",
+      "2.4.0",
+      "2.4.1",
+      "2.5.0",
+      "2.6.0",
+      "2.7.0",
+      "2.8.0",
+      "2.9.0",
+      "2.10.0"
+    ],
+    "blackduck.blackduck-security-scan.blackducksecurityscan.ba467646-b723-4aba-a14d-bdbe8d6d5329": [
+      "2.0.0",
+      "2.1.0",
+      "2.2.0",
+      "2.3.0",
+      "2.3.1",
+      "2.4.0",
+      "2.4.1",
+      "2.5.0",
+      "2.6.0",
+      "2.7.0",
+      "2.8.0",
+      "2.9.0",
+      "2.10.0"
+    ],
+    "blackduck.blackduck-security-scan.blackducksecurityscan.blackducksecurityscan": [
+      "2.0.0",
+      "2.1.0",
+      "2.2.0",
+      "2.3.0",
+      "2.3.1",
+      "2.4.0",
+      "2.4.1",
+      "2.5.0",
+      "2.6.0",
+      "2.7.0",
+      "2.8.0",
+      "2.9.0",
+      "2.10.0"
+    ],
+    "blackducksecurityscan": [
+      "2.0.0",
+      "2.1.0",
+      "2.2.0",
+      "2.3.0",
+      "2.3.1",
+      "2.4.0",
+      "2.4.1",
+      "2.5.0",
+      "2.6.0",
+      "2.7.0",
+      "2.8.0",
+      "2.9.0",
+      "2.10.0"
+    ]
+  },
+  "warnings": []
+}

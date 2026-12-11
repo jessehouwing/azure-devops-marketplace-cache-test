@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "almatoolbox",
+  "extension": "oc-deploy-tasks",
+  "sourceTree": "a21c3eefa89de960e2ed029c04b28ef8172b6753",
+  "tasks": {
+    "24728fe0-0c55-11e6-aae6-7798211144be": [
+      "0.1.0"
+    ],
+    "8ed74860-0bad-11e6-a0ed-8d65602cc06d": [
+      "0.1.0"
+    ],
+    "almatoolbox.oc-deploy-tasks.oc3buildtask-1.ec3ee5b0-0c54-11e6-b977-a9af239354d1": [
+      "0.1.0"
+    ],
+    "almatoolbox.oc-deploy-tasks.oc3buildtask-1.oc3buildtask": [
+      "0.1.0"
+    ],
+    "almatoolbox.oc-deploy-tasks.oc3promotiontask-1.8ed74860-0bad-11e6-a0ed-8d65602cc06d": [
+      "0.1.0"
+    ],
+    "almatoolbox.oc-deploy-tasks.oc3promotiontask-1.redhat openshift 3 promotion task": [
+      "0.1.0"
+    ],
+    "almatoolbox.oc-deploy-tasks.oc3tagtask-1.24728fe0-0c55-11e6-aae6-7798211144be": [
+      "0.1.0"
+    ],
+    "almatoolbox.oc-deploy-tasks.oc3tagtask-1.oc3tagtask": [
+      "0.1.0"
+    ],
+    "ec3ee5b0-0c54-11e6-b977-a9af239354d1": [
+      "0.1.0"
+    ],
+    "oc3buildtask": [
+      "0.1.0"
+    ],
+    "oc3tagtask": [
+      "0.1.0"
+    ],
+    "redhat openshift 3 promotion task": [
+      "0.1.0"
+    ]
+  },
+  "warnings": []
+}

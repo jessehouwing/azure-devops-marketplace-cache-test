@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "Preact",
+  "extension": "ADOScheduledWorkItemQuery",
+  "sourceTree": "563a7da1a700feb96ac0b34fae052b0c59f4ca7e",
+  "tasks": {
+    "adoscheduledworkitemquery": [
+      "0.89.0"
+    ],
+    "ebded2cd-ffe0-4804-94d7-a2504ca92b1c": [
+      "0.89.0"
+    ],
+    "preact.adoscheduledworkitemquery.preactadoscheduledworkitemquery.adoscheduledworkitemquery": [
+      "0.89.0"
+    ],
+    "preact.adoscheduledworkitemquery.preactadoscheduledworkitemquery.ebded2cd-ffe0-4804-94d7-a2504ca92b1c": [
+      "0.89.0"
+    ]
+  },
+  "warnings": []
+}

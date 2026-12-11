@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "kenneth-mitton",
+  "extension": "kmitton-feature-flag-manager",
+  "sourceTree": "b259e128e04557b4ac718f8b51248ea4cc61d95b",
+  "tasks": {
+    "ab53e93a-ea10-4003-b8c7-6e0413a13f3c": [
+      "0.0.7",
+      "0.0.8",
+      "0.0.12",
+      "0.0.13",
+      "0.0.14",
+      "0.0.15",
+      "0.0.16"
+    ],
+    "kenneth-mitton.kmitton-feature-flag-manager.vault-login-task.ab53e93a-ea10-4003-b8c7-6e0413a13f3c": [
+      "0.0.7",
+      "0.0.8",
+      "0.0.12",
+      "0.0.13",
+      "0.0.14",
+      "0.0.15",
+      "0.0.16"
+    ],
+    "kenneth-mitton.kmitton-feature-flag-manager.vault-login-task.vault-login-task": [
+      "0.0.7",
+      "0.0.8",
+      "0.0.12",
+      "0.0.13",
+      "0.0.14",
+      "0.0.15",
+      "0.0.16"
+    ],
+    "vault-login-task": [
+      "0.0.7",
+      "0.0.8",
+      "0.0.12",
+      "0.0.13",
+      "0.0.14",
+      "0.0.15",
+      "0.0.16"
+    ]
+  },
+  "warnings": []
+}

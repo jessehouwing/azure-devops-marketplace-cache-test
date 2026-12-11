@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "anton-kuryan",
+  "extension": "WhiteSourceScanner",
+  "sourceTree": "1b627e7f3ff984891f722a70b1a2daf9f37e1764",
+  "tasks": {
+    "{9b1a5a80-1705-4a74-9c1e-c5c67f0ef6ca}": [
+      "0.0.2",
+      "0.0.3",
+      "0.0.4",
+      "0.0.5",
+      "0.0.6",
+      "0.1.1",
+      "0.1.2",
+      "0.1.5"
+    ],
+    "anton-kuryan.whitesourcescanner.whitesourcescanner.{9b1a5a80-1705-4a74-9c1e-c5c67f0ef6ca}": [
+      "0.0.2",
+      "0.0.3",
+      "0.0.4",
+      "0.0.5",
+      "0.0.6",
+      "0.1.1",
+      "0.1.2",
+      "0.1.5"
+    ],
+    "anton-kuryan.whitesourcescanner.whitesourcescanner.whitesourcescanner": [
+      "0.0.2",
+      "0.0.3",
+      "0.0.4",
+      "0.0.5",
+      "0.0.6",
+      "0.1.1",
+      "0.1.2",
+      "0.1.5"
+    ],
+    "whitesourcescanner": [
+      "0.0.2",
+      "0.0.3",
+      "0.0.4",
+      "0.0.5",
+      "0.0.6",
+      "0.1.1",
+      "0.1.2",
+      "0.1.5"
+    ]
+  },
+  "warnings": []
+}

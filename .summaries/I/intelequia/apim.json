@@ -1,0 +1,158 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "intelequia",
+  "extension": "apim",
+  "sourceTree": "1ffb6aed6beeb7693de350a17aac31c1dcefeb0c",
+  "tasks": {
+    "15eea4c7-7ffd-46d4-9e58-70181d892fb9": [
+      "3.0.1"
+    ],
+    "1b7dc7f5-5c2e-438c-93f5-ff3e59b31f4f": [
+      "4.0.1"
+    ],
+    "3b6d8328-cfd2-4a3d-8a13-a02271f20e0c": [
+      "5.0.1"
+    ],
+    "3bdfbdb5-29e2-4372-a4a9-84e5caf9d099": [
+      "3.0.1"
+    ],
+    "40a7b03c-0eaf-46c9-b813-1f4c903b0f08": [
+      "1.1.1"
+    ],
+    "6ecb50dd-caa7-46c5-b581-790a4762cd89": [
+      "6.0.0",
+      "6.0.1"
+    ],
+    "70c613c8-8ef7-448f-b843-b6ff001d2aa2": [
+      "5.0.2"
+    ],
+    "719178f6-1608-44e5-9bc2-cbdff55c5bcd": [
+      "4.0.2"
+    ],
+    "98bb53a5-c501-434b-9d48-fea3964850a7": [
+      "3.0.1"
+    ],
+    "a2cc613a-f6fb-4c90-acae-832e292c384c": [
+      "2.0.1"
+    ],
+    "a3b41a7b-b05b-4f81-853e-569f32ccaab4": [
+      "4.0.1"
+    ],
+    "apim": [
+      "6.0.0",
+      "6.0.1"
+    ],
+    "apimcreateorupdateproduct": [
+      "4.0.1"
+    ],
+    "apimfunction": [
+      "4.0.1"
+    ],
+    "apimfunctionversioned": [
+      "4.0.1"
+    ],
+    "apimglobalpolicy": [
+      "2.0.1"
+    ],
+    "apimoperationpolicies": [
+      "5.0.2"
+    ],
+    "apimreleaserevision": [
+      "4.0.2"
+    ],
+    "apimrestorefromrepository": [
+      "3.0.1"
+    ],
+    "apimsavetorepository": [
+      "3.0.1"
+    ],
+    "apimversioned": [
+      "5.0.1"
+    ],
+    "apimwsdl": [
+      "3.0.1"
+    ],
+    "apisecuritychecker": [
+      "1.1.1"
+    ],
+    "f9f9b407-62d1-42f7-93d7-044b00706470": [
+      "4.0.1"
+    ],
+    "intelequia.apim.apim.6ecb50dd-caa7-46c5-b581-790a4762cd89": [
+      "6.0.0",
+      "6.0.1"
+    ],
+    "intelequia.apim.apim.apim": [
+      "6.0.0",
+      "6.0.1"
+    ],
+    "intelequia.apim.apimcreateorupdateproduct.1b7dc7f5-5c2e-438c-93f5-ff3e59b31f4f": [
+      "4.0.1"
+    ],
+    "intelequia.apim.apimcreateorupdateproduct.apimcreateorupdateproduct": [
+      "4.0.1"
+    ],
+    "intelequia.apim.apimfunction.apimfunction": [
+      "4.0.1"
+    ],
+    "intelequia.apim.apimfunction.f9f9b407-62d1-42f7-93d7-044b00706470": [
+      "4.0.1"
+    ],
+    "intelequia.apim.apimfunctionversioned.a3b41a7b-b05b-4f81-853e-569f32ccaab4": [
+      "4.0.1"
+    ],
+    "intelequia.apim.apimfunctionversioned.apimfunctionversioned": [
+      "4.0.1"
+    ],
+    "intelequia.apim.apimglobalpolicy.a2cc613a-f6fb-4c90-acae-832e292c384c": [
+      "2.0.1"
+    ],
+    "intelequia.apim.apimglobalpolicy.apimglobalpolicy": [
+      "2.0.1"
+    ],
+    "intelequia.apim.apimoperationpolicies.70c613c8-8ef7-448f-b843-b6ff001d2aa2": [
+      "5.0.2"
+    ],
+    "intelequia.apim.apimoperationpolicies.apimoperationpolicies": [
+      "5.0.2"
+    ],
+    "intelequia.apim.apimreleaserevision.719178f6-1608-44e5-9bc2-cbdff55c5bcd": [
+      "4.0.2"
+    ],
+    "intelequia.apim.apimreleaserevision.apimreleaserevision": [
+      "4.0.2"
+    ],
+    "intelequia.apim.apimrestorefromrepository.3bdfbdb5-29e2-4372-a4a9-84e5caf9d099": [
+      "3.0.1"
+    ],
+    "intelequia.apim.apimrestorefromrepository.apimrestorefromrepository": [
+      "3.0.1"
+    ],
+    "intelequia.apim.apimsavetorepository.15eea4c7-7ffd-46d4-9e58-70181d892fb9": [
+      "3.0.1"
+    ],
+    "intelequia.apim.apimsavetorepository.apimsavetorepository": [
+      "3.0.1"
+    ],
+    "intelequia.apim.apimversioned.3b6d8328-cfd2-4a3d-8a13-a02271f20e0c": [
+      "5.0.1"
+    ],
+    "intelequia.apim.apimversioned.apimversioned": [
+      "5.0.1"
+    ],
+    "intelequia.apim.apimwsdl.98bb53a5-c501-434b-9d48-fea3964850a7": [
+      "3.0.1"
+    ],
+    "intelequia.apim.apimwsdl.apimwsdl": [
+      "3.0.1"
+    ],
+    "intelequia.apim.apisecuritychecker.40a7b03c-0eaf-46c9-b813-1f4c903b0f08": [
+      "1.1.1"
+    ],
+    "intelequia.apim.apisecuritychecker.apisecuritychecker": [
+      "1.1.1"
+    ]
+  },
+  "warnings": []
+}

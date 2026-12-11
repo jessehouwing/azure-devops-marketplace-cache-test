@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "ReubenCabrera",
+  "extension": "f5-tasks",
+  "sourceTree": "172a1458ff7cecdc9c2bf0a862130cdbeb97caa2",
+  "tasks": {
+    "277cec78-f24a-4659-9d27-9768df99b5f5": [
+      "0.3.5",
+      "0.3.6"
+    ],
+    "changef5poolstatus": [
+      "0.3.5",
+      "0.3.6"
+    ],
+    "reubencabrera.f5-tasks.changef5poolstatus.277cec78-f24a-4659-9d27-9768df99b5f5": [
+      "0.3.5",
+      "0.3.6"
+    ],
+    "reubencabrera.f5-tasks.changef5poolstatus.changef5poolstatus": [
+      "0.3.5",
+      "0.3.6"
+    ]
+  },
+  "warnings": []
+}

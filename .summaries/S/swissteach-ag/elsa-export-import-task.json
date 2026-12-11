@@ -1,0 +1,94 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "swissteach-ag",
+  "extension": "elsa-export-import-task",
+  "sourceTree": "0be5d441e0eed0ccb5f0339e1bf4e619958fa2e3",
+  "tasks": {
+    "5b02f149-4a8e-4f56-97e7-20df00bde70c": [
+      "1.0.0",
+      "1.0.1",
+      "1.0.2",
+      "1.0.3",
+      "1.0.5",
+      "1.0.7",
+      "1.0.8",
+      "1.1.0",
+      "1.2.0"
+    ],
+    "75ea738b-2918-4f1b-9e80-fb25d62f95d5": [
+      "1.0.0",
+      "1.0.5",
+      "1.0.7",
+      "1.0.8",
+      "1.1.0",
+      "1.2.0",
+      "1.2.1",
+      "1.2.2"
+    ],
+    "elsa-backup-workflow-definition": [
+      "1.0.0",
+      "1.0.1",
+      "1.0.2",
+      "1.0.3",
+      "1.0.5",
+      "1.0.7",
+      "1.0.8",
+      "1.1.0",
+      "1.2.0"
+    ],
+    "elsa-restore-workflow-definition": [
+      "1.0.0",
+      "1.0.5",
+      "1.0.7",
+      "1.0.8",
+      "1.1.0",
+      "1.2.0",
+      "1.2.1",
+      "1.2.2"
+    ],
+    "swissteach-ag.elsa-export-import-task.elsa-export-task.5b02f149-4a8e-4f56-97e7-20df00bde70c": [
+      "1.0.0",
+      "1.0.1",
+      "1.0.2",
+      "1.0.3",
+      "1.0.5",
+      "1.0.7",
+      "1.0.8",
+      "1.1.0",
+      "1.2.0"
+    ],
+    "swissteach-ag.elsa-export-import-task.elsa-export-task.elsa-backup-workflow-definition": [
+      "1.0.0",
+      "1.0.1",
+      "1.0.2",
+      "1.0.3",
+      "1.0.5",
+      "1.0.7",
+      "1.0.8",
+      "1.1.0",
+      "1.2.0"
+    ],
+    "swissteach-ag.elsa-export-import-task.elsa-import-task.75ea738b-2918-4f1b-9e80-fb25d62f95d5": [
+      "1.0.0",
+      "1.0.5",
+      "1.0.7",
+      "1.0.8",
+      "1.1.0",
+      "1.2.0",
+      "1.2.1",
+      "1.2.2"
+    ],
+    "swissteach-ag.elsa-export-import-task.elsa-import-task.elsa-restore-workflow-definition": [
+      "1.0.0",
+      "1.0.5",
+      "1.0.7",
+      "1.0.8",
+      "1.1.0",
+      "1.2.0",
+      "1.2.1",
+      "1.2.2"
+    ]
+  },
+  "warnings": []
+}

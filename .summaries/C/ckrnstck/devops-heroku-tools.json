@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "ckrnstck",
+  "extension": "devops-heroku-tools",
+  "sourceTree": "189a78b5dca7a9fff5b1f62ff5b9c6e1697516fe",
+  "tasks": {
+    "ckrnstck.devops-heroku-tools.pushu-to-heroku.f8226c79-c11c-442f-99a9-f58ec42b6935": [
+      "0.1.0"
+    ],
+    "ckrnstck.devops-heroku-tools.pushu-to-heroku.pushtoheroku": [
+      "0.1.0"
+    ],
+    "f8226c79-c11c-442f-99a9-f58ec42b6935": [
+      "0.1.0"
+    ],
+    "pushtoheroku": [
+      "0.1.0"
+    ]
+  },
+  "warnings": []
+}

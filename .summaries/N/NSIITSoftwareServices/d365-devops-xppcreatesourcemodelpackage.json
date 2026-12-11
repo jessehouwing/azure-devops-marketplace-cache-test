@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "NSIITSoftwareServices",
+  "extension": "d365-devops-xppcreatesourcemodelpackage",
+  "sourceTree": "00362fa601f39deb2b8a857baa5e61a88ea4d204",
+  "tasks": {
+    "e4be9ef8-2b4b-4630-b263-ee06af231b31": [
+      "0.1.7",
+      "0.1.8",
+      "0.1.9"
+    ],
+    "nsiitsoftwareservices.d365-devops-xppcreatesourcemodelpackage.xppcreatesourcemodelpackage.e4be9ef8-2b4b-4630-b263-ee06af231b31": [
+      "0.1.7",
+      "0.1.8",
+      "0.1.9"
+    ],
+    "nsiitsoftwareservices.d365-devops-xppcreatesourcemodelpackage.xppcreatesourcemodelpackage.xppcreatesourcemodelpackage": [
+      "0.1.7",
+      "0.1.8",
+      "0.1.9"
+    ],
+    "xppcreatesourcemodelpackage": [
+      "0.1.7",
+      "0.1.8",
+      "0.1.9"
+    ]
+  },
+  "warnings": []
+}

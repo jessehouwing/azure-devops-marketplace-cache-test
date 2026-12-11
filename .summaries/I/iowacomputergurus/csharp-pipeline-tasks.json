@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "iowacomputergurus",
+  "extension": "csharp-pipeline-tasks",
+  "sourceTree": "06e27cbb6cde036a626e658a354f550d3e64f313",
+  "tasks": {
+    "425b9f05-4fa7-42d2-b5e0-e06b4c7143da": [
+      "2.1.0",
+      "2.2.0"
+    ],
+    "iowacomputergurus.csharp-pipeline-tasks.set-csharp-assembly-version.425b9f05-4fa7-42d2-b5e0-e06b4c7143da": [
+      "2.1.0",
+      "2.2.0"
+    ],
+    "iowacomputergurus.csharp-pipeline-tasks.set-csharp-assembly-version.set-csharp-assembly-version": [
+      "2.1.0",
+      "2.2.0"
+    ],
+    "set-csharp-assembly-version": [
+      "2.1.0",
+      "2.2.0"
+    ]
+  },
+  "warnings": []
+}

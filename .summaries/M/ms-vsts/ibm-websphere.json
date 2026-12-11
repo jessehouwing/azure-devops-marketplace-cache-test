@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "ms-vsts",
+  "extension": "ibm-websphere",
+  "sourceTree": "73e5bcbf32593e731252f3193bc82628c49cd259",
+  "tasks": {
+    "45eefadd-e59d-43cc-84ff-17b7fcf1fb2e": [
+      "1.114.0"
+    ],
+    "ibmwebsphere": [
+      "1.114.0"
+    ],
+    "ms-vsts.ibm-websphere.ibm-websphere.45eefadd-e59d-43cc-84ff-17b7fcf1fb2e": [
+      "1.114.0"
+    ],
+    "ms-vsts.ibm-websphere.ibm-websphere.ibmwebsphere": [
+      "1.114.0"
+    ]
+  },
+  "warnings": []
+}

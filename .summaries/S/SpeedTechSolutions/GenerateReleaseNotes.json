@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "SpeedTechSolutions",
+  "extension": "GenerateReleaseNotes",
+  "sourceTree": "099da43f4d6b3ca383b61ac549babcbf96a8a1bf",
+  "tasks": {
+    "61742d69-accf-48d8-b263-95f1e60beee1": [
+      "0.1.20",
+      "0.1.26",
+      "0.1.33",
+      "0.1.38",
+      "0.1.40",
+      "0.1.48"
+    ],
+    "generatereleasenotes": [
+      "0.1.20",
+      "0.1.26",
+      "0.1.33",
+      "0.1.38",
+      "0.1.40",
+      "0.1.48"
+    ],
+    "speedtechsolutions.generatereleasenotes.generatereleasenotes.61742d69-accf-48d8-b263-95f1e60beee1": [
+      "0.1.20",
+      "0.1.26",
+      "0.1.33",
+      "0.1.38",
+      "0.1.40",
+      "0.1.48"
+    ],
+    "speedtechsolutions.generatereleasenotes.generatereleasenotes.generatereleasenotes": [
+      "0.1.20",
+      "0.1.26",
+      "0.1.33",
+      "0.1.38",
+      "0.1.40",
+      "0.1.48"
+    ]
+  },
+  "warnings": []
+}

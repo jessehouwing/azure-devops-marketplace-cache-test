@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "pirafrank",
+  "extension": "poof-setup",
+  "sourceTree": "b6d70429fd6eac9b23e5fcdb3e602dd2d08d098d",
+  "tasks": {
+    "7c0be68d-4be0-41cb-9328-bce57ba156b7": [
+      "1.0.5",
+      "1.0.6"
+    ],
+    "pirafrank.poof-setup.poof-install-task.7c0be68d-4be0-41cb-9328-bce57ba156b7": [
+      "1.0.5",
+      "1.0.6"
+    ],
+    "pirafrank.poof-setup.poof-install-task.setuppoof": [
+      "1.0.5",
+      "1.0.6"
+    ],
+    "setuppoof": [
+      "1.0.5",
+      "1.0.6"
+    ]
+  },
+  "warnings": []
+}

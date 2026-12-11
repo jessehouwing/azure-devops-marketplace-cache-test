@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "Newmark",
+  "extension": "prian",
+  "sourceTree": "69413a5e2478062df64eb94a0416cbc324bb3a22",
+  "tasks": {
+    "89ac5a38-b3ab-4c40-addf-f34274402257": [
+      "2.2.2",
+      "2.2.25"
+    ],
+    "newmark.prian.custom-build-release-task.89ac5a38-b3ab-4c40-addf-f34274402257": [
+      "2.2.2",
+      "2.2.25"
+    ],
+    "newmark.prian.custom-build-release-task.prian": [
+      "2.2.2",
+      "2.2.25"
+    ],
+    "prian": [
+      "2.2.2",
+      "2.2.25"
+    ]
+  },
+  "warnings": []
+}

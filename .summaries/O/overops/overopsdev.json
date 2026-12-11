@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "overops",
+  "extension": "overopsdev",
+  "sourceTree": "134a34f247fd2ad56df7735caffb8681dbd35f97",
+  "tasks": {
+    "ef7c8a5d-bf75-467a-b036-c2eb1fd9c332": [
+      "1.0.163",
+      "1.0.193",
+      "1.0.196",
+      "1.0.197",
+      "1.0.243"
+    ],
+    "overops.overopsdev.custom-build-release-task.ef7c8a5d-bf75-467a-b036-c2eb1fd9c332": [
+      "1.0.163",
+      "1.0.193",
+      "1.0.196",
+      "1.0.197",
+      "1.0.243"
+    ],
+    "overops.overopsdev.custom-build-release-task.overopsqualityreport": [
+      "1.0.163",
+      "1.0.193",
+      "1.0.196",
+      "1.0.197",
+      "1.0.243"
+    ],
+    "overopsqualityreport": [
+      "1.0.163",
+      "1.0.193",
+      "1.0.196",
+      "1.0.197",
+      "1.0.243"
+    ]
+  },
+  "warnings": []
+}

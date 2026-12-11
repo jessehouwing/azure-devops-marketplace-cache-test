@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "finite-state",
+  "extension": "binary-scan",
+  "sourceTree": "89e582747ef53c1c4ea807b834d945fe85414f68",
+  "tasks": {
+    "4dab1a3f-7508-4b4e-92ff-4d7a5a653ab8": [
+      "0.0.2",
+      "1.0.0",
+      "1.0.1",
+      "1.0.2",
+      "1.0.4"
+    ],
+    "finite-state-binary-scan": [
+      "0.0.2",
+      "1.0.0",
+      "1.0.1",
+      "1.0.2",
+      "1.0.4"
+    ],
+    "finite-state.binary-scan.binaryscan.4dab1a3f-7508-4b4e-92ff-4d7a5a653ab8": [
+      "0.0.2",
+      "1.0.0",
+      "1.0.1",
+      "1.0.2",
+      "1.0.4"
+    ],
+    "finite-state.binary-scan.binaryscan.finite-state-binary-scan": [
+      "0.0.2",
+      "1.0.0",
+      "1.0.1",
+      "1.0.2",
+      "1.0.4"
+    ]
+  },
+  "warnings": []
+}

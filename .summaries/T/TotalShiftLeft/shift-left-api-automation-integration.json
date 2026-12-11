@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "TotalShiftLeft",
+  "extension": "shift-left-api-automation-integration",
+  "sourceTree": "b26512aa353e0c41a7c25043d52e637e6e322403",
+  "tasks": {
+    "8f3a2c1b-9d0e-4f5a-8b7c-1a2b3c4d5e6f": [
+      "1.0.0"
+    ],
+    "shiftleft-api-integration-task": [
+      "1.0.0"
+    ],
+    "totalshiftleft.shift-left-api-automation-integration.shiftleft-api-integration-task.8f3a2c1b-9d0e-4f5a-8b7c-1a2b3c4d5e6f": [
+      "1.0.0"
+    ],
+    "totalshiftleft.shift-left-api-automation-integration.shiftleft-api-integration-task.shiftleft-api-integration-task": [
+      "1.0.0"
+    ]
+  },
+  "warnings": []
+}

@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "mmajcica",
+  "extension": "PicklesGenerator",
+  "sourceTree": "a2a4ec17a50f7ee924bf9fb3010eb4e9da051853",
+  "tasks": {
+    "9c51e2d0-3f17-11e8-bc78-ebd2853351dc": [
+      "1.0.0",
+      "1.1.0"
+    ],
+    "mmajcica.picklesgenerator.picklesgeneratortask.9c51e2d0-3f17-11e8-bc78-ebd2853351dc": [
+      "1.0.0",
+      "1.1.0"
+    ],
+    "mmajcica.picklesgenerator.picklesgeneratortask.pickles": [
+      "1.0.0",
+      "1.1.0"
+    ],
+    "pickles": [
+      "1.0.0",
+      "1.1.0"
+    ]
+  },
+  "warnings": []
+}

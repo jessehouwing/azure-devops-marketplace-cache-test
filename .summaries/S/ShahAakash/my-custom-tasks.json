@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "ShahAakash",
+  "extension": "my-custom-tasks",
+  "sourceTree": "5a8524c3eda8a676292a205ea1945b9c585bbb37",
+  "tasks": {
+    "d3b5f6c2-4c3e-4f2e-9f7b-2a1e5e6c7d8f": [
+      "0.1.0",
+      "2.1.0",
+      "2.2.0"
+    ],
+    "demotask": [
+      "0.1.0",
+      "2.1.0",
+      "2.2.0"
+    ],
+    "shahaakash.my-custom-tasks.my-custom-task.d3b5f6c2-4c3e-4f2e-9f7b-2a1e5e6c7d8f": [
+      "0.1.0",
+      "2.1.0",
+      "2.2.0"
+    ],
+    "shahaakash.my-custom-tasks.my-custom-task.demotask": [
+      "0.1.0",
+      "2.1.0",
+      "2.2.0"
+    ]
+  },
+  "warnings": []
+}

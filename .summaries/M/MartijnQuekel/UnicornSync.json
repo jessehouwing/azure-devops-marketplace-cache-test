@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "MartijnQuekel",
+  "extension": "UnicornSync",
+  "sourceTree": "7ab3321f183d829af495321f6e0a28038ca7004e",
+  "tasks": {
+    "475ad458-6778-4e40-a8b5-5f983bea595d": [
+      "0.2.0",
+      "0.3.0",
+      "0.5.0",
+      "0.6.0",
+      "0.7.0"
+    ],
+    "martijnquekel.unicornsync.unicornsync.475ad458-6778-4e40-a8b5-5f983bea595d": [
+      "0.2.0",
+      "0.3.0",
+      "0.5.0",
+      "0.6.0",
+      "0.7.0"
+    ],
+    "martijnquekel.unicornsync.unicornsync.unicornsync": [
+      "0.2.0",
+      "0.3.0",
+      "0.5.0",
+      "0.6.0",
+      "0.7.0"
+    ],
+    "unicornsync": [
+      "0.2.0",
+      "0.3.0",
+      "0.5.0",
+      "0.6.0",
+      "0.7.0"
+    ]
+  },
+  "warnings": []
+}

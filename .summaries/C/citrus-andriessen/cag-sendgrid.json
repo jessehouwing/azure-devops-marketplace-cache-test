@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "citrus-andriessen",
+  "extension": "cag-sendgrid",
+  "sourceTree": "52a55c09670e3d35755dee1dac8c16fda6ce826b",
+  "tasks": {
+    "afed8e99-0afe-4224-985a-0dca20058aa7": [
+      "1.0.11",
+      "1.0.12",
+      "1.0.13",
+      "1.0.14",
+      "1.1.10",
+      "1.2.0",
+      "1.2.1"
+    ],
+    "citrus-andriessen.cag-sendgrid.custom-build-release-task.afed8e99-0afe-4224-985a-0dca20058aa7": [
+      "1.0.11",
+      "1.0.12",
+      "1.0.13",
+      "1.0.14",
+      "1.1.10",
+      "1.2.0",
+      "1.2.1"
+    ],
+    "citrus-andriessen.cag-sendgrid.custom-build-release-task.sendgrid": [
+      "1.0.11",
+      "1.0.12",
+      "1.0.13",
+      "1.0.14",
+      "1.1.10",
+      "1.2.0",
+      "1.2.1"
+    ],
+    "sendgrid": [
+      "1.0.11",
+      "1.0.12",
+      "1.0.13",
+      "1.0.14",
+      "1.1.10",
+      "1.2.0",
+      "1.2.1"
+    ]
+  },
+  "warnings": []
+}

@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "automagically",
+  "extension": "ExecuteRemoteFile",
+  "sourceTree": "3b1ea1b618ec003f12b118f6b38f08f6bb0e0a87",
+  "tasks": {
+    "398fc761-6303-4a6b-bb12-bfa0947bd2f8": [
+      "1.0.0",
+      "1.0.1",
+      "1.0.2"
+    ],
+    "automagically.executeremotefile.executeremotefile.398fc761-6303-4a6b-bb12-bfa0947bd2f8": [
+      "1.0.0",
+      "1.0.1",
+      "1.0.2"
+    ],
+    "automagically.executeremotefile.executeremotefile.executeremotefile": [
+      "1.0.0",
+      "1.0.1",
+      "1.0.2"
+    ],
+    "executeremotefile": [
+      "1.0.0",
+      "1.0.1",
+      "1.0.2"
+    ]
+  },
+  "warnings": []
+}

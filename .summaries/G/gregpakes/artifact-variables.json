@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "gregpakes",
+  "extension": "artifact-variables",
+  "sourceTree": "9813cd5547c11e7e4935ce43fc576eaee37ea26d",
+  "tasks": {
+    "8be531be-acc2-472d-a398-0bfb21e68bc6": [
+      "0.1.16",
+      "0.1.17",
+      "0.1.18",
+      "0.1.19",
+      "0.1.20",
+      "0.1.21"
+    ],
+    "artifactvariables": [
+      "0.1.16",
+      "0.1.17",
+      "0.1.18",
+      "0.1.19",
+      "0.1.20",
+      "0.1.21"
+    ],
+    "gregpakes.artifact-variables.artifactvariables-task.8be531be-acc2-472d-a398-0bfb21e68bc6": [
+      "0.1.16",
+      "0.1.17",
+      "0.1.18",
+      "0.1.19",
+      "0.1.20",
+      "0.1.21"
+    ],
+    "gregpakes.artifact-variables.artifactvariables-task.artifactvariables": [
+      "0.1.16",
+      "0.1.17",
+      "0.1.18",
+      "0.1.19",
+      "0.1.20",
+      "0.1.21"
+    ]
+  },
+  "warnings": []
+}

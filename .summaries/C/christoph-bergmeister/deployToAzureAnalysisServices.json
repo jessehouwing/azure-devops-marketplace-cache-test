@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "christoph-bergmeister",
+  "extension": "deployToAzureAnalysisServices",
+  "sourceTree": "3ef0e2f167715c69b35a00d2da53112602f0f78a",
+  "tasks": {
+    "addrolemembertoazureanalysisservices": [
+      "1.0.0",
+      "1.0.1",
+      "1.0.2"
+    ],
+    "c306f58e-73d0-4233-9bee-fbe13a0bcd13": [
+      "1.0.0",
+      "1.0.1",
+      "1.0.2"
+    ],
+    "christoph-bergmeister.deploytoazureanalysisservices.add-member-to-role-azure-analysis-services-task.addrolemembertoazureanalysisservices": [
+      "1.0.0",
+      "1.0.1",
+      "1.0.2"
+    ],
+    "christoph-bergmeister.deploytoazureanalysisservices.add-member-to-role-azure-analysis-services-task.c306f58e-73d0-4233-9bee-fbe13a0bcd13": [
+      "1.0.0",
+      "1.0.1",
+      "1.0.2"
+    ],
+    "christoph-bergmeister.deploytoazureanalysisservices.deploy-to-azure-analysis-services-task.deploytoazureanalysisservices": [
+      "1.0.0",
+      "1.0.1",
+      "1.0.2"
+    ],
+    "christoph-bergmeister.deploytoazureanalysisservices.deploy-to-azure-analysis-services-task.f3013eb7-8703-4198-aa5a-77b90daea7dd": [
+      "1.0.0",
+      "1.0.1",
+      "1.0.2"
+    ],
+    "deploytoazureanalysisservices": [
+      "1.0.0",
+      "1.0.1",
+      "1.0.2"
+    ],
+    "f3013eb7-8703-4198-aa5a-77b90daea7dd": [
+      "1.0.0",
+      "1.0.1",
+      "1.0.2"
+    ]
+  },
+  "warnings": []
+}

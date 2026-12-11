@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "tsvetilian",
+  "extension": "post-job-bash",
+  "sourceTree": "e0ebecbf6edde24965d51b7a3ca7e1daaec181f4",
+  "tasks": {
+    "43e33c97-8e8e-4378-b70e-3034b61d36a7": [
+      "1.0.3",
+      "1.0.4",
+      "1.0.5",
+      "1.0.6",
+      "2.0.0",
+      "2.0.1"
+    ],
+    "postjobbash": [
+      "1.0.3",
+      "1.0.4",
+      "1.0.5",
+      "1.0.6",
+      "2.0.0",
+      "2.0.1"
+    ],
+    "tsvetilian.post-job-bash.custom-post-job-bash-task.43e33c97-8e8e-4378-b70e-3034b61d36a7": [
+      "1.0.3",
+      "1.0.4",
+      "1.0.5",
+      "1.0.6",
+      "2.0.0",
+      "2.0.1"
+    ],
+    "tsvetilian.post-job-bash.custom-post-job-bash-task.postjobbash": [
+      "1.0.3",
+      "1.0.4",
+      "1.0.5",
+      "1.0.6",
+      "2.0.0",
+      "2.0.1"
+    ]
+  },
+  "warnings": []
+}

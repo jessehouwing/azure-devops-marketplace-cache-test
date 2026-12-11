@@ -1,0 +1,62 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "NicoDGK",
+  "extension": "SelectiveCheckoutReborn",
+  "sourceTree": "e81589cd63ff98bee4cb1a4f23ca4d68b7e7c892",
+  "tasks": {
+    "596921a8-aed8-4ce2-b0ea-0bbca6d802ce": [
+      "0.2.54",
+      "0.2.55",
+      "0.2.65",
+      "0.2.66",
+      "0.2.67",
+      "0.2.68",
+      "0.2.69",
+      "0.2.70",
+      "0.2.71",
+      "0.2.72",
+      "0.2.73"
+    ],
+    "nicodgk.selectivecheckoutreborn.selective-checkout-task.596921a8-aed8-4ce2-b0ea-0bbca6d802ce": [
+      "0.2.54",
+      "0.2.55",
+      "0.2.65",
+      "0.2.66",
+      "0.2.67",
+      "0.2.68",
+      "0.2.69",
+      "0.2.70",
+      "0.2.71",
+      "0.2.72",
+      "0.2.73"
+    ],
+    "nicodgk.selectivecheckoutreborn.selective-checkout-task.selectivecheckoutreborn": [
+      "0.2.54",
+      "0.2.55",
+      "0.2.65",
+      "0.2.66",
+      "0.2.67",
+      "0.2.68",
+      "0.2.69",
+      "0.2.70",
+      "0.2.71",
+      "0.2.72",
+      "0.2.73"
+    ],
+    "selectivecheckoutreborn": [
+      "0.2.54",
+      "0.2.55",
+      "0.2.65",
+      "0.2.66",
+      "0.2.67",
+      "0.2.68",
+      "0.2.69",
+      "0.2.70",
+      "0.2.71",
+      "0.2.72",
+      "0.2.73"
+    ]
+  },
+  "warnings": []
+}

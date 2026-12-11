@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "kocsistem-ronesans",
+  "extension": "devsecops-scan",
+  "sourceTree": "5e5a7437cca015b94c18545eab66a300398820b0",
+  "tasks": {
+    "39b17380-8d14-4e0b-ac1d-8b7b6ae5f200": [
+      "1.0.0",
+      "1.0.1",
+      "1.0.2",
+      "1.0.4",
+      "1.0.6",
+      "1.0.7",
+      "1.0.8",
+      "1.0.10"
+    ],
+    "devsecopsscan": [
+      "1.0.0",
+      "1.0.1",
+      "1.0.2",
+      "1.0.4",
+      "1.0.6",
+      "1.0.7",
+      "1.0.8",
+      "1.0.10"
+    ],
+    "kocsistem-ronesans.devsecops-scan.devsecops-scan-task.39b17380-8d14-4e0b-ac1d-8b7b6ae5f200": [
+      "1.0.0",
+      "1.0.1",
+      "1.0.2",
+      "1.0.4",
+      "1.0.6",
+      "1.0.7",
+      "1.0.8",
+      "1.0.10"
+    ],
+    "kocsistem-ronesans.devsecops-scan.devsecops-scan-task.devsecopsscan": [
+      "1.0.0",
+      "1.0.1",
+      "1.0.2",
+      "1.0.4",
+      "1.0.6",
+      "1.0.7",
+      "1.0.8",
+      "1.0.10"
+    ]
+  },
+  "warnings": []
+}

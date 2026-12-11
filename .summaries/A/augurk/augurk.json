@@ -1,0 +1,138 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "augurk",
+  "extension": "augurk",
+  "sourceTree": "f4840d49f4b635c3696910a6462989b0a1ec995e",
+  "tasks": {
+    "0039234d-250b-4c8f-a65e-b7c102e433ba": [
+      "0.3.3",
+      "0.3.6",
+      "0.3.8"
+    ],
+    "1ed5ba78-458a-4c9e-b2b0-16edbdd52712": [
+      "0.1.6",
+      "0.1.7",
+      "0.2.0",
+      "0.2.1"
+    ],
+    "304df4eb-62e8-450c-9d79-8f186798f803": [
+      "0.5.0",
+      "0.5.1",
+      "0.5.2",
+      "0.6.0",
+      "0.7.0",
+      "0.7.1",
+      "1.0.0",
+      "1.0.4",
+      "1.0.5"
+    ],
+    "3b04573e-7699-440a-93ae-8f7b06259078": [
+      "0.1.2",
+      "0.1.4",
+      "0.1.5"
+    ],
+    "972a43b8-1d86-4772-a8d6-6a6271f759df": [
+      "0.1.4",
+      "0.1.5",
+      "0.1.6"
+    ],
+    "augurk.augurk.augurk-cli-installer.1ed5ba78-458a-4c9e-b2b0-16edbdd52712": [
+      "0.1.6",
+      "0.1.7",
+      "0.2.0",
+      "0.2.1"
+    ],
+    "augurk.augurk.augurk-cli-installer.augurkcliinstaller": [
+      "0.1.6",
+      "0.1.7",
+      "0.2.0",
+      "0.2.1"
+    ],
+    "augurk.augurk.augurk-cli.0039234d-250b-4c8f-a65e-b7c102e433ba": [
+      "0.3.3",
+      "0.3.6",
+      "0.3.8"
+    ],
+    "augurk.augurk.augurk-cli.augurkcli": [
+      "0.3.3",
+      "0.3.6",
+      "0.3.8"
+    ],
+    "augurk.augurk.augurk-csharp-analyzer-installer.972a43b8-1d86-4772-a8d6-6a6271f759df": [
+      "0.1.4",
+      "0.1.5",
+      "0.1.6"
+    ],
+    "augurk.augurk.augurk-csharp-analyzer-installer.augurkcsharpanalyzerinstaller": [
+      "0.1.4",
+      "0.1.5",
+      "0.1.6"
+    ],
+    "augurk.augurk.augurk-csharp-analyzer.3b04573e-7699-440a-93ae-8f7b06259078": [
+      "0.1.2",
+      "0.1.4",
+      "0.1.5"
+    ],
+    "augurk.augurk.augurk-csharp-analyzer.augurkcsharpanalyzer": [
+      "0.1.2",
+      "0.1.4",
+      "0.1.5"
+    ],
+    "augurk.augurk.publish-features-to-augurk.304df4eb-62e8-450c-9d79-8f186798f803": [
+      "0.5.0",
+      "0.5.1",
+      "0.5.2",
+      "0.6.0",
+      "0.7.0",
+      "0.7.1",
+      "1.0.0",
+      "1.0.4",
+      "1.0.5"
+    ],
+    "augurk.augurk.publish-features-to-augurk.publishfeaturestoaugurk": [
+      "0.5.0",
+      "0.5.1",
+      "0.5.2",
+      "0.6.0",
+      "0.7.0",
+      "0.7.1",
+      "1.0.0",
+      "1.0.4",
+      "1.0.5"
+    ],
+    "augurkcli": [
+      "0.3.3",
+      "0.3.6",
+      "0.3.8"
+    ],
+    "augurkcliinstaller": [
+      "0.1.6",
+      "0.1.7",
+      "0.2.0",
+      "0.2.1"
+    ],
+    "augurkcsharpanalyzer": [
+      "0.1.2",
+      "0.1.4",
+      "0.1.5"
+    ],
+    "augurkcsharpanalyzerinstaller": [
+      "0.1.4",
+      "0.1.5",
+      "0.1.6"
+    ],
+    "publishfeaturestoaugurk": [
+      "0.5.0",
+      "0.5.1",
+      "0.5.2",
+      "0.6.0",
+      "0.7.0",
+      "0.7.1",
+      "1.0.0",
+      "1.0.4",
+      "1.0.5"
+    ]
+  },
+  "warnings": []
+}

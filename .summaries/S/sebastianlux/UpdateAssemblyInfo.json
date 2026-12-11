@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "sebastianlux",
+  "extension": "UpdateAssemblyInfo",
+  "sourceTree": "987ba7d462605e368968292a437fe8d348af11c5",
+  "tasks": {
+    "15d52d16-71e4-4d11-997f-9d51ed147255": [
+      "1.0.0",
+      "1.1.0",
+      "1.1.1",
+      "1.1.2",
+      "1.2.0"
+    ],
+    "sebastianlux.updateassemblyinfo.updateassemblyinfo-task.15d52d16-71e4-4d11-997f-9d51ed147255": [
+      "1.0.0",
+      "1.1.0",
+      "1.1.1",
+      "1.1.2",
+      "1.2.0"
+    ],
+    "sebastianlux.updateassemblyinfo.updateassemblyinfo-task.update assemblyinfo": [
+      "1.0.0",
+      "1.1.0",
+      "1.1.1",
+      "1.1.2",
+      "1.2.0"
+    ],
+    "update assemblyinfo": [
+      "1.0.0",
+      "1.1.0",
+      "1.1.1",
+      "1.1.2",
+      "1.2.0"
+    ]
+  },
+  "warnings": []
+}

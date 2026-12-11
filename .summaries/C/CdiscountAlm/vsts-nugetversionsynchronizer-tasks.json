@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "CdiscountAlm",
+  "extension": "vsts-nugetversionsynchronizer-tasks",
+  "sourceTree": "bbf9dc71375803d7bb9a782d1b69a92d057980cd",
+  "tasks": {
+    "c8d9a679-16ea-4edf-a75c-5fc672395372": [
+      "0.0.3",
+      "0.0.4"
+    ],
+    "cdiscountalm.vsts-nugetversionsynchronizer-tasks.vsts-nugetversionsynchronizer-task.c8d9a679-16ea-4edf-a75c-5fc672395372": [
+      "0.0.3",
+      "0.0.4"
+    ],
+    "cdiscountalm.vsts-nugetversionsynchronizer-tasks.vsts-nugetversionsynchronizer-task.nugetversionsynchronizer": [
+      "0.0.3",
+      "0.0.4"
+    ],
+    "nugetversionsynchronizer": [
+      "0.0.3",
+      "0.0.4"
+    ]
+  },
+  "warnings": []
+}

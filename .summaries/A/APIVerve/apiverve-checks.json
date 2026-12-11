@@ -1,0 +1,70 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "APIVerve",
+  "extension": "apiverve-checks",
+  "sourceTree": "65dd1bf8979e8c5fa4161ef14e5d8eca5c8853c5",
+  "tasks": {
+    "70f716f1-5eac-4b9b-b4f1-5aa0e54ba507": [
+      "1.0.0"
+    ],
+    "apiverve.apiverve-checks.apiverve-call.apivervecall": [
+      "1.0.0"
+    ],
+    "apiverve.apiverve-checks.apiverve-call.e73a2424-cd52-4e9d-8e15-cd9e602e1d23": [
+      "1.0.0"
+    ],
+    "apiverve.apiverve-checks.dns-assertion.70f716f1-5eac-4b9b-b4f1-5aa0e54ba507": [
+      "1.0.0"
+    ],
+    "apiverve.apiverve-checks.dns-assertion.dnsassertion": [
+      "1.0.0"
+    ],
+    "apiverve.apiverve-checks.domain-expiration-gate.domainexpirationgate": [
+      "1.0.0"
+    ],
+    "apiverve.apiverve-checks.domain-expiration-gate.e28ea2bf-5ea6-4f4c-8ecc-6b884fec2fcf": [
+      "1.0.0"
+    ],
+    "apiverve.apiverve-checks.email-auth-check.emailauthcheck": [
+      "1.0.0"
+    ],
+    "apiverve.apiverve-checks.email-auth-check.faf99f78-8261-4187-8c8d-cec05897a21f": [
+      "1.0.0"
+    ],
+    "apiverve.apiverve-checks.ssl-expiry-gate.fbe0e15f-7921-4abf-9f01-19e471b2d1ea": [
+      "1.0.0"
+    ],
+    "apiverve.apiverve-checks.ssl-expiry-gate.sslexpirygate": [
+      "1.0.0"
+    ],
+    "apivervecall": [
+      "1.0.0"
+    ],
+    "dnsassertion": [
+      "1.0.0"
+    ],
+    "domainexpirationgate": [
+      "1.0.0"
+    ],
+    "e28ea2bf-5ea6-4f4c-8ecc-6b884fec2fcf": [
+      "1.0.0"
+    ],
+    "e73a2424-cd52-4e9d-8e15-cd9e602e1d23": [
+      "1.0.0"
+    ],
+    "emailauthcheck": [
+      "1.0.0"
+    ],
+    "faf99f78-8261-4187-8c8d-cec05897a21f": [
+      "1.0.0"
+    ],
+    "fbe0e15f-7921-4abf-9f01-19e471b2d1ea": [
+      "1.0.0"
+    ],
+    "sslexpirygate": [
+      "1.0.0"
+    ]
+  },
+  "warnings": []
+}

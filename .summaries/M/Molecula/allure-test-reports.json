@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "Molecula",
+  "extension": "allure-test-reports",
+  "sourceTree": "2add9153fafad945c3e12afeac4ef604e988d8af",
+  "tasks": {
+    "5c975f9d-1c3a-469f-b7c2-8907bf3eacfb": [
+      "1.0.0"
+    ],
+    "alluregenerate": [
+      "1.0.0"
+    ],
+    "molecula.allure-test-reports.allure-generate.5c975f9d-1c3a-469f-b7c2-8907bf3eacfb": [
+      "1.0.0"
+    ],
+    "molecula.allure-test-reports.allure-generate.alluregenerate": [
+      "1.0.0"
+    ]
+  },
+  "warnings": []
+}

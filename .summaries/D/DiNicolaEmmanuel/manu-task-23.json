@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "DiNicolaEmmanuel",
+  "extension": "manu-task-23",
+  "sourceTree": "f98ea548d751bd0390306379bd496de6c56ab9cf",
+  "tasks": {
+    "0f8fad5b-d9cb-469f-a165-70867728950e": [
+      "0.1.0",
+      "2.0.0"
+    ],
+    "dinicolaemmanuel.manu-task-23.custom-build-release-task.0f8fad5b-d9cb-469f-a165-70867728950e": [
+      "0.1.0",
+      "2.0.0"
+    ],
+    "dinicolaemmanuel.manu-task-23.custom-build-release-task.dotnetlistpackage": [
+      "0.1.0",
+      "2.0.0"
+    ],
+    "dotnetlistpackage": [
+      "0.1.0",
+      "2.0.0"
+    ]
+  },
+  "warnings": []
+}

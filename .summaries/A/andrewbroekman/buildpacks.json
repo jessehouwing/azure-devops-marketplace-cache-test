@@ -1,0 +1,132 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "andrewbroekman",
+  "extension": "buildpacks",
+  "sourceTree": "b1ea0f3841ac10fa68ab5e0b7e04e1914a8f98e6",
+  "tasks": {
+    "andrewbroekman.buildpacks.buildpacks-installer-task.buildpacksinstaller": [
+      "0.0.60",
+      "0.0.62",
+      "0.0.63",
+      "0.0.64",
+      "0.0.65",
+      "0.0.66",
+      "0.0.67",
+      "0.0.68",
+      "1.0.0",
+      "1.0.1"
+    ],
+    "andrewbroekman.buildpacks.buildpacks-installer-task.d60ed968-adb6-49c7-ab38-bd295c606993": [
+      "0.0.60",
+      "0.0.62",
+      "0.0.63",
+      "0.0.64",
+      "0.0.65",
+      "0.0.66",
+      "0.0.67",
+      "0.0.68",
+      "1.0.0",
+      "1.0.1"
+    ],
+    "andrewbroekman.buildpacks.buildpacks-io-installer-task.buildpacksinstaller": [
+      "0.0.3",
+      "0.0.50"
+    ],
+    "andrewbroekman.buildpacks.buildpacks-io-installer-task.d60ed968-adb6-49c7-ab38-bd295c606993": [
+      "0.0.3",
+      "0.0.50"
+    ],
+    "andrewbroekman.buildpacks.buildpacks-io-release-task.buildpackstaskv1": [
+      "0.0.3",
+      "0.0.50"
+    ],
+    "andrewbroekman.buildpacks.buildpacks-io-release-task.c16c681e-20c7-49f7-8f86-5b5a39eff63a": [
+      "0.0.3",
+      "0.0.50"
+    ],
+    "andrewbroekman.buildpacks.buildpacks-release-task.buildpackstask": [
+      "0.0.60",
+      "0.0.62",
+      "0.0.63",
+      "0.0.64",
+      "0.0.65",
+      "0.0.66",
+      "0.0.67",
+      "0.0.68",
+      "1.0.0",
+      "1.0.1"
+    ],
+    "andrewbroekman.buildpacks.buildpacks-release-task.c16c681e-20c7-49f7-8f86-5b5a39eff63a": [
+      "0.0.60",
+      "0.0.62",
+      "0.0.63",
+      "0.0.64",
+      "0.0.65",
+      "0.0.66",
+      "0.0.67",
+      "0.0.68",
+      "1.0.0",
+      "1.0.1"
+    ],
+    "buildpacksinstaller": [
+      "0.0.3",
+      "0.0.50",
+      "0.0.60",
+      "0.0.62",
+      "0.0.63",
+      "0.0.64",
+      "0.0.65",
+      "0.0.66",
+      "0.0.67",
+      "0.0.68",
+      "1.0.0",
+      "1.0.1"
+    ],
+    "buildpackstask": [
+      "0.0.60",
+      "0.0.62",
+      "0.0.63",
+      "0.0.64",
+      "0.0.65",
+      "0.0.66",
+      "0.0.67",
+      "0.0.68",
+      "1.0.0",
+      "1.0.1"
+    ],
+    "buildpackstaskv1": [
+      "0.0.3",
+      "0.0.50"
+    ],
+    "c16c681e-20c7-49f7-8f86-5b5a39eff63a": [
+      "0.0.3",
+      "0.0.50",
+      "0.0.60",
+      "0.0.62",
+      "0.0.63",
+      "0.0.64",
+      "0.0.65",
+      "0.0.66",
+      "0.0.67",
+      "0.0.68",
+      "1.0.0",
+      "1.0.1"
+    ],
+    "d60ed968-adb6-49c7-ab38-bd295c606993": [
+      "0.0.3",
+      "0.0.50",
+      "0.0.60",
+      "0.0.62",
+      "0.0.63",
+      "0.0.64",
+      "0.0.65",
+      "0.0.66",
+      "0.0.67",
+      "0.0.68",
+      "1.0.0",
+      "1.0.1"
+    ]
+  },
+  "warnings": []
+}

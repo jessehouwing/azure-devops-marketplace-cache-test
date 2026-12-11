@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "automagically",
+  "extension": "SSISDeployPackage",
+  "sourceTree": "6a66e720b11dcaac6cbdd915aadf77d72f4ada5e",
+  "tasks": {
+    "automagically.ssisdeploypackage.ssisdeploypackage.d3bf516f-bb68-49bd-8bf1-479ffb07e8e4": [
+      "1.0.0",
+      "1.1.0"
+    ],
+    "automagically.ssisdeploypackage.ssisdeploypackage.ssisdeploypackage": [
+      "1.0.0",
+      "1.1.0"
+    ],
+    "d3bf516f-bb68-49bd-8bf1-479ffb07e8e4": [
+      "1.0.0",
+      "1.1.0"
+    ],
+    "ssisdeploypackage": [
+      "1.0.0",
+      "1.1.0"
+    ]
+  },
+  "warnings": []
+}

@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "NubeOne",
+  "extension": "TFS-Changelog-Generator",
+  "sourceTree": "6698c687062463098ba7232dc34f403a77cc79b0",
+  "tasks": {
+    "29242a04-0b5d-4f5c-9a2a-abbaaba4c690": [
+      "1.0.0",
+      "1.0.1",
+      "1.0.2"
+    ],
+    "changeloggenerator": [
+      "1.0.0",
+      "1.0.1",
+      "1.0.2"
+    ],
+    "nubeone.tfs-changelog-generator.tfs-changelog-generator-task.29242a04-0b5d-4f5c-9a2a-abbaaba4c690": [
+      "1.0.0",
+      "1.0.1",
+      "1.0.2"
+    ],
+    "nubeone.tfs-changelog-generator.tfs-changelog-generator-task.changeloggenerator": [
+      "1.0.0",
+      "1.0.1",
+      "1.0.2"
+    ]
+  },
+  "warnings": []
+}

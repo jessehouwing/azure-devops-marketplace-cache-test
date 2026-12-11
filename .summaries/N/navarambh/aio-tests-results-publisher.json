@@ -1,0 +1,110 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "navarambh",
+  "extension": "aio-tests-results-publisher",
+  "sourceTree": "731b100f96b07317a993546b213a925d21008b08",
+  "tasks": {
+    "4c7e4782-4a4e-4f1d-8126-101ee1db2b67": [
+      "0.1.0",
+      "0.3.3",
+      "0.3.5",
+      "0.3.6",
+      "0.3.7",
+      "0.3.8",
+      "0.3.9",
+      "0.4.0",
+      "0.4.1",
+      "0.4.2",
+      "0.4.3",
+      "0.4.4",
+      "0.4.5",
+      "0.4.6",
+      "0.4.7",
+      "0.5.0",
+      "0.5.1",
+      "1.0.0",
+      "1.0.1",
+      "1.0.2",
+      "1.1.0"
+    ],
+    "aio tests publisher": [
+      "0.4.0",
+      "0.4.1",
+      "0.4.2",
+      "0.4.3",
+      "0.4.4",
+      "0.4.5",
+      "0.4.6",
+      "0.4.7",
+      "0.5.0",
+      "0.5.1",
+      "1.0.0",
+      "1.0.1",
+      "1.0.2"
+    ],
+    "aio-tests-results-publisher": [
+      "1.1.0"
+    ],
+    "aiotests": [
+      "0.1.0",
+      "0.3.3",
+      "0.3.5",
+      "0.3.6",
+      "0.3.7",
+      "0.3.8",
+      "0.3.9"
+    ],
+    "navarambh.aio-tests-results-publisher.aio-tests-publisher-task.4c7e4782-4a4e-4f1d-8126-101ee1db2b67": [
+      "0.1.0",
+      "0.3.3",
+      "0.3.5",
+      "0.3.6",
+      "0.3.7",
+      "0.3.8",
+      "0.3.9",
+      "0.4.0",
+      "0.4.1",
+      "0.4.2",
+      "0.4.3",
+      "0.4.4",
+      "0.4.5",
+      "0.4.6",
+      "0.4.7",
+      "0.5.0",
+      "0.5.1",
+      "1.0.0",
+      "1.0.1",
+      "1.0.2",
+      "1.1.0"
+    ],
+    "navarambh.aio-tests-results-publisher.aio-tests-publisher-task.aio tests publisher": [
+      "0.4.0",
+      "0.4.1",
+      "0.4.2",
+      "0.4.3",
+      "0.4.4",
+      "0.4.5",
+      "0.4.6",
+      "0.4.7",
+      "0.5.0",
+      "0.5.1",
+      "1.0.0",
+      "1.0.1",
+      "1.0.2"
+    ],
+    "navarambh.aio-tests-results-publisher.aio-tests-publisher-task.aio-tests-results-publisher": [
+      "1.1.0"
+    ],
+    "navarambh.aio-tests-results-publisher.aio-tests-publisher-task.aiotests": [
+      "0.1.0",
+      "0.3.3",
+      "0.3.5",
+      "0.3.6",
+      "0.3.7",
+      "0.3.8",
+      "0.3.9"
+    ]
+  },
+  "warnings": []
+}

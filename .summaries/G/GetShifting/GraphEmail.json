@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "GetShifting",
+  "extension": "GraphEmail",
+  "sourceTree": "1a096810d67057f851ac2600e4491796a0cf70fa",
+  "tasks": {
+    "8d621475-a4cc-5c24-9b3e-1e678cef09ea": [
+      "0.0.123",
+      "0.0.541",
+      "0.0.547",
+      "0.0.1217",
+      "0.0.1219",
+      "0.0.1224"
+    ],
+    "getshifting.graphemail.graph-email-build-task.8d621475-a4cc-5c24-9b3e-1e678cef09ea": [
+      "0.0.123",
+      "0.0.541",
+      "0.0.547",
+      "0.0.1217",
+      "0.0.1219",
+      "0.0.1224"
+    ],
+    "getshifting.graphemail.graph-email-build-task.graphemail": [
+      "0.0.123",
+      "0.0.541",
+      "0.0.547",
+      "0.0.1217",
+      "0.0.1219",
+      "0.0.1224"
+    ],
+    "graphemail": [
+      "0.0.123",
+      "0.0.541",
+      "0.0.547",
+      "0.0.1217",
+      "0.0.1219",
+      "0.0.1224"
+    ]
+  },
+  "warnings": []
+}

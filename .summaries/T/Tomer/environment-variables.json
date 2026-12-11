@@ -1,0 +1,62 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "Tomer",
+  "extension": "environment-variables",
+  "sourceTree": "033fec4ffb5f35fa7972da7a4e958dd359c2882c",
+  "tasks": {
+    "environmentvariables": [
+      "0.1.18",
+      "0.1.19",
+      "0.1.20",
+      "0.1.21",
+      "0.2.0",
+      "0.2.1",
+      "0.2.3",
+      "0.2.4",
+      "0.2.8",
+      "0.3.0",
+      "0.3.1"
+    ],
+    "f8e79c51-68d6-4d3d-b121-2c388341307d": [
+      "0.1.18",
+      "0.1.19",
+      "0.1.20",
+      "0.1.21",
+      "0.2.0",
+      "0.2.1",
+      "0.2.3",
+      "0.2.4",
+      "0.2.8",
+      "0.3.0",
+      "0.3.1"
+    ],
+    "tomer.environment-variables.environment-variables.environmentvariables": [
+      "0.1.18",
+      "0.1.19",
+      "0.1.20",
+      "0.1.21",
+      "0.2.0",
+      "0.2.1",
+      "0.2.3",
+      "0.2.4",
+      "0.2.8",
+      "0.3.0",
+      "0.3.1"
+    ],
+    "tomer.environment-variables.environment-variables.f8e79c51-68d6-4d3d-b121-2c388341307d": [
+      "0.1.18",
+      "0.1.19",
+      "0.1.20",
+      "0.1.21",
+      "0.2.0",
+      "0.2.1",
+      "0.2.3",
+      "0.2.4",
+      "0.2.8",
+      "0.3.0",
+      "0.3.1"
+    ]
+  },
+  "warnings": []
+}

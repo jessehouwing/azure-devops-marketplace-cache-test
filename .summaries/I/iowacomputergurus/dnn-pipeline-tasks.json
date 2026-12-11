@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "iowacomputergurus",
+  "extension": "dnn-pipeline-tasks",
+  "sourceTree": "9e58afc5f6806294edeab14837c2f0e6a3d62d4a",
+  "tasks": {
+    "8de2a935-98e7-4232-9431-7658ac2add52": [
+      "2.1.0",
+      "2.1.1",
+      "2.2.1"
+    ],
+    "efcd04fe-ce01-43ca-b4a9-13c8f58183a6": [
+      "2.1.0",
+      "2.2.0",
+      "2.3.0"
+    ],
+    "extract-dnn-extension-install-artifects": [
+      "2.1.0",
+      "2.1.1",
+      "2.2.1"
+    ],
+    "iowacomputergurus.dnn-pipeline-tasks.extract-dnn-extension-install-artifects.8de2a935-98e7-4232-9431-7658ac2add52": [
+      "2.1.0",
+      "2.1.1",
+      "2.2.1"
+    ],
+    "iowacomputergurus.dnn-pipeline-tasks.extract-dnn-extension-install-artifects.extract-dnn-extension-install-artifects": [
+      "2.1.0",
+      "2.1.1",
+      "2.2.1"
+    ],
+    "iowacomputergurus.dnn-pipeline-tasks.set-dnn-manifest-version.efcd04fe-ce01-43ca-b4a9-13c8f58183a6": [
+      "2.1.0",
+      "2.2.0",
+      "2.3.0"
+    ],
+    "iowacomputergurus.dnn-pipeline-tasks.set-dnn-manifest-version.set-dnn-manifest-version": [
+      "2.1.0",
+      "2.2.0",
+      "2.3.0"
+    ],
+    "set-dnn-manifest-version": [
+      "2.1.0",
+      "2.2.0",
+      "2.3.0"
+    ]
+  },
+  "warnings": []
+}

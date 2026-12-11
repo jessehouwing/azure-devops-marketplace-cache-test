@@ -1,0 +1,114 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "ShockBuzz",
+  "extension": "ibm-cloud-cli-tasks",
+  "sourceTree": "89cb2eae4ba5a2febe7102cce7f3ddf3ed9a7016",
+  "tasks": {
+    "0957a3b3-472e-45b0-b93d-eebddd0a9efb": [
+      "1.0.0"
+    ],
+    "2b367b90-3297-4ee0-ad14-626f5eb71afb": [
+      "1.0.0"
+    ],
+    "6e40eb5f-dce4-4b62-b9ac-ee900c35a51e": [
+      "1.0.0"
+    ],
+    "91d4f14c-f470-46a9-8e81-b7c315215bda": [
+      "1.0.3",
+      "1.1.0",
+      "1.1.1"
+    ],
+    "9d597d94-25f8-4202-8d88-2ced60d0d022": [
+      "1.0.3"
+    ],
+    "e4655bcb-71a7-4c77-aff7-0e0ef1dd4631": [
+      "1.1.0"
+    ],
+    "e7dd893b-1cff-4d8a-a92a-a6ff49fc69fa": [
+      "1.0.1"
+    ],
+    "fd269c1c-4611-4696-b0a6-11669eed7c7d": [
+      "1.0.1"
+    ],
+    "hello-world": [
+      "1.0.3"
+    ],
+    "ibm-cloud-cli-app-push": [
+      "1.0.1"
+    ],
+    "ibm-cloud-cli-cf-install": [
+      "1.0.0"
+    ],
+    "ibm-cloud-cli-login": [
+      "1.0.3",
+      "1.1.0",
+      "1.1.1"
+    ],
+    "ibm-cloud-cli-target-cf": [
+      "1.0.0"
+    ],
+    "ibm-cloud-cli-version": [
+      "1.0.0"
+    ],
+    "install-ibm-cloud-cli": [
+      "1.0.1"
+    ],
+    "install-ibm-total-command": [
+      "1.1.0"
+    ],
+    "shockbuzz.ibm-cloud-cli-tasks.hello-world.9d597d94-25f8-4202-8d88-2ced60d0d022": [
+      "1.0.3"
+    ],
+    "shockbuzz.ibm-cloud-cli-tasks.hello-world.hello-world": [
+      "1.0.3"
+    ],
+    "shockbuzz.ibm-cloud-cli-tasks.ibm-cloud-cli-app-push.fd269c1c-4611-4696-b0a6-11669eed7c7d": [
+      "1.0.1"
+    ],
+    "shockbuzz.ibm-cloud-cli-tasks.ibm-cloud-cli-app-push.ibm-cloud-cli-app-push": [
+      "1.0.1"
+    ],
+    "shockbuzz.ibm-cloud-cli-tasks.ibm-cloud-cli-cf-install.6e40eb5f-dce4-4b62-b9ac-ee900c35a51e": [
+      "1.0.0"
+    ],
+    "shockbuzz.ibm-cloud-cli-tasks.ibm-cloud-cli-cf-install.ibm-cloud-cli-cf-install": [
+      "1.0.0"
+    ],
+    "shockbuzz.ibm-cloud-cli-tasks.ibm-cloud-cli-login.91d4f14c-f470-46a9-8e81-b7c315215bda": [
+      "1.0.3",
+      "1.1.0",
+      "1.1.1"
+    ],
+    "shockbuzz.ibm-cloud-cli-tasks.ibm-cloud-cli-login.ibm-cloud-cli-login": [
+      "1.0.3",
+      "1.1.0",
+      "1.1.1"
+    ],
+    "shockbuzz.ibm-cloud-cli-tasks.ibm-cloud-cli-target-cf.0957a3b3-472e-45b0-b93d-eebddd0a9efb": [
+      "1.0.0"
+    ],
+    "shockbuzz.ibm-cloud-cli-tasks.ibm-cloud-cli-target-cf.ibm-cloud-cli-target-cf": [
+      "1.0.0"
+    ],
+    "shockbuzz.ibm-cloud-cli-tasks.ibm-cloud-cli-version.2b367b90-3297-4ee0-ad14-626f5eb71afb": [
+      "1.0.0"
+    ],
+    "shockbuzz.ibm-cloud-cli-tasks.ibm-cloud-cli-version.ibm-cloud-cli-version": [
+      "1.0.0"
+    ],
+    "shockbuzz.ibm-cloud-cli-tasks.ibm-cloud-total-command.e4655bcb-71a7-4c77-aff7-0e0ef1dd4631": [
+      "1.1.0"
+    ],
+    "shockbuzz.ibm-cloud-cli-tasks.ibm-cloud-total-command.install-ibm-total-command": [
+      "1.1.0"
+    ],
+    "shockbuzz.ibm-cloud-cli-tasks.install-ibm-cloud-cli.e7dd893b-1cff-4d8a-a92a-a6ff49fc69fa": [
+      "1.0.1"
+    ],
+    "shockbuzz.ibm-cloud-cli-tasks.install-ibm-cloud-cli.install-ibm-cloud-cli": [
+      "1.0.1"
+    ]
+  },
+  "warnings": []
+}

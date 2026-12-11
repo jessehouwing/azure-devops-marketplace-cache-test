@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "ottostreifel",
+  "extension": "spellcheck-task",
+  "sourceTree": "a05532170e1d61737c786cc95481bbae582ce335",
+  "tasks": {
+    "2fd5deb0-8333-452e-a158-0b7dc16c9fd4": [
+      "2.1.78"
+    ],
+    "ottostreifel.spellcheck-task.spellcheck.2fd5deb0-8333-452e-a158-0b7dc16c9fd4": [
+      "2.1.78"
+    ],
+    "ottostreifel.spellcheck-task.spellcheck.spellcheck": [
+      "2.1.78"
+    ],
+    "spellcheck": [
+      "2.1.78"
+    ]
+  },
+  "warnings": []
+}

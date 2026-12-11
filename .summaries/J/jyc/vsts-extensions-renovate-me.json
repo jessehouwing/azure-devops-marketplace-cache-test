@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "jyc",
+  "extension": "vsts-extensions-renovate-me",
+  "sourceTree": "1440a290feeb1602e4f5c74debdc0ff695d5b8be",
+  "tasks": {
+    "c48c23aa-bbff-11e7-abc4-cec278b6b50a": [
+      "0.1.0",
+      "0.2.0",
+      "1.0.0",
+      "1.0.1",
+      "1.0.4",
+      "1.0.5",
+      "1.0.7",
+      "1.0.8",
+      "1.0.9"
+    ],
+    "jyc.vsts-extensions-renovate-me.default-build-task.c48c23aa-bbff-11e7-abc4-cec278b6b50a": [
+      "0.1.0",
+      "0.2.0",
+      "1.0.0",
+      "1.0.1",
+      "1.0.4",
+      "1.0.5",
+      "1.0.7",
+      "1.0.8",
+      "1.0.9"
+    ],
+    "jyc.vsts-extensions-renovate-me.default-build-task.renovateme": [
+      "0.1.0",
+      "0.2.0",
+      "1.0.0",
+      "1.0.1",
+      "1.0.4",
+      "1.0.5",
+      "1.0.7",
+      "1.0.8",
+      "1.0.9"
+    ],
+    "renovateme": [
+      "0.1.0",
+      "0.2.0",
+      "1.0.0",
+      "1.0.1",
+      "1.0.4",
+      "1.0.5",
+      "1.0.7",
+      "1.0.8",
+      "1.0.9"
+    ]
+  },
+  "warnings": []
+}

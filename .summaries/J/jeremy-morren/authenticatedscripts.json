@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "jeremy-morren",
+  "extension": "authenticatedscripts",
+  "sourceTree": "1f10d75bcbdd5519b118705d447ede63dc81e8eb",
+  "tasks": {
+    "authenticatedscripts": [
+      "2.0.1",
+      "2.0.2",
+      "2.0.3",
+      "2.0.4",
+      "2.0.5",
+      "2.0.6",
+      "2.0.7"
+    ],
+    "b15d3358-1d0d-4d9e-8b56-a4be2e6c22b5": [
+      "2.0.1",
+      "2.0.2",
+      "2.0.3",
+      "2.0.4",
+      "2.0.5",
+      "2.0.6",
+      "2.0.7"
+    ],
+    "jeremy-morren.authenticatedscripts.authenticated-scripts-task.authenticatedscripts": [
+      "2.0.1",
+      "2.0.2",
+      "2.0.3",
+      "2.0.4",
+      "2.0.5",
+      "2.0.6",
+      "2.0.7"
+    ],
+    "jeremy-morren.authenticatedscripts.authenticated-scripts-task.b15d3358-1d0d-4d9e-8b56-a4be2e6c22b5": [
+      "2.0.1",
+      "2.0.2",
+      "2.0.3",
+      "2.0.4",
+      "2.0.5",
+      "2.0.6",
+      "2.0.7"
+    ]
+  },
+  "warnings": []
+}

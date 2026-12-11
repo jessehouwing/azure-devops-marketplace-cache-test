@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "ArclightVn",
+  "extension": "arclight-claude-pr-review",
+  "sourceTree": "239649ccb12db697298d9a99c9594009d3edac62",
+  "tasks": {
+    "78826288-3029-487f-971c-9a5f4db0dac9": [
+      "1.0.0"
+    ],
+    "arclightclaudeprreview": [
+      "1.0.0"
+    ],
+    "arclightvn.arclight-claude-pr-review.arclight-claude-pr-review-task.78826288-3029-487f-971c-9a5f4db0dac9": [
+      "1.0.0"
+    ],
+    "arclightvn.arclight-claude-pr-review.arclight-claude-pr-review-task.arclightclaudeprreview": [
+      "1.0.0"
+    ]
+  },
+  "warnings": []
+}

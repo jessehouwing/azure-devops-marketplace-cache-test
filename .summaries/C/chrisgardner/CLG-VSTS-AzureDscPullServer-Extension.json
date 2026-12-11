@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "chrisgardner",
+  "extension": "CLG-VSTS-AzureDscPullServer-Extension",
+  "sourceTree": "2c57e097d4fb0e12bbd922b311837c2305d8140f",
+  "tasks": {
+    "c71bd631-4fb9-4979-9a7e-c72d90f43763": [
+      "1.0.2",
+      "1.0.3",
+      "1.0.4"
+    ],
+    "cb0a440f-9006-4115-b09c-53e21ad250c7": [
+      "1.0.2",
+      "1.0.3",
+      "1.0.4"
+    ],
+    "chrisgardner.clg-vsts-azuredscpullserver-extension.compilemofs.cb0a440f-9006-4115-b09c-53e21ad250c7": [
+      "1.0.2",
+      "1.0.3",
+      "1.0.4"
+    ],
+    "chrisgardner.clg-vsts-azuredscpullserver-extension.compilemofs.compileazuredscpullservermofs": [
+      "1.0.2",
+      "1.0.3",
+      "1.0.4"
+    ],
+    "chrisgardner.clg-vsts-azuredscpullserver-extension.deployconfigurations.c71bd631-4fb9-4979-9a7e-c72d90f43763": [
+      "1.0.2",
+      "1.0.3",
+      "1.0.4"
+    ],
+    "chrisgardner.clg-vsts-azuredscpullserver-extension.deployconfigurations.publishazuredscpullserverconfigurations": [
+      "1.0.2",
+      "1.0.3",
+      "1.0.4"
+    ],
+    "compileazuredscpullservermofs": [
+      "1.0.2",
+      "1.0.3",
+      "1.0.4"
+    ],
+    "publishazuredscpullserverconfigurations": [
+      "1.0.2",
+      "1.0.3",
+      "1.0.4"
+    ]
+  },
+  "warnings": []
+}

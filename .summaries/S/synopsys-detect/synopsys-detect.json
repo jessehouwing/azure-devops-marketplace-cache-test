@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "synopsys-detect",
+  "extension": "synopsys-detect",
+  "sourceTree": "af902dbdd582e3b0896b29eb886ad01eea117ff3",
+  "tasks": {
+    "5e9b6b5e-3130-47dc-89c5-77a58949f2cf": [
+      "2.0.15",
+      "2.0.16",
+      "2.0.17",
+      "3.0.0",
+      "6.0.0",
+      "7.0.0",
+      "8.0.0",
+      "8.1.0",
+      "9.0.0",
+      "9.0.1"
+    ],
+    "synopsys-detect.synopsys-detect.synopsys-detect-task.5e9b6b5e-3130-47dc-89c5-77a58949f2cf": [
+      "2.0.15",
+      "2.0.16",
+      "2.0.17",
+      "3.0.0",
+      "6.0.0",
+      "7.0.0",
+      "8.0.0",
+      "8.1.0",
+      "9.0.0",
+      "9.0.1"
+    ],
+    "synopsys-detect.synopsys-detect.synopsys-detect-task.synopsysdetecttask": [
+      "2.0.15",
+      "2.0.16",
+      "2.0.17",
+      "3.0.0",
+      "6.0.0",
+      "7.0.0",
+      "8.0.0",
+      "8.1.0",
+      "9.0.0",
+      "9.0.1"
+    ],
+    "synopsysdetecttask": [
+      "2.0.15",
+      "2.0.16",
+      "2.0.17",
+      "3.0.0",
+      "6.0.0",
+      "7.0.0",
+      "8.0.0",
+      "8.1.0",
+      "9.0.0",
+      "9.0.1"
+    ]
+  },
+  "warnings": []
+}

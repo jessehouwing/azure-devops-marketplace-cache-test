@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "ps-rule",
+  "extension": "pipelines",
+  "sourceTree": "eb198575ae4c06239fe366b6cf7e78473b414cb5",
+  "tasks": {
+    "0848dd65-bc06-4882-ae15-e2609d7fab0d": [
+      "0.100.1",
+      "1.100.1",
+      "2.100.1"
+    ],
+    "8804fc31-b62f-4d49-b2a1-c80dc0879dae": [
+      "0.100.1",
+      "1.100.1",
+      "2.100.1"
+    ],
+    "ps-rule-assert": [
+      "0.100.1",
+      "1.100.1",
+      "2.100.1"
+    ],
+    "ps-rule-install": [
+      "0.100.1",
+      "1.100.1",
+      "2.100.1"
+    ],
+    "ps-rule.pipelines.assert.8804fc31-b62f-4d49-b2a1-c80dc0879dae": [
+      "0.100.1",
+      "1.100.1",
+      "2.100.1"
+    ],
+    "ps-rule.pipelines.assert.ps-rule-assert": [
+      "0.100.1",
+      "1.100.1",
+      "2.100.1"
+    ],
+    "ps-rule.pipelines.install.0848dd65-bc06-4882-ae15-e2609d7fab0d": [
+      "0.100.1",
+      "1.100.1",
+      "2.100.1"
+    ],
+    "ps-rule.pipelines.install.ps-rule-install": [
+      "0.100.1",
+      "1.100.1",
+      "2.100.1"
+    ]
+  },
+  "warnings": []
+}

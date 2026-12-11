@@ -1,0 +1,78 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "BlackMarble",
+  "extension": "PowershellSyntaxValidation-Public",
+  "sourceTree": "70b07ea218da429ad26ff148fdb407f2c3d8c484",
+  "tasks": {
+    "2b622fc5-7481-4765-9724-0ef4575d7e3b": [
+      "1.1.6",
+      "1.2.1",
+      "2.0.4",
+      "2.1.7",
+      "2.1.8",
+      "2.2.3"
+    ],
+    "blackmarble.powershellsyntaxvalidation-public.powershellsyntaxvalidator.db16b50e-c2fd-49f4-b1c6-25ba06feb81d": [
+      "1.0.7",
+      "1.1.6",
+      "1.2.1",
+      "2.0.4",
+      "2.1.7",
+      "2.1.8",
+      "2.2.3"
+    ],
+    "blackmarble.powershellsyntaxvalidation-public.powershellsyntaxvalidator.powershellsyntaxvalidator": [
+      "1.0.7",
+      "1.1.6",
+      "1.2.1",
+      "2.0.4",
+      "2.1.7",
+      "2.1.8",
+      "2.2.3"
+    ],
+    "blackmarble.powershellsyntaxvalidation-public.signpowershellscripts.2b622fc5-7481-4765-9724-0ef4575d7e3b": [
+      "1.1.6",
+      "1.2.1",
+      "2.0.4",
+      "2.1.7",
+      "2.1.8",
+      "2.2.3"
+    ],
+    "blackmarble.powershellsyntaxvalidation-public.signpowershellscripts.signpowershellscripts": [
+      "1.1.6",
+      "1.2.1",
+      "2.0.4",
+      "2.1.7",
+      "2.1.8",
+      "2.2.3"
+    ],
+    "db16b50e-c2fd-49f4-b1c6-25ba06feb81d": [
+      "1.0.7",
+      "1.1.6",
+      "1.2.1",
+      "2.0.4",
+      "2.1.7",
+      "2.1.8",
+      "2.2.3"
+    ],
+    "powershellsyntaxvalidator": [
+      "1.0.7",
+      "1.1.6",
+      "1.2.1",
+      "2.0.4",
+      "2.1.7",
+      "2.1.8",
+      "2.2.3"
+    ],
+    "signpowershellscripts": [
+      "1.1.6",
+      "1.2.1",
+      "2.0.4",
+      "2.1.7",
+      "2.1.8",
+      "2.2.3"
+    ]
+  },
+  "warnings": []
+}

@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "sergiibomko",
+  "extension": "vsts-kudu-tasks",
+  "sourceTree": "32e715f19d869d72a98c3f85336c39b2f3c80bdc",
+  "tasks": {
+    "4a7c4629-355f-4eb4-9165-4ed3829e2a10": [
+      "0.0.1",
+      "0.1.0",
+      "0.1.1",
+      "0.1.2",
+      "0.1.3",
+      "0.2.0",
+      "0.2.1",
+      "0.2.2",
+      "0.2.3"
+    ],
+    "kudu.upload": [
+      "0.0.1",
+      "0.1.0",
+      "0.1.1",
+      "0.1.2",
+      "0.1.3",
+      "0.2.0",
+      "0.2.1",
+      "0.2.2",
+      "0.2.3"
+    ],
+    "sergiibomko.vsts-kudu-tasks.vsts.kudu.tasks.upload.4a7c4629-355f-4eb4-9165-4ed3829e2a10": [
+      "0.0.1",
+      "0.1.0",
+      "0.1.1",
+      "0.1.2",
+      "0.1.3",
+      "0.2.0",
+      "0.2.1",
+      "0.2.2",
+      "0.2.3"
+    ],
+    "sergiibomko.vsts-kudu-tasks.vsts.kudu.tasks.upload.kudu.upload": [
+      "0.0.1",
+      "0.1.0",
+      "0.1.1",
+      "0.1.2",
+      "0.1.3",
+      "0.2.0",
+      "0.2.1",
+      "0.2.2",
+      "0.2.3"
+    ]
+  },
+  "warnings": []
+}

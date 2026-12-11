@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "SimonCicek",
+  "extension": "semantic-version-extractor",
+  "sourceTree": "256ea7c588f2fe55fd71394332f9610e3fca2b32",
+  "tasks": {
+    "f9f70ea5-4eb6-4e0a-baab-d0f256019128": [
+      "1.0.0"
+    ],
+    "semanticversionextractor": [
+      "1.0.0"
+    ],
+    "simoncicek.semantic-version-extractor.semantic-version-extractor-task.f9f70ea5-4eb6-4e0a-baab-d0f256019128": [
+      "1.0.0"
+    ],
+    "simoncicek.semantic-version-extractor.semantic-version-extractor-task.semanticversionextractor": [
+      "1.0.0"
+    ]
+  },
+  "warnings": []
+}

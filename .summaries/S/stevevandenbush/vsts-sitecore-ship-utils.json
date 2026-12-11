@@ -1,0 +1,150 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "stevevandenbush",
+  "extension": "vsts-sitecore-ship-utils",
+  "sourceTree": "795b05813f7218fd48c2bdb5cc39e48e46ff50f3",
+  "tasks": {
+    "3960f68d-deb1-439c-a604-6d0c0cb22ffe": [
+      "0.2.0",
+      "0.3.0"
+    ],
+    "805fbdcc-38d9-4043-9c04-e84e7208baa8": [
+      "0.2.0",
+      "1.0.0",
+      "1.1.0",
+      "2.0.0",
+      "3.0.0",
+      "3.1.0",
+      "4.0.0",
+      "6.0.0",
+      "7.0.0",
+      "8.0.0",
+      "9.0.0",
+      "10.0.0",
+      "11.0.0",
+      "11.1.0"
+    ],
+    "e5bd7351-5d7f-4e5c-a0bc-7341f9c4962b": [
+      "0.2.0",
+      "1.0.0",
+      "2.0.0",
+      "3.0.0",
+      "3.1.0",
+      "4.0.0",
+      "6.0.0",
+      "7.0.0",
+      "8.0.0",
+      "8.1.0",
+      "9.0.0",
+      "10.0.0",
+      "10.1.0"
+    ],
+    "stevevandenbush.vsts-sitecore-ship-utils.task-deploy.805fbdcc-38d9-4043-9c04-e84e7208baa8": [
+      "0.2.0",
+      "1.0.0",
+      "1.1.0",
+      "2.0.0",
+      "3.0.0",
+      "3.1.0",
+      "4.0.0",
+      "6.0.0",
+      "7.0.0",
+      "8.0.0",
+      "9.0.0",
+      "10.0.0",
+      "11.0.0",
+      "11.1.0"
+    ],
+    "stevevandenbush.vsts-sitecore-ship-utils.task-deploy.vstssitecoreshipdeploytask": [
+      "0.2.0",
+      "1.0.0",
+      "1.1.0",
+      "2.0.0",
+      "3.0.0",
+      "3.1.0",
+      "4.0.0",
+      "6.0.0",
+      "7.0.0",
+      "8.0.0",
+      "9.0.0",
+      "10.0.0",
+      "11.0.0",
+      "11.1.0"
+    ],
+    "stevevandenbush.vsts-sitecore-ship-utils.task-get-external-ipaddr.3960f68d-deb1-439c-a604-6d0c0cb22ffe": [
+      "0.2.0",
+      "0.3.0"
+    ],
+    "stevevandenbush.vsts-sitecore-ship-utils.task-get-external-ipaddr.vstssitecoreshipgetexternaliptask": [
+      "0.2.0",
+      "0.3.0"
+    ],
+    "stevevandenbush.vsts-sitecore-ship-utils.task-publish.e5bd7351-5d7f-4e5c-a0bc-7341f9c4962b": [
+      "0.2.0",
+      "1.0.0",
+      "2.0.0",
+      "3.0.0",
+      "3.1.0",
+      "4.0.0",
+      "6.0.0",
+      "7.0.0",
+      "8.0.0",
+      "8.1.0",
+      "9.0.0",
+      "10.0.0",
+      "10.1.0"
+    ],
+    "stevevandenbush.vsts-sitecore-ship-utils.task-publish.vstssitecoreshippublishtask": [
+      "0.2.0",
+      "1.0.0",
+      "2.0.0",
+      "3.0.0",
+      "3.1.0",
+      "4.0.0",
+      "6.0.0",
+      "7.0.0",
+      "8.0.0",
+      "8.1.0",
+      "9.0.0",
+      "10.0.0",
+      "10.1.0"
+    ],
+    "vstssitecoreshipdeploytask": [
+      "0.2.0",
+      "1.0.0",
+      "1.1.0",
+      "2.0.0",
+      "3.0.0",
+      "3.1.0",
+      "4.0.0",
+      "6.0.0",
+      "7.0.0",
+      "8.0.0",
+      "9.0.0",
+      "10.0.0",
+      "11.0.0",
+      "11.1.0"
+    ],
+    "vstssitecoreshipgetexternaliptask": [
+      "0.2.0",
+      "0.3.0"
+    ],
+    "vstssitecoreshippublishtask": [
+      "0.2.0",
+      "1.0.0",
+      "2.0.0",
+      "3.0.0",
+      "3.1.0",
+      "4.0.0",
+      "6.0.0",
+      "7.0.0",
+      "8.0.0",
+      "8.1.0",
+      "9.0.0",
+      "10.0.0",
+      "10.1.0"
+    ]
+  },
+  "warnings": []
+}

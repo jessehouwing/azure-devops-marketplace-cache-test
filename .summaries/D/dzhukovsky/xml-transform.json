@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "dzhukovsky",
+  "extension": "xml-transform",
+  "sourceTree": "a2bcad4ef84646819481e73aa8b18ebf5c43db04",
+  "tasks": {
+    "cbf98ae0-8ca7-11ee-a456-23f74a85c28e": [
+      "0.8.0"
+    ],
+    "dzhukovsky.xml-transform.package-extension-build-task.cbf98ae0-8ca7-11ee-a456-23f74a85c28e": [
+      "0.8.0"
+    ],
+    "dzhukovsky.xml-transform.package-extension-build-task.xmltransformv1": [
+      "0.8.0"
+    ],
+    "xmltransformv1": [
+      "0.8.0"
+    ]
+  },
+  "warnings": []
+}

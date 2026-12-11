@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "v-snalawade",
+  "extension": "vss-services-bitbucket1",
+  "sourceTree": "1c8cc84e36ad14fdd74af9cb58164589696aa71f",
+  "tasks": {
+    "downloadartifactsbitbucket": [
+      "15.275.16",
+      "15.275.17",
+      "15.275.18",
+      "15.275.19"
+    ],
+    "downloadartifactsbitbucket1": [
+      "15.277.4",
+      "15.277.6",
+      "15.277.8",
+      "15.277.10",
+      "15.277.12"
+    ],
+    "faecdded-a284-4097-959c-28fc4e8d5195": [
+      "15.275.16",
+      "15.275.17",
+      "15.275.18",
+      "15.275.19",
+      "15.277.4",
+      "15.277.6",
+      "15.277.8",
+      "15.277.10",
+      "15.277.12"
+    ],
+    "v-snalawade.vss-services-bitbucket1.bitbucket-task.downloadartifactsbitbucket": [
+      "15.275.16",
+      "15.275.17",
+      "15.275.18",
+      "15.275.19"
+    ],
+    "v-snalawade.vss-services-bitbucket1.bitbucket-task.downloadartifactsbitbucket1": [
+      "15.277.4",
+      "15.277.6",
+      "15.277.8",
+      "15.277.10",
+      "15.277.12"
+    ],
+    "v-snalawade.vss-services-bitbucket1.bitbucket-task.faecdded-a284-4097-959c-28fc4e8d5195": [
+      "15.275.16",
+      "15.275.17",
+      "15.275.18",
+      "15.275.19",
+      "15.277.4",
+      "15.277.6",
+      "15.277.8",
+      "15.277.10",
+      "15.277.12"
+    ]
+  },
+  "warnings": []
+}

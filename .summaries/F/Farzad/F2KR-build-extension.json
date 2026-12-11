@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "Farzad",
+  "extension": "F2KR-build-extension",
+  "sourceTree": "6eca05434ce31a852b2534e915dc3ee26b33bf1f",
+  "tasks": {
+    "4d20c46a-fd54-4958-be18-eda862517581": [
+      "0.0.1",
+      "0.0.2"
+    ],
+    "a9b490ae-5093-4b59-8370-190dd01fa9b9": [
+      "0.0.1",
+      "0.0.2"
+    ],
+    "f2kr-task1": [
+      "0.0.1",
+      "0.0.2"
+    ],
+    "f2kr-task2": [
+      "0.0.1",
+      "0.0.2"
+    ],
+    "farzad.f2kr-build-extension.f2kr-task1.4d20c46a-fd54-4958-be18-eda862517581": [
+      "0.0.1",
+      "0.0.2"
+    ],
+    "farzad.f2kr-build-extension.f2kr-task1.f2kr-task1": [
+      "0.0.1",
+      "0.0.2"
+    ],
+    "farzad.f2kr-build-extension.f2kr-task2.a9b490ae-5093-4b59-8370-190dd01fa9b9": [
+      "0.0.1",
+      "0.0.2"
+    ],
+    "farzad.f2kr-build-extension.f2kr-task2.f2kr-task2": [
+      "0.0.1",
+      "0.0.2"
+    ]
+  },
+  "warnings": []
+}

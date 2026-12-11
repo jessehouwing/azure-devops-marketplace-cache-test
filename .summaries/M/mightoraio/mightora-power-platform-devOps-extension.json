@@ -1,0 +1,482 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "mightoraio",
+  "extension": "mightora-power-platform-devOps-extension",
+  "sourceTree": "ec5a29ba1328e057bd568a2cf593f1b52ec97e27",
+  "tasks": {
+    "05a28972-d984-46d1-8e68-779a4efb7c81": [
+      "1.1.1",
+      "1.1.2",
+      "1.1.5",
+      "1.1.6",
+      "1.2.6",
+      "1.2.7",
+      "1.2.8",
+      "1.2.9",
+      "1.2.11",
+      "1.2.12",
+      "1.2.13",
+      "1.2.14",
+      "1.2.15",
+      "1.2.17",
+      "2.2.19",
+      "2.2.20",
+      "2.2.22"
+    ],
+    "37a71da0-e3c8-4647-ada9-13621222d8e6": [
+      "1.1.1",
+      "1.1.4",
+      "1.1.6",
+      "1.1.7",
+      "1.1.8",
+      "1.1.9",
+      "1.1.10",
+      "1.1.11",
+      "1.1.12",
+      "1.1.13",
+      "2.1.18",
+      "2.1.20"
+    ],
+    "37a71da0-e3c8-4647-ada9-13621222d8e7": [
+      "1.1.16",
+      "1.1.17"
+    ],
+    "47a6e861-898d-4d2a-bba1-8c66b39d379a": [
+      "1.0.11",
+      "1.0.21",
+      "1.0.22",
+      "1.0.24",
+      "1.1.2",
+      "1.1.3",
+      "1.1.4",
+      "1.2.4"
+    ],
+    "579190ac-ccd4-4451-a199-a6150001cf1a": [
+      "1.1.4",
+      "1.2.4",
+      "1.2.5",
+      "1.2.7",
+      "1.2.8",
+      "1.2.9",
+      "1.2.10",
+      "1.2.11",
+      "2.2.12",
+      "2.2.13",
+      "2.2.14"
+    ],
+    "63a17026-912b-4242-a76c-1aefdfe6e929": [
+      "1.1.6",
+      "1.1.9",
+      "1.1.10"
+    ],
+    "87b12e0a-7559-4141-aff4-ec9ef1357d3f": [
+      "1.1.6",
+      "1.1.7"
+    ],
+    "8e42a891-3f65-4c2d-9b87-f12a8c9e4d73": [
+      "1.0.3"
+    ],
+    "a1550398-57bc-4f2e-91ef-5d0351161bbb": [
+      "1.1.9",
+      "1.1.11",
+      "1.1.12"
+    ],
+    "cda9a03e-0d85-48e8-945a-365ce0719692": [
+      "1.1.35",
+      "1.1.36",
+      "1.1.37",
+      "1.1.52",
+      "1.1.53"
+    ],
+    "cda9a03e-0d85-48e8-945a-365ce0719792": [
+      "1.1.2",
+      "1.1.3",
+      "1.1.4",
+      "1.1.5",
+      "1.1.6",
+      "2.1.20",
+      "2.1.21",
+      "2.1.22",
+      "2.1.23"
+    ],
+    "cda9a03e-0d85-48e8-945a-365ce0769692": [
+      "1.1.9",
+      "1.1.10"
+    ],
+    "cda9a03e-0d85-48e8-945a-365ce1719693": [
+      "1.1.55",
+      "1.2.57",
+      "1.2.59"
+    ],
+    "cda9a03e-0d85-48e8-945a-365ce1769692": [
+      "1.2.15",
+      "1.2.17"
+    ],
+    "committorepo": [
+      "1.1.4",
+      "1.2.4",
+      "1.2.5",
+      "1.2.7",
+      "1.2.8",
+      "1.2.9",
+      "1.2.10",
+      "1.2.11",
+      "2.2.12",
+      "2.2.13",
+      "2.2.14"
+    ],
+    "convertconvertinlinediagrams": [
+      "1.1.9",
+      "1.1.10",
+      "1.2.15",
+      "1.2.17"
+    ],
+    "convertmarkdowntodocx": [
+      "1.1.35",
+      "1.1.36",
+      "1.1.37",
+      "1.1.52",
+      "1.1.53",
+      "1.1.55",
+      "1.2.57",
+      "1.2.59"
+    ],
+    "d5f3f672-b299-4e7a-92b9-79b52ca44403": [
+      "1.0.1"
+    ],
+    "dataverse4teamsimport": [
+      "1.1.6",
+      "1.1.8",
+      "1.1.9"
+    ],
+    "dc2ea7c9-949d-4264-8855-3eeb6d1a885b": [
+      "1.1.6",
+      "1.1.8",
+      "1.1.9"
+    ],
+    "documentroles": [
+      "1.1.2",
+      "1.1.3",
+      "1.1.4",
+      "1.1.5",
+      "1.1.6",
+      "2.1.20",
+      "2.1.21",
+      "2.1.22",
+      "2.1.23"
+    ],
+    "documentsolutionmanifest": [
+      "1.0.3"
+    ],
+    "documentsolutiontables": [
+      "1.1.1",
+      "1.1.2",
+      "1.1.5",
+      "1.1.6",
+      "1.2.6",
+      "1.2.7",
+      "1.2.8",
+      "1.2.9",
+      "1.2.11",
+      "1.2.12",
+      "1.2.13",
+      "1.2.14",
+      "1.2.15",
+      "1.2.17",
+      "2.2.19",
+      "2.2.20",
+      "2.2.22"
+    ],
+    "documenttablerelationships": [
+      "1.1.1",
+      "1.1.4",
+      "1.1.6",
+      "1.1.7",
+      "1.1.8",
+      "1.1.9",
+      "1.1.10",
+      "1.1.11",
+      "1.1.12",
+      "1.1.13",
+      "2.1.18",
+      "2.1.20"
+    ],
+    "e8a4b123-c456-4f89-a0bc-def123456789": [
+      "1.0.4"
+    ],
+    "mightora-dataverse4teamsexport": [
+      "1.1.9",
+      "1.1.11",
+      "1.1.12"
+    ],
+    "mightora-powerplatform-documentationgenerator-erdiagram": [
+      "1.1.16",
+      "1.1.17"
+    ],
+    "mightoradocumentoptionsets": [
+      "1.0.1"
+    ],
+    "mightoradocumentworkflows": [
+      "1.0.4"
+    ],
+    "mightoraio.mightora-power-platform-devops-extension.mightora-committorepo-task.579190ac-ccd4-4451-a199-a6150001cf1a": [
+      "1.1.4",
+      "1.2.4",
+      "1.2.5",
+      "1.2.7",
+      "1.2.8",
+      "1.2.9",
+      "1.2.10",
+      "1.2.11",
+      "2.2.12",
+      "2.2.13",
+      "2.2.14"
+    ],
+    "mightoraio.mightora-power-platform-devops-extension.mightora-committorepo-task.committorepo": [
+      "1.1.4",
+      "1.2.4",
+      "1.2.5",
+      "1.2.7",
+      "1.2.8",
+      "1.2.9",
+      "1.2.10",
+      "1.2.11",
+      "2.2.12",
+      "2.2.13",
+      "2.2.14"
+    ],
+    "mightoraio.mightora-power-platform-devops-extension.mightora-convertconvertinlinediagrams-task.cda9a03e-0d85-48e8-945a-365ce1769692": [
+      "1.2.15",
+      "1.2.17"
+    ],
+    "mightoraio.mightora-power-platform-devops-extension.mightora-convertconvertinlinediagrams-task.convertconvertinlinediagrams": [
+      "1.2.15",
+      "1.2.17"
+    ],
+    "mightoraio.mightora-power-platform-devops-extension.mightora-convertconvertinlinediagrams.cda9a03e-0d85-48e8-945a-365ce0769692": [
+      "1.1.9",
+      "1.1.10"
+    ],
+    "mightoraio.mightora-power-platform-devops-extension.mightora-convertconvertinlinediagrams.convertconvertinlinediagrams": [
+      "1.1.9",
+      "1.1.10"
+    ],
+    "mightoraio.mightora-power-platform-devops-extension.mightora-convertmarkdowntodocx-task.cda9a03e-0d85-48e8-945a-365ce1719693": [
+      "1.1.55",
+      "1.2.57",
+      "1.2.59"
+    ],
+    "mightoraio.mightora-power-platform-devops-extension.mightora-convertmarkdowntodocx-task.convertmarkdowntodocx": [
+      "1.1.55",
+      "1.2.57",
+      "1.2.59"
+    ],
+    "mightoraio.mightora-power-platform-devops-extension.mightora-convertmarkdowntodocx.cda9a03e-0d85-48e8-945a-365ce0719692": [
+      "1.1.35",
+      "1.1.36",
+      "1.1.37",
+      "1.1.52",
+      "1.1.53"
+    ],
+    "mightoraio.mightora-power-platform-devops-extension.mightora-convertmarkdowntodocx.convertmarkdowntodocx": [
+      "1.1.35",
+      "1.1.36",
+      "1.1.37",
+      "1.1.52",
+      "1.1.53"
+    ],
+    "mightoraio.mightora-power-platform-devops-extension.mightora-dataverse4teamsexport-task.a1550398-57bc-4f2e-91ef-5d0351161bbb": [
+      "1.1.9",
+      "1.1.11",
+      "1.1.12"
+    ],
+    "mightoraio.mightora-power-platform-devops-extension.mightora-dataverse4teamsexport-task.mightora-dataverse4teamsexport": [
+      "1.1.9",
+      "1.1.11",
+      "1.1.12"
+    ],
+    "mightoraio.mightora-power-platform-devops-extension.mightora-dataverse4teamsimport-task.dataverse4teamsimport": [
+      "1.1.6",
+      "1.1.8",
+      "1.1.9"
+    ],
+    "mightoraio.mightora-power-platform-devops-extension.mightora-dataverse4teamsimport-task.dc2ea7c9-949d-4264-8855-3eeb6d1a885b": [
+      "1.1.6",
+      "1.1.8",
+      "1.1.9"
+    ],
+    "mightoraio.mightora-power-platform-devops-extension.mightora-documentoptionsets-task.d5f3f672-b299-4e7a-92b9-79b52ca44403": [
+      "1.0.1"
+    ],
+    "mightoraio.mightora-power-platform-devops-extension.mightora-documentoptionsets-task.mightoradocumentoptionsets": [
+      "1.0.1"
+    ],
+    "mightoraio.mightora-power-platform-devops-extension.mightora-documentroles-task.cda9a03e-0d85-48e8-945a-365ce0719792": [
+      "1.1.2",
+      "1.1.3",
+      "1.1.4",
+      "1.1.5",
+      "1.1.6",
+      "2.1.20",
+      "2.1.21",
+      "2.1.22",
+      "2.1.23"
+    ],
+    "mightoraio.mightora-power-platform-devops-extension.mightora-documentroles-task.documentroles": [
+      "1.1.2",
+      "1.1.3",
+      "1.1.4",
+      "1.1.5",
+      "1.1.6",
+      "2.1.20",
+      "2.1.21",
+      "2.1.22",
+      "2.1.23"
+    ],
+    "mightoraio.mightora-power-platform-devops-extension.mightora-documentsolutionmanifest-task.8e42a891-3f65-4c2d-9b87-f12a8c9e4d73": [
+      "1.0.3"
+    ],
+    "mightoraio.mightora-power-platform-devops-extension.mightora-documentsolutionmanifest-task.documentsolutionmanifest": [
+      "1.0.3"
+    ],
+    "mightoraio.mightora-power-platform-devops-extension.mightora-documentsolutiontables-task.05a28972-d984-46d1-8e68-779a4efb7c81": [
+      "1.1.1",
+      "1.1.2",
+      "1.1.5",
+      "1.1.6",
+      "1.2.6",
+      "1.2.7",
+      "1.2.8",
+      "1.2.9",
+      "1.2.11",
+      "1.2.12",
+      "1.2.13",
+      "1.2.14",
+      "1.2.15",
+      "1.2.17",
+      "2.2.19",
+      "2.2.20",
+      "2.2.22"
+    ],
+    "mightoraio.mightora-power-platform-devops-extension.mightora-documentsolutiontables-task.documentsolutiontables": [
+      "1.1.1",
+      "1.1.2",
+      "1.1.5",
+      "1.1.6",
+      "1.2.6",
+      "1.2.7",
+      "1.2.8",
+      "1.2.9",
+      "1.2.11",
+      "1.2.12",
+      "1.2.13",
+      "1.2.14",
+      "1.2.15",
+      "1.2.17",
+      "2.2.19",
+      "2.2.20",
+      "2.2.22"
+    ],
+    "mightoraio.mightora-power-platform-devops-extension.mightora-documenttablerelationships-task.37a71da0-e3c8-4647-ada9-13621222d8e6": [
+      "1.1.1",
+      "1.1.4",
+      "1.1.6",
+      "1.1.7",
+      "1.1.8",
+      "1.1.9",
+      "1.1.10",
+      "1.1.11",
+      "1.1.12",
+      "1.1.13",
+      "2.1.18",
+      "2.1.20"
+    ],
+    "mightoraio.mightora-power-platform-devops-extension.mightora-documenttablerelationships-task.documenttablerelationships": [
+      "1.1.1",
+      "1.1.4",
+      "1.1.6",
+      "1.1.7",
+      "1.1.8",
+      "1.1.9",
+      "1.1.10",
+      "1.1.11",
+      "1.1.12",
+      "1.1.13",
+      "2.1.18",
+      "2.1.20"
+    ],
+    "mightoraio.mightora-power-platform-devops-extension.mightora-documentworkflows-task.e8a4b123-c456-4f89-a0bc-def123456789": [
+      "1.0.4"
+    ],
+    "mightoraio.mightora-power-platform-devops-extension.mightora-documentworkflows-task.mightoradocumentworkflows": [
+      "1.0.4"
+    ],
+    "mightoraio.mightora-power-platform-devops-extension.mightora-powerplatform-documentationgenerator-task.37a71da0-e3c8-4647-ada9-13621222d8e7": [
+      "1.1.16",
+      "1.1.17"
+    ],
+    "mightoraio.mightora-power-platform-devops-extension.mightora-powerplatform-documentationgenerator-task.mightora-powerplatform-documentationgenerator-erdiagram": [
+      "1.1.16",
+      "1.1.17"
+    ],
+    "mightoraio.mightora-power-platform-devops-extension.mightora-solutionxmlnodeattributeupdater-task.63a17026-912b-4242-a76c-1aefdfe6e929": [
+      "1.1.6",
+      "1.1.9",
+      "1.1.10"
+    ],
+    "mightoraio.mightora-power-platform-devops-extension.mightora-solutionxmlnodeattributeupdater-task.solutionxmlnodeattributeupdater": [
+      "1.1.6",
+      "1.1.9",
+      "1.1.10"
+    ],
+    "mightoraio.mightora-power-platform-devops-extension.mightora-solutionxmlnodeupdater-task.87b12e0a-7559-4141-aff4-ec9ef1357d3f": [
+      "1.1.6",
+      "1.1.7"
+    ],
+    "mightoraio.mightora-power-platform-devops-extension.mightora-solutionxmlnodeupdater-task.solutionxmlnodeupdater": [
+      "1.1.6",
+      "1.1.7"
+    ],
+    "mightoraio.mightora-power-platform-devops-extension.mightora-test-task.47a6e861-898d-4d2a-bba1-8c66b39d379a": [
+      "1.0.11",
+      "1.0.21",
+      "1.0.22",
+      "1.0.24",
+      "1.1.2",
+      "1.1.3",
+      "1.1.4",
+      "1.2.4"
+    ],
+    "mightoraio.mightora-power-platform-devops-extension.mightora-test-task.test": [
+      "1.0.11",
+      "1.0.21",
+      "1.0.22",
+      "1.0.24",
+      "1.1.2",
+      "1.1.3",
+      "1.1.4",
+      "1.2.4"
+    ],
+    "solutionxmlnodeattributeupdater": [
+      "1.1.6",
+      "1.1.9",
+      "1.1.10"
+    ],
+    "solutionxmlnodeupdater": [
+      "1.1.6",
+      "1.1.7"
+    ],
+    "test": [
+      "1.0.11",
+      "1.0.21",
+      "1.0.22",
+      "1.0.24",
+      "1.1.2",
+      "1.1.3",
+      "1.1.4",
+      "1.2.4"
+    ]
+  },
+  "warnings": []
+}

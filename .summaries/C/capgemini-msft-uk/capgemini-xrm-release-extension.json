@@ -1,0 +1,246 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "capgemini-msft-uk",
+  "extension": "capgemini-xrm-release-extension",
+  "sourceTree": "5596422a090001828a6101fe6648ff3431de2c71",
+  "tasks": {
+    "0216165f-ec45-48a7-9206-de1731a33960": [
+      "1.0.0"
+    ],
+    "10c12437-f11b-4f9b-976b-f54255516d56": [
+      "1.6.0",
+      "1.7.0"
+    ],
+    "14545bca-ae4b-48ba-89cc-72e86f8fa576": [
+      "2.5.0",
+      "2.6.0"
+    ],
+    "2aec407f-7763-43a5-a27f-bf45a58e4f1d": [
+      "1.6.0"
+    ],
+    "49b73561-bc73-43a5-862f-95247574d899": [
+      "1.3.0",
+      "1.4.0",
+      "1.5.0"
+    ],
+    "4b65ccf6-ac2b-4dea-97ea-b629de973bf5": [
+      "2.16.0",
+      "2.17.0"
+    ],
+    "7a213a6b-1769-4144-9521-88fc15b86f9e": [
+      "0.8.0",
+      "0.9.0",
+      "0.11.0",
+      "0.12.0",
+      "0.13.0",
+      "0.14.0",
+      "0.15.0",
+      "0.16.0",
+      "0.17.0"
+    ],
+    "7be3f190-3500-42fb-9ea2-0744d730c546": [
+      "2.5.0",
+      "2.6.0"
+    ],
+    "7ddb5ae4-68ee-4fac-87ab-701c5e23b9cd": [
+      "1.0.0"
+    ],
+    "bd4d515f-a13f-46fe-95b2-73ae781224cb": [
+      "2.5.0",
+      "2.5.1",
+      "2.6.0"
+    ],
+    "c7518b7b-6ac7-4610-b403-c3a57665615c": [
+      "0.9.0",
+      "0.10.0",
+      "0.11.0",
+      "0.12.0",
+      "0.13.0",
+      "0.14.0",
+      "0.15.0",
+      "0.16.0"
+    ],
+    "capgemini-msft-uk.capgemini-xrm-release-extension.crmpackagedeployertask-task.2aec407f-7763-43a5-a27f-bf45a58e4f1d": [
+      "1.6.0"
+    ],
+    "capgemini-msft-uk.capgemini-xrm-release-extension.crmpackagedeployertask-task.crmpackagedeployertask": [
+      "1.6.0"
+    ],
+    "capgemini-msft-uk.capgemini-xrm-release-extension.crmpackagedeployervalidatortask-task.10c12437-f11b-4f9b-976b-f54255516d56": [
+      "1.6.0",
+      "1.7.0"
+    ],
+    "capgemini-msft-uk.capgemini-xrm-release-extension.crmpackagedeployervalidatortask-task.crmpackagedeployervalidatortask": [
+      "1.6.0",
+      "1.7.0"
+    ],
+    "capgemini-msft-uk.capgemini-xrm-release-extension.dataexporter-task.7a213a6b-1769-4144-9521-88fc15b86f9e": [
+      "0.8.0",
+      "0.9.0",
+      "0.11.0",
+      "0.12.0",
+      "0.13.0",
+      "0.14.0",
+      "0.15.0",
+      "0.16.0",
+      "0.17.0"
+    ],
+    "capgemini-msft-uk.capgemini-xrm-release-extension.dataexporter-task.dynamics365dataexporter": [
+      "0.8.0",
+      "0.9.0",
+      "0.11.0",
+      "0.12.0",
+      "0.13.0",
+      "0.14.0",
+      "0.15.0",
+      "0.16.0",
+      "0.17.0"
+    ],
+    "capgemini-msft-uk.capgemini-xrm-release-extension.dataimporter-task.c7518b7b-6ac7-4610-b403-c3a57665615c": [
+      "0.9.0",
+      "0.10.0",
+      "0.11.0",
+      "0.12.0",
+      "0.13.0",
+      "0.14.0",
+      "0.15.0",
+      "0.16.0"
+    ],
+    "capgemini-msft-uk.capgemini-xrm-release-extension.dataimporter-task.dynamics365dataimporter": [
+      "0.9.0",
+      "0.10.0",
+      "0.11.0",
+      "0.12.0",
+      "0.13.0",
+      "0.14.0",
+      "0.15.0",
+      "0.16.0"
+    ],
+    "capgemini-msft-uk.capgemini-xrm-release-extension.deleteauditlogstask-task.7ddb5ae4-68ee-4fac-87ab-701c5e23b9cd": [
+      "1.0.0"
+    ],
+    "capgemini-msft-uk.capgemini-xrm-release-extension.deleteauditlogstask-task.deleteauditlogstask": [
+      "1.0.0"
+    ],
+    "capgemini-msft-uk.capgemini-xrm-release-extension.deletecrmsolutiontask-task.0216165f-ec45-48a7-9206-de1731a33960": [
+      "1.0.0"
+    ],
+    "capgemini-msft-uk.capgemini-xrm-release-extension.deletecrmsolutiontask-task.deletecrmsolutiontask": [
+      "1.0.0"
+    ],
+    "capgemini-msft-uk.capgemini-xrm-release-extension.deploycrmsolutiontask-task.4b65ccf6-ac2b-4dea-97ea-b629de973bf5": [
+      "2.16.0",
+      "2.17.0"
+    ],
+    "capgemini-msft-uk.capgemini-xrm-release-extension.deploycrmsolutiontask-task.deploycrmsolutiontask": [
+      "2.16.0",
+      "2.17.0"
+    ],
+    "capgemini-msft-uk.capgemini-xrm-release-extension.documentationexporter-task.49b73561-bc73-43a5-862f-95247574d899": [
+      "1.3.0",
+      "1.4.0",
+      "1.5.0"
+    ],
+    "capgemini-msft-uk.capgemini-xrm-release-extension.documentationexporter-task.crmauditreportgenerator": [
+      "1.3.0",
+      "1.4.0",
+      "1.5.0"
+    ],
+    "capgemini-msft-uk.capgemini-xrm-release-extension.importwordtemplatestask-task.bd4d515f-a13f-46fe-95b2-73ae781224cb": [
+      "2.5.0",
+      "2.5.1",
+      "2.6.0"
+    ],
+    "capgemini-msft-uk.capgemini-xrm-release-extension.importwordtemplatestask-task.importwordtemplatestask": [
+      "2.5.0",
+      "2.5.1",
+      "2.6.0"
+    ],
+    "capgemini-msft-uk.capgemini-xrm-release-extension.publishcrmcustomizationstask-task.e6aeb5ff-62e5-424a-a368-cc22d7c9a712": [
+      "1.0.0"
+    ],
+    "capgemini-msft-uk.capgemini-xrm-release-extension.publishcrmcustomizationstask-task.publishcrmcustomizationstask": [
+      "1.0.0"
+    ],
+    "capgemini-msft-uk.capgemini-xrm-release-extension.syncprocessestask-task.7be3f190-3500-42fb-9ea2-0744d730c546": [
+      "2.5.0",
+      "2.6.0"
+    ],
+    "capgemini-msft-uk.capgemini-xrm-release-extension.syncprocessestask-task.syncprocessestask": [
+      "2.5.0",
+      "2.6.0"
+    ],
+    "capgemini-msft-uk.capgemini-xrm-release-extension.syncslatask-task.14545bca-ae4b-48ba-89cc-72e86f8fa576": [
+      "2.5.0",
+      "2.6.0"
+    ],
+    "capgemini-msft-uk.capgemini-xrm-release-extension.syncslatask-task.syncslatask": [
+      "2.5.0",
+      "2.6.0"
+    ],
+    "crmauditreportgenerator": [
+      "1.3.0",
+      "1.4.0",
+      "1.5.0"
+    ],
+    "crmpackagedeployertask": [
+      "1.6.0"
+    ],
+    "crmpackagedeployervalidatortask": [
+      "1.6.0",
+      "1.7.0"
+    ],
+    "deleteauditlogstask": [
+      "1.0.0"
+    ],
+    "deletecrmsolutiontask": [
+      "1.0.0"
+    ],
+    "deploycrmsolutiontask": [
+      "2.16.0",
+      "2.17.0"
+    ],
+    "dynamics365dataexporter": [
+      "0.8.0",
+      "0.9.0",
+      "0.11.0",
+      "0.12.0",
+      "0.13.0",
+      "0.14.0",
+      "0.15.0",
+      "0.16.0",
+      "0.17.0"
+    ],
+    "dynamics365dataimporter": [
+      "0.9.0",
+      "0.10.0",
+      "0.11.0",
+      "0.12.0",
+      "0.13.0",
+      "0.14.0",
+      "0.15.0",
+      "0.16.0"
+    ],
+    "e6aeb5ff-62e5-424a-a368-cc22d7c9a712": [
+      "1.0.0"
+    ],
+    "importwordtemplatestask": [
+      "2.5.0",
+      "2.5.1",
+      "2.6.0"
+    ],
+    "publishcrmcustomizationstask": [
+      "1.0.0"
+    ],
+    "syncprocessestask": [
+      "2.5.0",
+      "2.6.0"
+    ],
+    "syncslatask": [
+      "2.5.0",
+      "2.6.0"
+    ]
+  },
+  "warnings": []
+}

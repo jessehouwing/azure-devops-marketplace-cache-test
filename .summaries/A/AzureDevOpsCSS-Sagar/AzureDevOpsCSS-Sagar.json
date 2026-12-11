@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "AzureDevOpsCSS-Sagar",
+  "extension": "AzureDevOpsCSS-Sagar",
+  "sourceTree": "df71cd6a3cf3f4bdf35e4d77c9f52885e0202334",
+  "tasks": {
+    "9f5c9664-6a89-4a57-9b5e-4d9a2e2dc2b7": [
+      "1.0.1",
+      "1.0.2",
+      "1.0.7",
+      "1.1.0"
+    ],
+    "azuredevopscss-sagar.azuredevopscss-sagar.network-preflight-dnslookup.9f5c9664-6a89-4a57-9b5e-4d9a2e2dc2b7": [
+      "1.0.1",
+      "1.0.2",
+      "1.0.7",
+      "1.1.0"
+    ],
+    "azuredevopscss-sagar.azuredevopscss-sagar.network-preflight-dnslookup.dnslookup": [
+      "1.0.1",
+      "1.0.2",
+      "1.0.7",
+      "1.1.0"
+    ],
+    "azuredevopscss-sagar.azuredevopscss-sagar.network-preflight-httpcheck.e0c5c9a7-6f4b-4f0a-9b2a-1f7d4b93c2a1": [
+      "1.0.1",
+      "1.0.2",
+      "1.1.0"
+    ],
+    "azuredevopscss-sagar.azuredevopscss-sagar.network-preflight-httpcheck.httpcheck": [
+      "1.0.1",
+      "1.0.2",
+      "1.1.0"
+    ],
+    "azuredevopscss-sagar.azuredevopscss-sagar.network-preflight-tcpprobe.c3b589a3-13a6-41d4-9c61-2b5f44bf02af": [
+      "1.0.1",
+      "1.0.2",
+      "1.1.0"
+    ],
+    "azuredevopscss-sagar.azuredevopscss-sagar.network-preflight-tcpprobe.tcpprobe": [
+      "1.0.1",
+      "1.0.2",
+      "1.1.0"
+    ],
+    "c3b589a3-13a6-41d4-9c61-2b5f44bf02af": [
+      "1.0.1",
+      "1.0.2",
+      "1.1.0"
+    ],
+    "dnslookup": [
+      "1.0.1",
+      "1.0.2",
+      "1.0.7",
+      "1.1.0"
+    ],
+    "e0c5c9a7-6f4b-4f0a-9b2a-1f7d4b93c2a1": [
+      "1.0.1",
+      "1.0.2",
+      "1.1.0"
+    ],
+    "httpcheck": [
+      "1.0.1",
+      "1.0.2",
+      "1.1.0"
+    ],
+    "tcpprobe": [
+      "1.0.1",
+      "1.0.2",
+      "1.1.0"
+    ]
+  },
+  "warnings": []
+}

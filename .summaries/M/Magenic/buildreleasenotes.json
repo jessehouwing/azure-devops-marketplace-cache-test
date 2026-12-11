@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "Magenic",
+  "extension": "buildreleasenotes",
+  "sourceTree": "d037c9a5c58287c275349f32ef93638b744d9a27",
+  "tasks": {
+    "325958a0-63b7-11e6-88a5-f7c7f66e6260": [
+      "1.0.0",
+      "1.0.1",
+      "1.0.2",
+      "1.0.5",
+      "1.0.6",
+      "1.0.8",
+      "1.0.9",
+      "1.0.10",
+      "1.0.11"
+    ],
+    "buildreleasenotes": [
+      "1.0.0",
+      "1.0.1",
+      "1.0.2",
+      "1.0.5",
+      "1.0.6",
+      "1.0.8",
+      "1.0.9",
+      "1.0.10",
+      "1.0.11"
+    ],
+    "magenic.buildreleasenotes.buildreleasenotes.325958a0-63b7-11e6-88a5-f7c7f66e6260": [
+      "1.0.0",
+      "1.0.1",
+      "1.0.2",
+      "1.0.5",
+      "1.0.6",
+      "1.0.8",
+      "1.0.9",
+      "1.0.10",
+      "1.0.11"
+    ],
+    "magenic.buildreleasenotes.buildreleasenotes.buildreleasenotes": [
+      "1.0.0",
+      "1.0.1",
+      "1.0.2",
+      "1.0.5",
+      "1.0.6",
+      "1.0.8",
+      "1.0.9",
+      "1.0.10",
+      "1.0.11"
+    ]
+  },
+  "warnings": []
+}

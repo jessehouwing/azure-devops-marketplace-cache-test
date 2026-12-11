@@ -1,0 +1,196 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "ferro-kiuwan-publisher",
+  "extension": "ferro-kiuwan-analysis-extension",
+  "sourceTree": "0c7eece06c121b3f397b483922384d55782cdc71",
+  "tasks": {
+    "4b0e3f1b-d378-4257-9af9-45305773a9f4": [
+      "24.1.19",
+      "24.1.20",
+      "24.1.21",
+      "24.1.22"
+    ],
+    "4b8e5f4c-8a6c-4f5e-8f6d-7f15b5a51524": [
+      "20.1.10",
+      "20.1.11",
+      "20.1.12",
+      "20.1.13",
+      "20.1.14",
+      "20.1.15",
+      "20.1.16",
+      "20.1.17",
+      "24.1.19",
+      "24.1.20",
+      "24.1.21",
+      "24.1.22"
+    ],
+    "861a021b-325a-4651-aa7b-37f69e5a075a": [
+      "20.0.1",
+      "20.0.3",
+      "20.0.4",
+      "20.0.5",
+      "20.0.7"
+    ],
+    "d2b63e9a-7b41-476c-8a7c-8d3e2b9c3f81": [
+      "20.1.10",
+      "20.1.11",
+      "20.1.12",
+      "20.1.13",
+      "20.1.15",
+      "20.1.17",
+      "24.1.19",
+      "24.1.20",
+      "24.1.21",
+      "24.1.22"
+    ],
+    "f47ac10b-58cc-4372-a567-0e02b2c3d471": [
+      "20.0.1",
+      "20.0.3",
+      "20.0.4",
+      "20.0.5",
+      "20.0.6"
+    ],
+    "ferro-kiuwan-baseline-analysis-task": [
+      "20.0.1",
+      "20.0.3",
+      "20.0.4",
+      "20.0.5",
+      "20.0.7",
+      "20.1.10",
+      "20.1.11",
+      "20.1.12",
+      "20.1.13",
+      "20.1.14",
+      "20.1.15",
+      "20.1.16",
+      "20.1.17",
+      "24.1.19",
+      "24.1.20",
+      "24.1.21",
+      "24.1.22"
+    ],
+    "ferro-kiuwan-delivery-analysis-task": [
+      "20.0.1",
+      "20.0.3",
+      "20.0.4",
+      "20.0.5",
+      "20.0.6",
+      "20.1.10",
+      "20.1.11",
+      "20.1.12",
+      "20.1.13",
+      "20.1.15",
+      "20.1.17",
+      "24.1.19",
+      "24.1.20",
+      "24.1.21",
+      "24.1.22"
+    ],
+    "ferro-kiuwan-publisher.ferro-kiuwan-analysis-extension.ferro-kiuwan-baseline-analysis-task.4b8e5f4c-8a6c-4f5e-8f6d-7f15b5a51524": [
+      "20.1.10",
+      "20.1.11",
+      "20.1.12",
+      "20.1.13",
+      "20.1.14",
+      "20.1.15",
+      "20.1.16",
+      "20.1.17",
+      "24.1.19",
+      "24.1.20",
+      "24.1.21",
+      "24.1.22"
+    ],
+    "ferro-kiuwan-publisher.ferro-kiuwan-analysis-extension.ferro-kiuwan-baseline-analysis-task.ferro-kiuwan-baseline-analysis-task": [
+      "20.1.10",
+      "20.1.11",
+      "20.1.12",
+      "20.1.13",
+      "20.1.14",
+      "20.1.15",
+      "20.1.16",
+      "20.1.17",
+      "24.1.19",
+      "24.1.20",
+      "24.1.21",
+      "24.1.22"
+    ],
+    "ferro-kiuwan-publisher.ferro-kiuwan-analysis-extension.ferro-kiuwan-bl-analysis-task.861a021b-325a-4651-aa7b-37f69e5a075a": [
+      "20.0.1",
+      "20.0.3",
+      "20.0.4",
+      "20.0.5",
+      "20.0.7"
+    ],
+    "ferro-kiuwan-publisher.ferro-kiuwan-analysis-extension.ferro-kiuwan-bl-analysis-task.ferro-kiuwan-baseline-analysis-task": [
+      "20.0.1",
+      "20.0.3",
+      "20.0.4",
+      "20.0.5",
+      "20.0.7"
+    ],
+    "ferro-kiuwan-publisher.ferro-kiuwan-analysis-extension.ferro-kiuwan-bl-analysis-task.kiuwan-baseline-analysis-task": [
+      "20.0.1"
+    ],
+    "ferro-kiuwan-publisher.ferro-kiuwan-analysis-extension.ferro-kiuwan-cr-analysis-task.f47ac10b-58cc-4372-a567-0e02b2c3d471": [
+      "20.0.1",
+      "20.0.3",
+      "20.0.4",
+      "20.0.5",
+      "20.0.6"
+    ],
+    "ferro-kiuwan-publisher.ferro-kiuwan-analysis-extension.ferro-kiuwan-cr-analysis-task.ferro-kiuwan-delivery-analysis-task": [
+      "20.0.1",
+      "20.0.3",
+      "20.0.4",
+      "20.0.5",
+      "20.0.6"
+    ],
+    "ferro-kiuwan-publisher.ferro-kiuwan-analysis-extension.ferro-kiuwan-delivery-analysis-task.d2b63e9a-7b41-476c-8a7c-8d3e2b9c3f81": [
+      "20.1.10",
+      "20.1.11",
+      "20.1.12",
+      "20.1.13",
+      "20.1.15",
+      "20.1.17",
+      "24.1.19",
+      "24.1.20",
+      "24.1.21",
+      "24.1.22"
+    ],
+    "ferro-kiuwan-publisher.ferro-kiuwan-analysis-extension.ferro-kiuwan-delivery-analysis-task.ferro-kiuwan-delivery-analysis-task": [
+      "20.1.10",
+      "20.1.11",
+      "20.1.12",
+      "20.1.13",
+      "20.1.15",
+      "20.1.17",
+      "24.1.19",
+      "24.1.20",
+      "24.1.21",
+      "24.1.22"
+    ],
+    "ferro-kiuwan-publisher.ferro-kiuwan-analysis-extension.ferro-kiuwan-report-analysis-task.4b0e3f1b-d378-4257-9af9-45305773a9f4": [
+      "24.1.19",
+      "24.1.20",
+      "24.1.21",
+      "24.1.22"
+    ],
+    "ferro-kiuwan-publisher.ferro-kiuwan-analysis-extension.ferro-kiuwan-report-analysis-task.ferro-kiuwan-report-analysis-task": [
+      "24.1.19",
+      "24.1.20",
+      "24.1.21",
+      "24.1.22"
+    ],
+    "ferro-kiuwan-report-analysis-task": [
+      "24.1.19",
+      "24.1.20",
+      "24.1.21",
+      "24.1.22"
+    ],
+    "kiuwan-baseline-analysis-task": [
+      "20.0.1"
+    ]
+  },
+  "warnings": []
+}

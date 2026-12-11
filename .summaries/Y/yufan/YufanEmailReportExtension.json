@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "yufan",
+  "extension": "YufanEmailReportExtension",
+  "sourceTree": "98735afdd354ba3f329a22b3571d4da639759d5e",
+  "tasks": {
+    "36fd41b1-8024-4ce9-a5a0-53c3e54ed667": [
+      "1.0.8"
+    ],
+    "yufan.yufanemailreportextension.yufanemailreport.36fd41b1-8024-4ce9-a5a0-53c3e54ed667": [
+      "1.0.8"
+    ],
+    "yufan.yufanemailreportextension.yufanemailreport.yufanemailreport": [
+      "1.0.8"
+    ],
+    "yufanemailreport": [
+      "1.0.8"
+    ]
+  },
+  "warnings": []
+}

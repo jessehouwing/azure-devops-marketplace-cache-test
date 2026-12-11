@@ -1,0 +1,212 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "SonarAuth",
+  "extension": "sonarauth",
+  "sourceTree": "86c6ec75a4026c32e22cac6bf27e4835516909da",
+  "tasks": {
+    "7dcbc790-2638-4176-bb4d-8f3b1cbffec3": [
+      "4.9.4",
+      "5.2.0"
+    ],
+    "820b1d89-530a-44f0-9029-d3f151c181a8": [
+      "3.12.0"
+    ],
+    "9f3389ea-d3b2-40ec-b295-429fb9b4b42f": [
+      "3.21.0",
+      "4.36.0",
+      "5.15.0"
+    ],
+    "a0967bf7-aeb2-4d47-94f4-ce1719d1c6ef": [
+      "4.9.4",
+      "4.10.0",
+      "4.10.1",
+      "5.2.0",
+      "5.3.0",
+      "5.4.0"
+    ],
+    "a462993d-68e1-4bef-b538-8a88c08d3e87": [
+      "3.21.0",
+      "4.36.0",
+      "4.39.0",
+      "4.40.0",
+      "4.41.0",
+      "4.42.0",
+      "4.44.0",
+      "4.45.0",
+      "4.48.0",
+      "4.50.0",
+      "4.51.0",
+      "4.52.0",
+      "5.15.0",
+      "5.17.0",
+      "5.18.0",
+      "5.19.0",
+      "5.20.0",
+      "5.21.0"
+    ],
+    "d09b5039-427f-4ac0-bb92-09c7dd0ac769": [
+      "1.0.0",
+      "3.21.0",
+      "4.36.0",
+      "5.15.0"
+    ],
+    "f433aa9f-f5ca-449d-9547-808941cc8535": [
+      "3.21.0",
+      "4.36.0",
+      "5.15.0"
+    ],
+    "sonarauth.sonarauth.7dcbc790-2638-4176-bb4d-8f3b1cbffec3.7dcbc790-2638-4176-bb4d-8f3b1cbffec3": [
+      "4.9.4",
+      "5.2.0"
+    ],
+    "sonarauth.sonarauth.7dcbc790-2638-4176-bb4d-8f3b1cbffec3.sonarqubepublish": [
+      "4.9.4",
+      "5.2.0"
+    ],
+    "sonarauth.sonarauth.820b1d89-530a-44f0-9029-d3f151c181a8.820b1d89-530a-44f0-9029-d3f151c181a8": [
+      "3.12.0"
+    ],
+    "sonarauth.sonarauth.820b1d89-530a-44f0-9029-d3f151c181a8.sonarqubescannercli": [
+      "3.12.0"
+    ],
+    "sonarauth.sonarauth.9f3389ea-d3b2-40ec-b295-429fb9b4b42f.9f3389ea-d3b2-40ec-b295-429fb9b4b42f": [
+      "3.21.0",
+      "4.36.0",
+      "5.15.0"
+    ],
+    "sonarauth.sonarauth.9f3389ea-d3b2-40ec-b295-429fb9b4b42f.sonarqubeanalyze": [
+      "4.36.0",
+      "5.15.0"
+    ],
+    "sonarauth.sonarauth.9f3389ea-d3b2-40ec-b295-429fb9b4b42f.sonarqubescannermsbuildend": [
+      "3.21.0"
+    ],
+    "sonarauth.sonarauth.a0967bf7-aeb2-4d47-94f4-ce1719d1c6ef.a0967bf7-aeb2-4d47-94f4-ce1719d1c6ef": [
+      "4.9.4",
+      "4.10.0",
+      "4.10.1",
+      "5.2.0",
+      "5.3.0",
+      "5.4.0"
+    ],
+    "sonarauth.sonarauth.a0967bf7-aeb2-4d47-94f4-ce1719d1c6ef.sonarqubepublish": [
+      "4.9.4",
+      "4.10.0",
+      "4.10.1",
+      "5.2.0",
+      "5.3.0",
+      "5.4.0"
+    ],
+    "sonarauth.sonarauth.a462993d-68e1-4bef-b538-8a88c08d3e87.a462993d-68e1-4bef-b538-8a88c08d3e87": [
+      "3.21.0",
+      "4.36.0",
+      "4.39.0",
+      "4.40.0",
+      "4.41.0",
+      "4.42.0",
+      "4.44.0",
+      "4.45.0",
+      "4.48.0",
+      "4.50.0",
+      "4.51.0",
+      "4.52.0",
+      "5.15.0",
+      "5.17.0",
+      "5.18.0",
+      "5.19.0",
+      "5.20.0",
+      "5.21.0"
+    ],
+    "sonarauth.sonarauth.a462993d-68e1-4bef-b538-8a88c08d3e87.sonarqubeprepare": [
+      "4.36.0",
+      "4.39.0",
+      "4.40.0",
+      "4.41.0",
+      "4.42.0",
+      "4.44.0",
+      "4.45.0",
+      "4.48.0",
+      "4.50.0",
+      "4.51.0",
+      "4.52.0",
+      "5.15.0",
+      "5.17.0",
+      "5.18.0",
+      "5.19.0",
+      "5.20.0",
+      "5.21.0"
+    ],
+    "sonarauth.sonarauth.a462993d-68e1-4bef-b538-8a88c08d3e87.sonarqubescannermsbuildbegin": [
+      "3.21.0"
+    ],
+    "sonarauth.sonarauth.d09b5039-427f-4ac0-bb92-09c7dd0ac769.d09b5039-427f-4ac0-bb92-09c7dd0ac769": [
+      "1.0.0",
+      "3.21.0",
+      "4.36.0",
+      "5.15.0"
+    ],
+    "sonarauth.sonarauth.d09b5039-427f-4ac0-bb92-09c7dd0ac769.sonarqubeprepare": [
+      "1.0.0",
+      "4.36.0",
+      "5.15.0"
+    ],
+    "sonarauth.sonarauth.d09b5039-427f-4ac0-bb92-09c7dd0ac769.sonarqubescannermsbuildbegin": [
+      "3.21.0"
+    ],
+    "sonarauth.sonarauth.f433aa9f-f5ca-449d-9547-808941cc8535.f433aa9f-f5ca-449d-9547-808941cc8535": [
+      "3.21.0",
+      "4.36.0",
+      "5.15.0"
+    ],
+    "sonarauth.sonarauth.f433aa9f-f5ca-449d-9547-808941cc8535.sonarqubeanalyze": [
+      "4.36.0",
+      "5.15.0"
+    ],
+    "sonarauth.sonarauth.f433aa9f-f5ca-449d-9547-808941cc8535.sonarqubescannermsbuildend": [
+      "3.21.0"
+    ],
+    "sonarqubeanalyze": [
+      "4.36.0",
+      "5.15.0"
+    ],
+    "sonarqubeprepare": [
+      "1.0.0",
+      "4.36.0",
+      "4.39.0",
+      "4.40.0",
+      "4.41.0",
+      "4.42.0",
+      "4.44.0",
+      "4.45.0",
+      "4.48.0",
+      "4.50.0",
+      "4.51.0",
+      "4.52.0",
+      "5.15.0",
+      "5.17.0",
+      "5.18.0",
+      "5.19.0",
+      "5.20.0",
+      "5.21.0"
+    ],
+    "sonarqubepublish": [
+      "4.9.4",
+      "4.10.0",
+      "4.10.1",
+      "5.2.0",
+      "5.3.0",
+      "5.4.0"
+    ],
+    "sonarqubescannercli": [
+      "3.12.0"
+    ],
+    "sonarqubescannermsbuildbegin": [
+      "3.21.0"
+    ],
+    "sonarqubescannermsbuildend": [
+      "3.21.0"
+    ]
+  },
+  "warnings": []
+}

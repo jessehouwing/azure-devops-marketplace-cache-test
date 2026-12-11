@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "ubiquityai",
+  "extension": "ubiquity-ai-pr-review",
+  "sourceTree": "839a4cec3e172ff1fbded9313db98a16d66a2efd",
+  "tasks": {
+    "c8f7e6d5-4c3b-2a10-9f8e-7d6c5b4a3210": [
+      "1.0.0",
+      "1.0.1"
+    ],
+    "ubiquityai.ubiquity-ai-pr-review.ubiquity-pr-review-task.c8f7e6d5-4c3b-2a10-9f8e-7d6c5b4a3210": [
+      "1.0.0",
+      "1.0.1"
+    ],
+    "ubiquityai.ubiquity-ai-pr-review.ubiquity-pr-review-task.ubiquityaiprreview": [
+      "1.0.0",
+      "1.0.1"
+    ],
+    "ubiquityaiprreview": [
+      "1.0.0",
+      "1.0.1"
+    ]
+  },
+  "warnings": []
+}

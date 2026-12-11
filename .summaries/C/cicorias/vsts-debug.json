@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "cicorias",
+  "extension": "vsts-debug",
+  "sourceTree": "bd475adc17f4dce1c288a92f243b61ce2abdf490",
+  "tasks": {
+    "": [
+      "0.0.0"
+    ],
+    "364502ec-1140-43c1-b664-2089d54a43ab": [
+      "0.0.1",
+      "0.0.8",
+      "0.0.10",
+      "0.0.11"
+    ],
+    "cicorias.vsts-debug.vsts-debug-listenv.": [
+      "0.0.0"
+    ],
+    "cicorias.vsts-debug.vsts-debug-listenv.364502ec-1140-43c1-b664-2089d54a43ab": [
+      "0.0.1",
+      "0.0.8",
+      "0.0.10",
+      "0.0.11"
+    ],
+    "cicorias.vsts-debug.vsts-debug-listenv.listenv": [
+      "0.0.1",
+      "0.0.8",
+      "0.0.10",
+      "0.0.11"
+    ],
+    "listenv": [
+      "0.0.1",
+      "0.0.8",
+      "0.0.10",
+      "0.0.11"
+    ]
+  },
+  "warnings": [
+    "Task has no string name; retaining its legacy key: C/cicorias/vsts-debug/0.0.11/listenv/node_modules/vsts-task-lib/test/18/task.json",
+    "Task has no string ID; retaining its legacy key: C/cicorias/vsts-debug/0.0.11/listenv/node_modules/vsts-task-lib/test/18/task.json",
+    "Task has no string name; retaining its legacy key: C/cicorias/vsts-debug/0.0.11/listenv/node_modules/vsts-task-lib/test/43/task.json",
+    "Task has no string ID; retaining its legacy key: C/cicorias/vsts-debug/0.0.11/listenv/node_modules/vsts-task-lib/test/43/task.json",
+    "Task has no string name; retaining its legacy key: C/cicorias/vsts-debug/0.0.11/listenv/node_modules/vsts-task-lib/test/68/task.json",
+    "Task has no string ID; retaining its legacy key: C/cicorias/vsts-debug/0.0.11/listenv/node_modules/vsts-task-lib/test/68/task.json",
+    "Task has no string name; retaining its legacy key: C/cicorias/vsts-debug/0.0.11/listenv/node_modules/vsts-task-lib/test/69/task.json",
+    "Task has no string ID; retaining its legacy key: C/cicorias/vsts-debug/0.0.11/listenv/node_modules/vsts-task-lib/test/69/task.json",
+    "Task has no string name; retaining its legacy key: C/cicorias/vsts-debug/0.0.10/listenv/node_modules/vsts-task-lib/test/18/task.json",
+    "Task has no string ID; retaining its legacy key: C/cicorias/vsts-debug/0.0.10/listenv/node_modules/vsts-task-lib/test/18/task.json",
+    "Task has no string name; retaining its legacy key: C/cicorias/vsts-debug/0.0.10/listenv/node_modules/vsts-task-lib/test/43/task.json",
+    "Task has no string ID; retaining its legacy key: C/cicorias/vsts-debug/0.0.10/listenv/node_modules/vsts-task-lib/test/43/task.json",
+    "Task has no string name; retaining its legacy key: C/cicorias/vsts-debug/0.0.10/listenv/node_modules/vsts-task-lib/test/68/task.json",
+    "Task has no string ID; retaining its legacy key: C/cicorias/vsts-debug/0.0.10/listenv/node_modules/vsts-task-lib/test/68/task.json",
+    "Task has no string name; retaining its legacy key: C/cicorias/vsts-debug/0.0.10/listenv/node_modules/vsts-task-lib/test/69/task.json",
+    "Task has no string ID; retaining its legacy key: C/cicorias/vsts-debug/0.0.10/listenv/node_modules/vsts-task-lib/test/69/task.json"
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "medhatfawzy",
+  "extension": "yarnrc-authenticate",
+  "sourceTree": "a6580014dbdce6953c83b4f7d8a7f3e6c6342c2d",
+  "tasks": {
+    "d1544cdc-c742-4fbc-96a5-422db6937918": [
+      "1.0.0",
+      "1.0.2",
+      "1.0.6",
+      "1.0.8",
+      "1.0.9",
+      "1.0.10"
+    ],
+    "medhatfawzy.yarnrc-authenticate.yarnrc-authenticate.d1544cdc-c742-4fbc-96a5-422db6937918": [
+      "1.0.0",
+      "1.0.2",
+      "1.0.6",
+      "1.0.8",
+      "1.0.9",
+      "1.0.10"
+    ],
+    "medhatfawzy.yarnrc-authenticate.yarnrc-authenticate.yarnrcauthenticate": [
+      "1.0.0",
+      "1.0.2",
+      "1.0.6",
+      "1.0.8",
+      "1.0.9",
+      "1.0.10"
+    ],
+    "yarnrcauthenticate": [
+      "1.0.0",
+      "1.0.2",
+      "1.0.6",
+      "1.0.8",
+      "1.0.9",
+      "1.0.10"
+    ]
+  },
+  "warnings": []
+}

@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "boostingmy",
+  "extension": "vsts-heroku-tasks",
+  "sourceTree": "fc670d6b15ae04f862fd4b3db15f1930d4f5abf9",
+  "tasks": {
+    "90e55fc3-9daa-4f11-b946-66338210ec51": [
+      "0.0.1",
+      "0.0.2",
+      "1.0.6",
+      "1.0.7",
+      "1.0.8",
+      "1.0.9",
+      "1.0.10",
+      "1.0.11"
+    ],
+    "boostingmy.vsts-heroku-tasks.pushu-to-heroku.90e55fc3-9daa-4f11-b946-66338210ec51": [
+      "0.0.1",
+      "0.0.2",
+      "1.0.6",
+      "1.0.7",
+      "1.0.8",
+      "1.0.9",
+      "1.0.10",
+      "1.0.11"
+    ],
+    "boostingmy.vsts-heroku-tasks.pushu-to-heroku.pushtoheroku": [
+      "0.0.1",
+      "0.0.2",
+      "1.0.6",
+      "1.0.7",
+      "1.0.8",
+      "1.0.9",
+      "1.0.10",
+      "1.0.11"
+    ],
+    "pushtoheroku": [
+      "0.0.1",
+      "0.0.2",
+      "1.0.6",
+      "1.0.7",
+      "1.0.8",
+      "1.0.9",
+      "1.0.10",
+      "1.0.11"
+    ]
+  },
+  "warnings": []
+}

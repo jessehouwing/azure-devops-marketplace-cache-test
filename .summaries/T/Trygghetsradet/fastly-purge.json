@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "Trygghetsradet",
+  "extension": "fastly-purge",
+  "sourceTree": "5ac470a79a90b52fc57b39fdd9ee9e100f1c99ae",
+  "tasks": {
+    "fa19a476-f3e4-40b6-a744-395f187c9c15": [
+      "1.0.0",
+      "1.0.1",
+      "1.0.3",
+      "1.0.8",
+      "1.0.9",
+      "1.0.10"
+    ],
+    "fastly-purge-all-task": [
+      "1.0.0",
+      "1.0.1",
+      "1.0.3",
+      "1.0.8",
+      "1.0.9",
+      "1.0.10"
+    ],
+    "trygghetsradet.fastly-purge.fastly-purge-all.fa19a476-f3e4-40b6-a744-395f187c9c15": [
+      "1.0.0",
+      "1.0.1",
+      "1.0.3",
+      "1.0.8",
+      "1.0.9",
+      "1.0.10"
+    ],
+    "trygghetsradet.fastly-purge.fastly-purge-all.fastly-purge-all-task": [
+      "1.0.0",
+      "1.0.1",
+      "1.0.3",
+      "1.0.8",
+      "1.0.9",
+      "1.0.10"
+    ]
+  },
+  "warnings": []
+}

@@ -1,0 +1,186 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "bitdev",
+  "extension": "bit-tasks",
+  "sourceTree": "3aea14f35da0d8f0152f8812188fa276eb048611",
+  "tasks": {
+    "056a761d-791c-4996-852f-18cecdcbc9da": [
+      "0.1.1"
+    ],
+    "2ce9e402-e549-4875-957d-e648ca751d0b": [
+      "0.1.1"
+    ],
+    "4c381e9c-7720-473e-8cf7-180dbe9b8715": [
+      "0.1.1"
+    ],
+    "4e3547b1-9bea-4de1-a468-a829705620bb": [
+      "0.1.4",
+      "0.1.5"
+    ],
+    "53e94c9a-0236-4d79-a7f7-968e97e4a2e4": [
+      "0.1.1",
+      "0.1.2",
+      "0.1.3",
+      "0.1.4",
+      "0.1.5",
+      "0.1.6",
+      "0.1.7",
+      "0.1.8",
+      "0.1.9",
+      "0.1.10",
+      "0.1.11",
+      "0.1.12"
+    ],
+    "8c554f44-9db6-429b-b0dd-16a866e7d56b": [
+      "0.1.1"
+    ],
+    "bit-branch-lane": [
+      "0.1.1"
+    ],
+    "bit-commit-bitmap": [
+      "0.1.1"
+    ],
+    "bit-dependency-update": [
+      "0.1.1"
+    ],
+    "bit-init": [
+      "0.1.1",
+      "0.1.2",
+      "0.1.3",
+      "0.1.4",
+      "0.1.5",
+      "0.1.6",
+      "0.1.7",
+      "0.1.8",
+      "0.1.9",
+      "0.1.10",
+      "0.1.11",
+      "0.1.12"
+    ],
+    "bit-lane-branch": [
+      "0.1.1"
+    ],
+    "bit-lane-cleanup": [
+      "0.1.1"
+    ],
+    "bit-pull-request": [
+      "0.1.4",
+      "0.1.5"
+    ],
+    "bit-tag-export": [
+      "0.1.1",
+      "0.1.2"
+    ],
+    "bit-verify": [
+      "0.1.1",
+      "0.1.2",
+      "0.1.3",
+      "0.1.4",
+      "0.1.5"
+    ],
+    "bitdev.bit-tasks.bit-branch-lane.056a761d-791c-4996-852f-18cecdcbc9da": [
+      "0.1.1"
+    ],
+    "bitdev.bit-tasks.bit-branch-lane.bit-branch-lane": [
+      "0.1.1"
+    ],
+    "bitdev.bit-tasks.bit-commit-bitmap.2ce9e402-e549-4875-957d-e648ca751d0b": [
+      "0.1.1"
+    ],
+    "bitdev.bit-tasks.bit-commit-bitmap.bit-commit-bitmap": [
+      "0.1.1"
+    ],
+    "bitdev.bit-tasks.bit-dependency-update.bit-dependency-update": [
+      "0.1.1"
+    ],
+    "bitdev.bit-tasks.bit-dependency-update.e8e5f91f-0c47-45c6-91a0-b10aec27b675": [
+      "0.1.1"
+    ],
+    "bitdev.bit-tasks.bit-init.53e94c9a-0236-4d79-a7f7-968e97e4a2e4": [
+      "0.1.1",
+      "0.1.2",
+      "0.1.3",
+      "0.1.4",
+      "0.1.5",
+      "0.1.6",
+      "0.1.7",
+      "0.1.8",
+      "0.1.9",
+      "0.1.10",
+      "0.1.11",
+      "0.1.12"
+    ],
+    "bitdev.bit-tasks.bit-init.bit-init": [
+      "0.1.1",
+      "0.1.2",
+      "0.1.3",
+      "0.1.4",
+      "0.1.5",
+      "0.1.6",
+      "0.1.7",
+      "0.1.8",
+      "0.1.9",
+      "0.1.10",
+      "0.1.11",
+      "0.1.12"
+    ],
+    "bitdev.bit-tasks.bit-lane-branch.8c554f44-9db6-429b-b0dd-16a866e7d56b": [
+      "0.1.1"
+    ],
+    "bitdev.bit-tasks.bit-lane-branch.bit-lane-branch": [
+      "0.1.1"
+    ],
+    "bitdev.bit-tasks.bit-lane-cleanup.4c381e9c-7720-473e-8cf7-180dbe9b8715": [
+      "0.1.1"
+    ],
+    "bitdev.bit-tasks.bit-lane-cleanup.bit-lane-cleanup": [
+      "0.1.1"
+    ],
+    "bitdev.bit-tasks.bit-pull-request.4e3547b1-9bea-4de1-a468-a829705620bb": [
+      "0.1.4",
+      "0.1.5"
+    ],
+    "bitdev.bit-tasks.bit-pull-request.bit-pull-request": [
+      "0.1.4",
+      "0.1.5"
+    ],
+    "bitdev.bit-tasks.bit-tag-export.bit-tag-export": [
+      "0.1.1",
+      "0.1.2"
+    ],
+    "bitdev.bit-tasks.bit-tag-export.fab82dc5-7d53-4a8b-8e0f-6d4b88aac812": [
+      "0.1.1",
+      "0.1.2"
+    ],
+    "bitdev.bit-tasks.bit-verify.bit-verify": [
+      "0.1.1",
+      "0.1.2",
+      "0.1.3",
+      "0.1.4",
+      "0.1.5"
+    ],
+    "bitdev.bit-tasks.bit-verify.ffabf3d3-9db9-4208-962d-443526b11009": [
+      "0.1.1",
+      "0.1.2",
+      "0.1.3",
+      "0.1.4",
+      "0.1.5"
+    ],
+    "e8e5f91f-0c47-45c6-91a0-b10aec27b675": [
+      "0.1.1"
+    ],
+    "fab82dc5-7d53-4a8b-8e0f-6d4b88aac812": [
+      "0.1.1",
+      "0.1.2"
+    ],
+    "ffabf3d3-9db9-4208-962d-443526b11009": [
+      "0.1.1",
+      "0.1.2",
+      "0.1.3",
+      "0.1.4",
+      "0.1.5"
+    ]
+  },
+  "warnings": []
+}

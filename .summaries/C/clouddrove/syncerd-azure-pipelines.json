@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "clouddrove",
+  "extension": "syncerd-azure-pipelines",
+  "sourceTree": "2022a4994886eef21f474405742d2ea6461c5d76",
+  "tasks": {
+    "clouddrove.syncerd-azure-pipelines.syncerd-task.deef5b09-541a-4a07-a550-8663ef57291a": [
+      "0.1.0",
+      "0.1.1",
+      "1.0.0"
+    ],
+    "clouddrove.syncerd-azure-pipelines.syncerd-task.syncerd": [
+      "0.1.0",
+      "0.1.1",
+      "1.0.0"
+    ],
+    "deef5b09-541a-4a07-a550-8663ef57291a": [
+      "0.1.0",
+      "0.1.1",
+      "1.0.0"
+    ],
+    "syncerd": [
+      "0.1.0",
+      "0.1.1",
+      "1.0.0"
+    ]
+  },
+  "warnings": []
+}

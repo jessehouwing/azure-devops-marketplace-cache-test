@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "mrtarantula",
+  "extension": "projectversiontools",
+  "sourceTree": "d008344cfed26cc6a23dd7f10a4416186626e683",
+  "tasks": {
+    "0a60bd6e-c7e2-4dc5-83b9-206799f54623": [
+      "1.0.0",
+      "1.1.2",
+      "1.2.0",
+      "1.2.1"
+    ],
+    "39b7bb29-595d-44df-8881-217649005ccd": [
+      "1.0.0",
+      "1.2.0",
+      "1.2.1"
+    ],
+    "fa3b16f0-c365-4d62-a025-da231f2e7a39": [
+      "1.0.0",
+      "1.2.0",
+      "1.2.1"
+    ],
+    "mrtarantula.projectversiontools.projectfileprops.0a60bd6e-c7e2-4dc5-83b9-206799f54623": [
+      "1.0.0",
+      "1.1.2",
+      "1.2.0",
+      "1.2.1"
+    ],
+    "mrtarantula.projectversiontools.projectfileprops.projectfileprops": [
+      "1.0.0",
+      "1.1.2",
+      "1.2.0",
+      "1.2.1"
+    ],
+    "mrtarantula.projectversiontools.setprojectversion.fa3b16f0-c365-4d62-a025-da231f2e7a39": [
+      "1.0.0",
+      "1.2.0",
+      "1.2.1"
+    ],
+    "mrtarantula.projectversiontools.setprojectversion.setprojectversion": [
+      "1.0.0",
+      "1.2.0",
+      "1.2.1"
+    ],
+    "mrtarantula.projectversiontools.versionintovariables.39b7bb29-595d-44df-8881-217649005ccd": [
+      "1.0.0",
+      "1.2.0",
+      "1.2.1"
+    ],
+    "mrtarantula.projectversiontools.versionintovariables.versionintovariables": [
+      "1.0.0",
+      "1.2.0",
+      "1.2.1"
+    ],
+    "projectfileprops": [
+      "1.0.0",
+      "1.1.2",
+      "1.2.0",
+      "1.2.1"
+    ],
+    "setprojectversion": [
+      "1.0.0",
+      "1.2.0",
+      "1.2.1"
+    ],
+    "versionintovariables": [
+      "1.0.0",
+      "1.2.0",
+      "1.2.1"
+    ]
+  },
+  "warnings": []
+}

@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "AndriiPetrovskyi",
+  "extension": "maui-build-tasks",
+  "sourceTree": "ede9ebd2402d50ca5830d926045d2a5e2237d034",
+  "tasks": {
+    "0b592257-47c8-4b2d-b194-91c68ab53a36": [
+      "0.1.0"
+    ],
+    "0c6f1ae4-8f1a-4a3f-a75a-09cbfc2dbe43": [
+      "0.1.0",
+      "0.2.0",
+      "0.2.5"
+    ],
+    "andriipetrovskyi.maui-build-tasks.change-xamarin-android-activity-name.0b592257-47c8-4b2d-b194-91c68ab53a36": [
+      "0.1.0"
+    ],
+    "andriipetrovskyi.maui-build-tasks.change-xamarin-android-activity-name.change-xamarin-android-activity-name": [
+      "0.1.0"
+    ],
+    "andriipetrovskyi.maui-build-tasks.change-xml-node-task.0c6f1ae4-8f1a-4a3f-a75a-09cbfc2dbe43": [
+      "0.1.0",
+      "0.2.0",
+      "0.2.5"
+    ],
+    "andriipetrovskyi.maui-build-tasks.change-xml-node-task.change-xml-node-task": [
+      "0.1.0",
+      "0.2.0"
+    ],
+    "andriipetrovskyi.maui-build-tasks.change-xml-node-task.update-csproj-node-task": [
+      "0.2.5"
+    ],
+    "change-xamarin-android-activity-name": [
+      "0.1.0"
+    ],
+    "change-xml-node-task": [
+      "0.1.0",
+      "0.2.0"
+    ],
+    "update-csproj-node-task": [
+      "0.2.5"
+    ]
+  },
+  "warnings": []
+}

@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "AlisonRodrigues",
+  "extension": "google-chat",
+  "sourceTree": "3b43a95cccde6600e90f427ac94223db693b4b64",
+  "tasks": {
+    "alisonrodrigues.google-chat.webhook.d5dc7b13-47fd-495d-89d2-4f27308319a3": [
+      "0.0.1",
+      "0.0.2",
+      "0.0.4",
+      "0.0.5",
+      "0.0.6",
+      "0.0.7",
+      "0.0.8"
+    ],
+    "alisonrodrigues.google-chat.webhook.send-message": [
+      "0.0.1",
+      "0.0.2",
+      "0.0.4",
+      "0.0.5",
+      "0.0.6",
+      "0.0.7",
+      "0.0.8"
+    ],
+    "d5dc7b13-47fd-495d-89d2-4f27308319a3": [
+      "0.0.1",
+      "0.0.2",
+      "0.0.4",
+      "0.0.5",
+      "0.0.6",
+      "0.0.7",
+      "0.0.8"
+    ],
+    "send-message": [
+      "0.0.1",
+      "0.0.2",
+      "0.0.4",
+      "0.0.5",
+      "0.0.6",
+      "0.0.7",
+      "0.0.8"
+    ]
+  },
+  "warnings": []
+}

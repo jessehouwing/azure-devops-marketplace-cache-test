@@ -1,0 +1,34 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "WeiYew",
+  "extension": "azure-devops-vault-aws-auth",
+  "sourceTree": "7a4b864eebfcdf3f598eb23ef71fdb9d90b72f94",
+  "tasks": {
+    "2877ea0e-d12a-4afc-afa6-213ef3bac5b9": [
+      "1.1.1"
+    ],
+    "vaultawsauthenticate": [
+      "1.1.1"
+    ],
+    "vaultreadfindreplace": [
+      "1.1.1"
+    ],
+    "vaultreadfindreplaceawsauthenticate": [
+      "1.1.1"
+    ],
+    "weiyew.azure-devops-vault-aws-auth.azure.devops.vault_awsauth.kv.read.2877ea0e-d12a-4afc-afa6-213ef3bac5b9": [
+      "1.1.1"
+    ],
+    "weiyew.azure-devops-vault-aws-auth.azure.devops.vault_awsauth.kv.read.vaultawsauthenticate": [
+      "1.1.1"
+    ],
+    "weiyew.azure-devops-vault-aws-auth.azure.devops.vault_awsauth.kv.read.vaultreadfindreplace": [
+      "1.1.1"
+    ],
+    "weiyew.azure-devops-vault-aws-auth.azure.devops.vault_awsauth.kv.read.vaultreadfindreplaceawsauthenticate": [
+      "1.1.1"
+    ]
+  },
+  "warnings": []
+}

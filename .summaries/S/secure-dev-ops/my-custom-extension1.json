@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "secure-dev-ops",
+  "extension": "my-custom-extension1",
+  "sourceTree": "4df8e50c06045958778fd75e0a46b9d2d077a7c3",
+  "tasks": {
+    "55c6b3c9-3f2a-4bfe-bd1b-d50fdfb859d0": [
+      "0.213.2",
+      "0.215.2",
+      "0.216.2",
+      "0.238.2",
+      "0.267.2",
+      "0.274.2"
+    ],
+    "devopsdeploytask": [
+      "0.213.2",
+      "0.215.2",
+      "0.216.2",
+      "0.238.2",
+      "0.267.2",
+      "0.274.2"
+    ],
+    "secure-dev-ops.my-custom-extension1.custom-task.55c6b3c9-3f2a-4bfe-bd1b-d50fdfb859d0": [
+      "0.213.2",
+      "0.215.2",
+      "0.216.2",
+      "0.238.2",
+      "0.267.2",
+      "0.274.2"
+    ],
+    "secure-dev-ops.my-custom-extension1.custom-task.devopsdeploytask": [
+      "0.213.2",
+      "0.215.2",
+      "0.216.2",
+      "0.238.2",
+      "0.267.2",
+      "0.274.2"
+    ]
+  },
+  "warnings": []
+}

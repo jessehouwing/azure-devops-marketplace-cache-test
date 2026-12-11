@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "SwintDC",
+  "extension": "notify-build-status-to-bitbucket",
+  "sourceTree": "5a7d74167cb9039670517eb4cb760fc980037197",
+  "tasks": {
+    "5f320fcc-408c-4dac-9d1a-4f7c74370af7": [
+      "0.9.6",
+      "0.9.7",
+      "0.9.8",
+      "0.9.9",
+      "0.9.10"
+    ],
+    "notifybuildstatustobitbucketrestapi": [
+      "0.9.6",
+      "0.9.7",
+      "0.9.8",
+      "0.9.9",
+      "0.9.10"
+    ],
+    "swintdc.notify-build-status-to-bitbucket.custom-build-task.5f320fcc-408c-4dac-9d1a-4f7c74370af7": [
+      "0.9.6",
+      "0.9.7",
+      "0.9.8",
+      "0.9.9",
+      "0.9.10"
+    ],
+    "swintdc.notify-build-status-to-bitbucket.custom-build-task.notifybuildstatustobitbucketrestapi": [
+      "0.9.6",
+      "0.9.7",
+      "0.9.8",
+      "0.9.9",
+      "0.9.10"
+    ]
+  },
+  "warnings": []
+}

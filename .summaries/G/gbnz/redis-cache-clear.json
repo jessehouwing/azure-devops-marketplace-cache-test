@@ -1,0 +1,142 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "gbnz",
+  "extension": "redis-cache-clear",
+  "sourceTree": "3607cf5f46ed2aa80aa640dc6266a5f95c6c8470",
+  "tasks": {
+    "2adf5d8e-029c-4ee6-8dbc-0a895ec2ce05": [
+      "1.0.0",
+      "1.1.0",
+      "2.0.0",
+      "2.0.1"
+    ],
+    "58a36166-34e3-4e41-ab7b-967dccc53690": [
+      "1.0.0",
+      "1.0.5",
+      "1.1.0",
+      "2.0.0",
+      "2.0.1"
+    ],
+    "98e620c4-e2ad-47cd-bda0-41b028296cbb": [
+      "1.0.0",
+      "1.0.5",
+      "1.1.0",
+      "2.0.0",
+      "2.0.1"
+    ],
+    "e96f8bf8-2b84-49a1-a98d-33eb4c6f50f5": [
+      "1.0.0",
+      "1.0.5",
+      "1.1.0",
+      "2.0.0",
+      "2.0.1"
+    ],
+    "f93c2512-0abb-45dd-80f0-a1f43b1080ad": [
+      "1.0.0",
+      "1.0.1",
+      "1.0.3",
+      "1.0.4"
+    ],
+    "gbnz.redis-cache-clear.rediscacheaddkey-release-task.e96f8bf8-2b84-49a1-a98d-33eb4c6f50f5": [
+      "1.0.0",
+      "1.0.5",
+      "1.1.0",
+      "2.0.0",
+      "2.0.1"
+    ],
+    "gbnz.redis-cache-clear.rediscacheaddkey-release-task.rediscacheaddkey": [
+      "1.0.0",
+      "1.0.5",
+      "1.1.0",
+      "2.0.0",
+      "2.0.1"
+    ],
+    "gbnz.redis-cache-clear.rediscacheclear-release-task.f93c2512-0abb-45dd-80f0-a1f43b1080ad": [
+      "1.0.0",
+      "1.0.1",
+      "1.0.3",
+      "1.0.4"
+    ],
+    "gbnz.redis-cache-clear.rediscacheclear-release-task.rediscacheclear": [
+      "1.0.0",
+      "1.0.1",
+      "1.0.3",
+      "1.0.4"
+    ],
+    "gbnz.redis-cache-clear.rediscacheclearkey-release-task.98e620c4-e2ad-47cd-bda0-41b028296cbb": [
+      "1.0.0",
+      "1.0.5",
+      "1.1.0",
+      "2.0.0",
+      "2.0.1"
+    ],
+    "gbnz.redis-cache-clear.rediscacheclearkey-release-task.rediscacheclearkey": [
+      "1.0.0",
+      "1.0.5",
+      "1.1.0",
+      "2.0.0",
+      "2.0.1"
+    ],
+    "gbnz.redis-cache-clear.rediscacheflushall-release-task.58a36166-34e3-4e41-ab7b-967dccc53690": [
+      "1.0.0",
+      "1.0.5",
+      "1.1.0",
+      "2.0.0",
+      "2.0.1"
+    ],
+    "gbnz.redis-cache-clear.rediscacheflushall-release-task.rediscacheflushall": [
+      "1.0.0",
+      "1.0.5",
+      "1.1.0",
+      "2.0.0",
+      "2.0.1"
+    ],
+    "gbnz.redis-cache-clear.rediscacheflushdb-release-task.2adf5d8e-029c-4ee6-8dbc-0a895ec2ce05": [
+      "1.0.0",
+      "1.1.0",
+      "2.0.0",
+      "2.0.1"
+    ],
+    "gbnz.redis-cache-clear.rediscacheflushdb-release-task.rediscacheflushdb": [
+      "1.0.0",
+      "1.1.0",
+      "2.0.0",
+      "2.0.1"
+    ],
+    "rediscacheaddkey": [
+      "1.0.0",
+      "1.0.5",
+      "1.1.0",
+      "2.0.0",
+      "2.0.1"
+    ],
+    "rediscacheclear": [
+      "1.0.0",
+      "1.0.1",
+      "1.0.3",
+      "1.0.4"
+    ],
+    "rediscacheclearkey": [
+      "1.0.0",
+      "1.0.5",
+      "1.1.0",
+      "2.0.0",
+      "2.0.1"
+    ],
+    "rediscacheflushall": [
+      "1.0.0",
+      "1.0.5",
+      "1.1.0",
+      "2.0.0",
+      "2.0.1"
+    ],
+    "rediscacheflushdb": [
+      "1.0.0",
+      "1.1.0",
+      "2.0.0",
+      "2.0.1"
+    ]
+  },
+  "warnings": []
+}

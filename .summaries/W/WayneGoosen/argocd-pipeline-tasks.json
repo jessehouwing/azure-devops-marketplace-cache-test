@@ -1,0 +1,154 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "WayneGoosen",
+  "extension": "argocd-pipeline-tasks",
+  "sourceTree": "6dce5aeddecbc8cdb01b7ad5f5192d6d26c2344b",
+  "tasks": {
+    "432dec46-815a-45c9-85b7-cbd13782f6df": [
+      "1.0.5",
+      "1.0.6",
+      "1.0.15",
+      "1.0.16"
+    ],
+    "43977efd-bc42-4b80-abb6-8cee2455da7d": [
+      "1.0.5",
+      "1.0.6",
+      "1.0.15",
+      "1.0.16"
+    ],
+    "4df35b0e-0838-41e2-904b-ddf54b4c888e": [
+      "1.0.5",
+      "1.0.6",
+      "1.0.15",
+      "1.0.16"
+    ],
+    "argocdaccount": [
+      "1.0.5",
+      "1.0.6",
+      "1.0.15",
+      "1.0.16"
+    ],
+    "argocdapp": [
+      "1.0.5",
+      "1.0.6",
+      "1.0.15",
+      "1.0.16"
+    ],
+    "argocdappset": [
+      "1.0.5",
+      "1.0.6",
+      "1.0.15",
+      "1.0.16"
+    ],
+    "argocdcli": [
+      "1.0.5",
+      "1.0.6",
+      "1.0.15",
+      "1.0.16"
+    ],
+    "argocdinstall": [
+      "1.0.5",
+      "1.0.6",
+      "1.0.15",
+      "1.0.16"
+    ],
+    "argocdproject": [
+      "1.0.5",
+      "1.0.6",
+      "1.0.15",
+      "1.0.16"
+    ],
+    "b36058bc-2d24-41c0-93bf-8998452454f7": [
+      "1.0.5",
+      "1.0.6",
+      "1.0.15",
+      "1.0.16"
+    ],
+    "dfacc01f-c5b9-4296-9997-4066b96cb1fc": [
+      "1.0.5",
+      "1.0.6",
+      "1.0.15",
+      "1.0.16"
+    ],
+    "f7f79a13-e122-42d3-b9df-29308cee7c47": [
+      "1.0.5",
+      "1.0.6",
+      "1.0.15",
+      "1.0.16"
+    ],
+    "waynegoosen.argocd-pipeline-tasks.argocd-account-task.argocdaccount": [
+      "1.0.5",
+      "1.0.6",
+      "1.0.15",
+      "1.0.16"
+    ],
+    "waynegoosen.argocd-pipeline-tasks.argocd-account-task.f7f79a13-e122-42d3-b9df-29308cee7c47": [
+      "1.0.5",
+      "1.0.6",
+      "1.0.15",
+      "1.0.16"
+    ],
+    "waynegoosen.argocd-pipeline-tasks.argocd-app-task.432dec46-815a-45c9-85b7-cbd13782f6df": [
+      "1.0.5",
+      "1.0.6",
+      "1.0.15",
+      "1.0.16"
+    ],
+    "waynegoosen.argocd-pipeline-tasks.argocd-app-task.argocdapp": [
+      "1.0.5",
+      "1.0.6",
+      "1.0.15",
+      "1.0.16"
+    ],
+    "waynegoosen.argocd-pipeline-tasks.argocd-appset-task.4df35b0e-0838-41e2-904b-ddf54b4c888e": [
+      "1.0.5",
+      "1.0.6",
+      "1.0.15",
+      "1.0.16"
+    ],
+    "waynegoosen.argocd-pipeline-tasks.argocd-appset-task.argocdappset": [
+      "1.0.5",
+      "1.0.6",
+      "1.0.15",
+      "1.0.16"
+    ],
+    "waynegoosen.argocd-pipeline-tasks.argocd-cli-task.argocdcli": [
+      "1.0.5",
+      "1.0.6",
+      "1.0.15",
+      "1.0.16"
+    ],
+    "waynegoosen.argocd-pipeline-tasks.argocd-cli-task.b36058bc-2d24-41c0-93bf-8998452454f7": [
+      "1.0.5",
+      "1.0.6",
+      "1.0.15",
+      "1.0.16"
+    ],
+    "waynegoosen.argocd-pipeline-tasks.argocd-install-task.43977efd-bc42-4b80-abb6-8cee2455da7d": [
+      "1.0.5",
+      "1.0.6",
+      "1.0.15",
+      "1.0.16"
+    ],
+    "waynegoosen.argocd-pipeline-tasks.argocd-install-task.argocdinstall": [
+      "1.0.5",
+      "1.0.6",
+      "1.0.15",
+      "1.0.16"
+    ],
+    "waynegoosen.argocd-pipeline-tasks.argocd-project-task.argocdproject": [
+      "1.0.5",
+      "1.0.6",
+      "1.0.15",
+      "1.0.16"
+    ],
+    "waynegoosen.argocd-pipeline-tasks.argocd-project-task.dfacc01f-c5b9-4296-9997-4066b96cb1fc": [
+      "1.0.5",
+      "1.0.6",
+      "1.0.15",
+      "1.0.16"
+    ]
+  },
+  "warnings": []
+}

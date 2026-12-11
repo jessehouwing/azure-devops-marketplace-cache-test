@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "mikaelsnavy",
+  "extension": "azdo-azure-search",
+  "sourceTree": "5ac4a594fceaf9ec3d1165968a8ac6642861b02b",
+  "tasks": {
+    "8c9db9e8-4737-4cca-8afc-8db2632bc0c0": [
+      "1.0.0"
+    ],
+    "azure search: create object": [
+      "1.0.0"
+    ],
+    "create": [
+      "1.0.0"
+    ],
+    "createazuresearchdatasource": [
+      "1.0.0"
+    ],
+    "createdatasource": [
+      "1.0.0"
+    ],
+    "mikaelsnavy.azdo-azure-search.create.8c9db9e8-4737-4cca-8afc-8db2632bc0c0": [
+      "1.0.0"
+    ],
+    "mikaelsnavy.azdo-azure-search.create.azure search: create object": [
+      "1.0.0"
+    ],
+    "mikaelsnavy.azdo-azure-search.create.create": [
+      "1.0.0"
+    ],
+    "mikaelsnavy.azdo-azure-search.createazuresearchdatasource.8c9db9e8-4737-4cca-8afc-8db2632bc0c0": [
+      "1.0.0"
+    ],
+    "mikaelsnavy.azdo-azure-search.createazuresearchdatasource.createazuresearchdatasource": [
+      "1.0.0"
+    ],
+    "mikaelsnavy.azdo-azure-search.createdatasource.8c9db9e8-4737-4cca-8afc-8db2632bc0c0": [
+      "1.0.0"
+    ],
+    "mikaelsnavy.azdo-azure-search.createdatasource.createdatasource": [
+      "1.0.0"
+    ]
+  },
+  "warnings": []
+}

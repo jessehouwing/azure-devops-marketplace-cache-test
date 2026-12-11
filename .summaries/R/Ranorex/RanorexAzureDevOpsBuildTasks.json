@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "Ranorex",
+  "extension": "RanorexAzureDevOpsBuildTasks",
+  "sourceTree": "a9d50de047ae4d07f00f9da265f84e2a00e5e23c",
+  "tasks": {
+    "1deeea1d-91f6-4ec9-ae59-565bd0acaf67": [
+      "0.2.29",
+      "0.2.31",
+      "0.2.33",
+      "0.2.35",
+      "0.2.36",
+      "0.2.37",
+      "0.2.38",
+      "0.2.39",
+      "0.2.40",
+      "1.0.0"
+    ],
+    "ranorex.ranorexazuredevopsbuildtasks.ranorexruntestexe.1deeea1d-91f6-4ec9-ae59-565bd0acaf67": [
+      "0.2.29",
+      "0.2.31",
+      "0.2.33",
+      "0.2.35",
+      "0.2.36",
+      "0.2.37",
+      "0.2.38",
+      "0.2.39",
+      "0.2.40",
+      "1.0.0"
+    ],
+    "ranorex.ranorexazuredevopsbuildtasks.ranorexruntestexe.ranorexruntestexe": [
+      "0.2.29",
+      "0.2.31",
+      "0.2.33",
+      "0.2.35",
+      "0.2.36",
+      "0.2.37",
+      "0.2.38",
+      "0.2.39",
+      "0.2.40",
+      "1.0.0"
+    ],
+    "ranorexruntestexe": [
+      "0.2.29",
+      "0.2.31",
+      "0.2.33",
+      "0.2.35",
+      "0.2.36",
+      "0.2.37",
+      "0.2.38",
+      "0.2.39",
+      "0.2.40",
+      "1.0.0"
+    ]
+  },
+  "warnings": []
+}

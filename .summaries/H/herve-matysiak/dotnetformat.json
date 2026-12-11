@@ -1,0 +1,82 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "herve-matysiak",
+  "extension": "dotnetformat",
+  "sourceTree": "e6d27c7c15ed5196937c4341ac6c7e6caa6851b7",
+  "tasks": {
+    "4e1c4141-0022-4ee1-b8b8-3219d82e469a": [
+      "0.2.25",
+      "0.2.26",
+      "0.3.0",
+      "1.1.0"
+    ],
+    "d4846b5e-1fda-4d6b-b1e2-732b3c1cf0a9": [
+      "0.5.0",
+      "0.6.0",
+      "0.6.1",
+      "0.7.0",
+      "1.1.0"
+    ],
+    "dotnetformatcli": [
+      "0.5.0",
+      "0.6.0",
+      "0.6.1",
+      "0.7.0",
+      "1.1.0"
+    ],
+    "e5854221-3cb2-4a18-acd4-aa3c351151d8": [
+      "0.1.20",
+      "0.2.1",
+      "1.1.0"
+    ],
+    "herve-matysiak.dotnetformat.dotnetformatcli.d4846b5e-1fda-4d6b-b1e2-732b3c1cf0a9": [
+      "0.5.0",
+      "0.6.0",
+      "0.6.1",
+      "0.7.0",
+      "1.1.0"
+    ],
+    "herve-matysiak.dotnetformat.dotnetformatcli.dotnetformatcli": [
+      "0.5.0",
+      "0.6.0",
+      "0.6.1",
+      "0.7.0",
+      "1.1.0"
+    ],
+    "herve-matysiak.dotnetformat.reportreviewer.4e1c4141-0022-4ee1-b8b8-3219d82e469a": [
+      "0.2.25",
+      "0.2.26",
+      "0.3.0",
+      "1.1.0"
+    ],
+    "herve-matysiak.dotnetformat.reportreviewer.reportreviewer": [
+      "0.2.25",
+      "0.2.26",
+      "0.3.0",
+      "1.1.0"
+    ],
+    "herve-matysiak.dotnetformat.usedotnetformat.e5854221-3cb2-4a18-acd4-aa3c351151d8": [
+      "0.1.20",
+      "0.2.1",
+      "1.1.0"
+    ],
+    "herve-matysiak.dotnetformat.usedotnetformat.usedotnetformat": [
+      "0.1.20",
+      "0.2.1",
+      "1.1.0"
+    ],
+    "reportreviewer": [
+      "0.2.25",
+      "0.2.26",
+      "0.3.0",
+      "1.1.0"
+    ],
+    "usedotnetformat": [
+      "0.1.20",
+      "0.2.1",
+      "1.1.0"
+    ]
+  },
+  "warnings": []
+}

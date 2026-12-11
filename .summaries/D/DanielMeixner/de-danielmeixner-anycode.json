@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "DanielMeixner",
+  "extension": "de-danielmeixner-anycode",
+  "sourceTree": "b4594a5d4d343f98d6e4813bdc68146b4b465400",
+  "tasks": {
+    "97687860-e43c-46ec-a079-967886619de2": [
+      "1.0.0"
+    ],
+    "danielmeixner.de-danielmeixner-anycode.de-danielmeixner-anycode-runaci.97687860-e43c-46ec-a079-967886619de2": [
+      "1.0.0"
+    ],
+    "danielmeixner.de-danielmeixner-anycode.de-danielmeixner-anycode-runaci.de-danielmeixner-anycode-runaci": [
+      "1.0.0"
+    ],
+    "danielmeixner.de-danielmeixner-anycode.de-danielmeixner-anycode-runaci.run container in aci": [
+      "1.0.0"
+    ],
+    "de-danielmeixner-anycode-runaci": [
+      "1.0.0"
+    ],
+    "run container in aci": [
+      "1.0.0"
+    ]
+  },
+  "warnings": []
+}

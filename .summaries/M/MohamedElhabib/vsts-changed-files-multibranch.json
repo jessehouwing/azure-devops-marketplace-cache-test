@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "MohamedElhabib",
+  "extension": "vsts-changed-files-multibranch",
+  "sourceTree": "4cfbb456f9fe38862e02273941ddc7966f3719cd",
+  "tasks": {
+    "85e4cb23-720e-4547-b915-a996f214c64b": [
+      "1.1.0",
+      "2.0.0",
+      "2.1.0",
+      "2.1.1",
+      "2.2.0",
+      "2.2.1",
+      "2.2.2",
+      "2.3.0",
+      "2.4.0",
+      "2.5.0",
+      "2.6.0",
+      "2.7.0"
+    ],
+    "changedfilesmultibranch": [
+      "1.1.0",
+      "2.0.0",
+      "2.1.0",
+      "2.1.1",
+      "2.2.0",
+      "2.2.1",
+      "2.2.2",
+      "2.3.0",
+      "2.4.0",
+      "2.5.0",
+      "2.6.0",
+      "2.7.0"
+    ],
+    "mohamedelhabib.vsts-changed-files-multibranch.vsts-changed-files-multibranch.85e4cb23-720e-4547-b915-a996f214c64b": [
+      "1.1.0",
+      "2.0.0",
+      "2.1.0",
+      "2.1.1",
+      "2.2.0",
+      "2.2.1",
+      "2.2.2",
+      "2.3.0",
+      "2.4.0",
+      "2.5.0",
+      "2.6.0",
+      "2.7.0"
+    ],
+    "mohamedelhabib.vsts-changed-files-multibranch.vsts-changed-files-multibranch.changedfilesmultibranch": [
+      "1.1.0",
+      "2.0.0",
+      "2.1.0",
+      "2.1.1",
+      "2.2.0",
+      "2.2.1",
+      "2.2.2",
+      "2.3.0",
+      "2.4.0",
+      "2.5.0",
+      "2.6.0",
+      "2.7.0"
+    ]
+  },
+  "warnings": []
+}

@@ -1,0 +1,226 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "Toggly",
+  "extension": "toggly-feature-flags",
+  "sourceTree": "8f081f5a10d61349858345ce5ed1f16c634e1200",
+  "tasks": {
+    "1c6b9e42-5d8a-4f13-a7e2-0b4d8c3f6a95": [
+      "1.0.3",
+      "1.0.5"
+    ],
+    "2b9e6d14-8c3f-4a71-b5e0-9d4f1c7a2e68": [
+      "1.0.3",
+      "1.0.5"
+    ],
+    "4e8a1c56-2f9b-4d70-9e3a-7b1c5d0f8a26": [
+      "1.0.3",
+      "1.0.5"
+    ],
+    "5a1d8c37-6e2b-4f90-a3c4-1b7e9d0f5a82": [
+      "1.0.3",
+      "1.0.5"
+    ],
+    "7f3c2a91-4d5e-4b8a-9c1f-6e2d8a0b3c45": [
+      "1.0.3",
+      "1.0.5"
+    ],
+    "8f2c4a91-6b3e-4d17-9a5c-1e0d7b84f2a6": [
+      "1.0.2",
+      "1.0.3",
+      "1.0.5"
+    ],
+    "9d2f4b68-1a7c-4e35-b8d0-3c6a5e1f9b74": [
+      "1.0.3",
+      "1.0.5"
+    ],
+    "a1b2c3d4-1234-5678-9abc-def012345678": [
+      "1.0.0",
+      "1.0.1"
+    ],
+    "a7b8c9d0-789a-bcde-f012-345678901234": [
+      "1.0.0",
+      "1.0.1"
+    ],
+    "abd334d1-daa7-4f42-8565-1c987929ecfa": [
+      "1.0.0",
+      "1.0.1"
+    ],
+    "b2c3d4e5-2345-6789-abcd-ef0123456789": [
+      "1.0.0",
+      "1.0.1"
+    ],
+    "c3d4e5f6-3456-789a-bcde-f01234567890": [
+      "1.0.0",
+      "1.0.1"
+    ],
+    "d4e5f6a7-4567-89ab-cdef-012345678901": [
+      "1.0.0",
+      "1.0.1"
+    ],
+    "e5f6a7b8-5678-9abc-def0-123456789012": [
+      "1.0.0",
+      "1.0.1"
+    ],
+    "f6a7b8c9-6789-abcd-ef01-234567890123": [
+      "1.0.0",
+      "1.0.1"
+    ],
+    "toggly.toggly-feature-flags.toggly-activate-release-task.4e8a1c56-2f9b-4d70-9e3a-7b1c5d0f8a26": [
+      "1.0.3",
+      "1.0.5"
+    ],
+    "toggly.toggly-feature-flags.toggly-activate-release-task.f6a7b8c9-6789-abcd-ef01-234567890123": [
+      "1.0.0",
+      "1.0.1"
+    ],
+    "toggly.toggly-feature-flags.toggly-activate-release-task.togglyactivaterelease": [
+      "1.0.0",
+      "1.0.1",
+      "1.0.3",
+      "1.0.5"
+    ],
+    "toggly.toggly-feature-flags.toggly-associate-build-task.2b9e6d14-8c3f-4a71-b5e0-9d4f1c7a2e68": [
+      "1.0.3",
+      "1.0.5"
+    ],
+    "toggly.toggly-feature-flags.toggly-associate-build-task.b2c3d4e5-2345-6789-abcd-ef0123456789": [
+      "1.0.0",
+      "1.0.1"
+    ],
+    "toggly.toggly-feature-flags.toggly-associate-build-task.togglyassociatebuild": [
+      "1.0.0",
+      "1.0.1",
+      "1.0.3",
+      "1.0.5"
+    ],
+    "toggly.toggly-feature-flags.toggly-cli-task.abd334d1-daa7-4f42-8565-1c987929ecfa": [
+      "1.0.0",
+      "1.0.1"
+    ],
+    "toggly.toggly-feature-flags.toggly-cli-task.togglycli": [
+      "1.0.0",
+      "1.0.1"
+    ],
+    "toggly.toggly-feature-flags.toggly-create-feature-task.5a1d8c37-6e2b-4f90-a3c4-1b7e9d0f5a82": [
+      "1.0.3",
+      "1.0.5"
+    ],
+    "toggly.toggly-feature-flags.toggly-create-feature-task.c3d4e5f6-3456-789a-bcde-f01234567890": [
+      "1.0.0",
+      "1.0.1"
+    ],
+    "toggly.toggly-feature-flags.toggly-create-feature-task.togglycreatefeature": [
+      "1.0.0",
+      "1.0.1",
+      "1.0.3",
+      "1.0.5"
+    ],
+    "toggly.toggly-feature-flags.toggly-create-release-task.7f3c2a91-4d5e-4b8a-9c1f-6e2d8a0b3c45": [
+      "1.0.3",
+      "1.0.5"
+    ],
+    "toggly.toggly-feature-flags.toggly-create-release-task.a1b2c3d4-1234-5678-9abc-def012345678": [
+      "1.0.0",
+      "1.0.1"
+    ],
+    "toggly.toggly-feature-flags.toggly-create-release-task.togglycreaterelease": [
+      "1.0.0",
+      "1.0.1",
+      "1.0.3",
+      "1.0.5"
+    ],
+    "toggly.toggly-feature-flags.toggly-rollback-release-task.1c6b9e42-5d8a-4f13-a7e2-0b4d8c3f6a95": [
+      "1.0.3",
+      "1.0.5"
+    ],
+    "toggly.toggly-feature-flags.toggly-rollback-release-task.a7b8c9d0-789a-bcde-f012-345678901234": [
+      "1.0.0",
+      "1.0.1"
+    ],
+    "toggly.toggly-feature-flags.toggly-rollback-release-task.togglyrollbackrelease": [
+      "1.0.0",
+      "1.0.1",
+      "1.0.3",
+      "1.0.5"
+    ],
+    "toggly.toggly-feature-flags.toggly-update-feature-env-task.9d2f4b68-1a7c-4e35-b8d0-3c6a5e1f9b74": [
+      "1.0.3",
+      "1.0.5"
+    ],
+    "toggly.toggly-feature-flags.toggly-update-feature-env-task.e5f6a7b8-5678-9abc-def0-123456789012": [
+      "1.0.0",
+      "1.0.1"
+    ],
+    "toggly.toggly-feature-flags.toggly-update-feature-env-task.togglyupdatefeatureenv": [
+      "1.0.0",
+      "1.0.1",
+      "1.0.3",
+      "1.0.5"
+    ],
+    "toggly.toggly-feature-flags.toggly-update-feature-task.8f2c4a91-6b3e-4d17-9a5c-1e0d7b84f2a6": [
+      "1.0.2",
+      "1.0.3",
+      "1.0.5"
+    ],
+    "toggly.toggly-feature-flags.toggly-update-feature-task.d4e5f6a7-4567-89ab-cdef-012345678901": [
+      "1.0.0",
+      "1.0.1"
+    ],
+    "toggly.toggly-feature-flags.toggly-update-feature-task.togglyupdatefeature": [
+      "1.0.0",
+      "1.0.1",
+      "1.0.2",
+      "1.0.3",
+      "1.0.5"
+    ],
+    "togglyactivaterelease": [
+      "1.0.0",
+      "1.0.1",
+      "1.0.3",
+      "1.0.5"
+    ],
+    "togglyassociatebuild": [
+      "1.0.0",
+      "1.0.1",
+      "1.0.3",
+      "1.0.5"
+    ],
+    "togglycli": [
+      "1.0.0",
+      "1.0.1"
+    ],
+    "togglycreatefeature": [
+      "1.0.0",
+      "1.0.1",
+      "1.0.3",
+      "1.0.5"
+    ],
+    "togglycreaterelease": [
+      "1.0.0",
+      "1.0.1",
+      "1.0.3",
+      "1.0.5"
+    ],
+    "togglyrollbackrelease": [
+      "1.0.0",
+      "1.0.1",
+      "1.0.3",
+      "1.0.5"
+    ],
+    "togglyupdatefeature": [
+      "1.0.0",
+      "1.0.1",
+      "1.0.2",
+      "1.0.3",
+      "1.0.5"
+    ],
+    "togglyupdatefeatureenv": [
+      "1.0.0",
+      "1.0.1",
+      "1.0.3",
+      "1.0.5"
+    ]
+  },
+  "warnings": []
+}

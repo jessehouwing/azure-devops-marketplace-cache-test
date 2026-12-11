@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "SpeedSolutionsSAS",
+  "extension": "AtConsoleTaskV1",
+  "sourceTree": "b983f0f6849d15018f8abf9bcc163afda8079a03",
+  "tasks": {
+    "androidthingsconsolecli": [
+      "2020.6.1000",
+      "2020.11.1008",
+      "2020.11.1009",
+      "2020.11.1012",
+      "2020.11.1013"
+    ],
+    "da0e5597-b532-439c-9574-7732523c5b00": [
+      "2020.6.1000",
+      "2020.11.1008",
+      "2020.11.1009",
+      "2020.11.1012",
+      "2020.11.1013"
+    ],
+    "speedsolutionssas.atconsoletaskv1.atconsoletaskv1.androidthingsconsolecli": [
+      "2020.6.1000",
+      "2020.11.1008",
+      "2020.11.1009",
+      "2020.11.1012",
+      "2020.11.1013"
+    ],
+    "speedsolutionssas.atconsoletaskv1.atconsoletaskv1.da0e5597-b532-439c-9574-7732523c5b00": [
+      "2020.6.1000",
+      "2020.11.1008",
+      "2020.11.1009",
+      "2020.11.1012",
+      "2020.11.1013"
+    ]
+  },
+  "warnings": []
+}

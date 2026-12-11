@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "IrfanKhan",
+  "extension": "work-items-tagging-task-ex-v1",
+  "sourceTree": "dc9dc42fc433fa03be7c636341154cff0807639e",
+  "tasks": {
+    "e7b8f8e4-9c3b-4b2a-8e2d-1b2f3c4d5e6f": [
+      "0.40.0"
+    ],
+    "irfankhan.work-items-tagging-task-ex-v1.work-items-tagging-task-ex-v1.e7b8f8e4-9c3b-4b2a-8e2d-1b2f3c4d5e6f": [
+      "0.40.0"
+    ],
+    "irfankhan.work-items-tagging-task-ex-v1.work-items-tagging-task-ex-v1.tag linked work items-extended-v1": [
+      "0.40.0"
+    ],
+    "tag linked work items-extended-v1": [
+      "0.40.0"
+    ]
+  },
+  "warnings": []
+}

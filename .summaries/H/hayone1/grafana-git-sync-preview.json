@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "hayone1",
+  "extension": "grafana-git-sync-preview",
+  "sourceTree": "ecf247d13767708629ddb210a6a7ce2d165e5807",
+  "tasks": {
+    "9d6bdf10-7458-4bbf-a97b-f48b91090dfc": [
+      "0.0.1",
+      "0.0.2",
+      "0.0.3",
+      "0.0.7",
+      "1.0.0",
+      "1.0.1"
+    ],
+    "grafanagitsyncpreview": [
+      "0.0.1",
+      "0.0.2",
+      "0.0.3",
+      "0.0.7",
+      "1.0.0",
+      "1.0.1"
+    ],
+    "hayone1.grafana-git-sync-preview.grafana-git-sync-preview-task.9d6bdf10-7458-4bbf-a97b-f48b91090dfc": [
+      "0.0.1",
+      "0.0.2",
+      "0.0.3",
+      "0.0.7",
+      "1.0.0",
+      "1.0.1"
+    ],
+    "hayone1.grafana-git-sync-preview.grafana-git-sync-preview-task.grafanagitsyncpreview": [
+      "0.0.1",
+      "0.0.2",
+      "0.0.3",
+      "0.0.7",
+      "1.0.0",
+      "1.0.1"
+    ]
+  },
+  "warnings": []
+}

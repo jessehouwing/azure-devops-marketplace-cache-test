@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "lishewen",
+  "extension": "wecom",
+  "sourceTree": "6ef003d12747fe4ee34f6416e1c8d5bd97abc2cf",
+  "tasks": {
+    "e88b52c5-ae96-585e-4540-f5f1832bef94": [
+      "0.1.0",
+      "0.1.6",
+      "0.2.3",
+      "0.2.4"
+    ],
+    "lishewen.wecom.custom-wecom-task.e88b52c5-ae96-585e-4540-f5f1832bef94": [
+      "0.1.0",
+      "0.1.6",
+      "0.2.3",
+      "0.2.4"
+    ],
+    "lishewen.wecom.custom-wecom-task.send-message-to-wecom": [
+      "0.2.4"
+    ],
+    "lishewen.wecom.custom-wecom-task.往企业微信发送消息": [
+      "0.1.0",
+      "0.1.6",
+      "0.2.3"
+    ],
+    "send-message-to-wecom": [
+      "0.2.4"
+    ],
+    "往企业微信发送消息": [
+      "0.1.0",
+      "0.1.6",
+      "0.2.3"
+    ]
+  },
+  "warnings": []
+}

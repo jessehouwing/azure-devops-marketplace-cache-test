@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "cdx-test",
+  "extension": "cloudanix-security",
+  "sourceTree": "bc7e9c67ccf360462de4970197b6b05eae470b7a",
+  "tasks": {
+    "cdx-test.cloudanix-security.cloudanix-image-scanner-task.cloudaniximagescanner": [
+      "6.0.0"
+    ],
+    "cdx-test.cloudanix-security.cloudanix-image-scanner-task.f8a71b97-9f2d-4c6b-a415-62d8d1c448f6": [
+      "6.0.0"
+    ],
+    "cloudaniximagescanner": [
+      "6.0.0"
+    ],
+    "f8a71b97-9f2d-4c6b-a415-62d8d1c448f6": [
+      "6.0.0"
+    ]
+  },
+  "warnings": []
+}

@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "SOUTHWORKS",
+  "extension": "github-pr-comment",
+  "sourceTree": "a00fe71250beb4a6c567aeb7884784ef3637f55e",
+  "tasks": {
+    "f5fbab81-da68-4a17-883f-3d2d6368b216": [
+      "0.1.0",
+      "0.1.2",
+      "0.1.3",
+      "0.2.1",
+      "0.2.2",
+      "0.2.3",
+      "0.2.4",
+      "0.2.5",
+      "0.2.6",
+      "0.2.7"
+    ],
+    "github-pr-comment": [
+      "0.1.0",
+      "0.1.2",
+      "0.1.3",
+      "0.2.1",
+      "0.2.2",
+      "0.2.3",
+      "0.2.4",
+      "0.2.5",
+      "0.2.6",
+      "0.2.7"
+    ],
+    "southworks.github-pr-comment.custom-publish-comment-task.f5fbab81-da68-4a17-883f-3d2d6368b216": [
+      "0.1.0",
+      "0.1.2",
+      "0.1.3",
+      "0.2.1",
+      "0.2.2",
+      "0.2.3",
+      "0.2.4",
+      "0.2.5",
+      "0.2.6",
+      "0.2.7"
+    ],
+    "southworks.github-pr-comment.custom-publish-comment-task.github-pr-comment": [
+      "0.1.0",
+      "0.1.2",
+      "0.1.3",
+      "0.2.1",
+      "0.2.2",
+      "0.2.3",
+      "0.2.4",
+      "0.2.5",
+      "0.2.6",
+      "0.2.7"
+    ]
+  },
+  "warnings": []
+}

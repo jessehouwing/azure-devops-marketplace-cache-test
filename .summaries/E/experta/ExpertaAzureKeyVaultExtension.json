@@ -1,0 +1,106 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "experta",
+  "extension": "ExpertaAzureKeyVaultExtension",
+  "sourceTree": "30842dbab1f10c4f8a8f60b456ab48e5259c9917",
+  "tasks": {
+    "17413b0d-72fc-48b8-ac69-18fc03cca895": [
+      "0.19340.2",
+      "0.19342.1",
+      "0.19344.1",
+      "0.19344.4",
+      "0.20039.4",
+      "0.20040.4",
+      "0.20062.5",
+      "0.20109.26",
+      "0.20126.46",
+      "0.20130.27"
+    ],
+    "3041cc94-f8ab-4b10-be00-401944543eea": [
+      "0.19340.2",
+      "0.19342.1",
+      "0.19344.1",
+      "0.19344.4",
+      "0.20039.4",
+      "0.20040.4",
+      "0.20062.5",
+      "0.20109.26",
+      "0.20126.46",
+      "0.20130.27"
+    ],
+    "createupdatekeyvaultsecret": [
+      "0.19340.2",
+      "0.19342.1",
+      "0.19344.1",
+      "0.19344.4",
+      "0.20039.4",
+      "0.20040.4",
+      "0.20062.5",
+      "0.20109.26",
+      "0.20126.46",
+      "0.20130.27"
+    ],
+    "experta.expertaazurekeyvaultextension.createupdatekeyvaultsecret-build-release-task.3041cc94-f8ab-4b10-be00-401944543eea": [
+      "0.19340.2",
+      "0.19342.1",
+      "0.19344.1",
+      "0.19344.4",
+      "0.20039.4",
+      "0.20040.4",
+      "0.20062.5",
+      "0.20109.26",
+      "0.20126.46",
+      "0.20130.27"
+    ],
+    "experta.expertaazurekeyvaultextension.createupdatekeyvaultsecret-build-release-task.createupdatekeyvaultsecret": [
+      "0.19340.2",
+      "0.19342.1",
+      "0.19344.1",
+      "0.19344.4",
+      "0.20039.4",
+      "0.20040.4",
+      "0.20062.5",
+      "0.20109.26",
+      "0.20126.46",
+      "0.20130.27"
+    ],
+    "experta.expertaazurekeyvaultextension.uploadmultipleazurekeyvaultsecrets-build-release-task.17413b0d-72fc-48b8-ac69-18fc03cca895": [
+      "0.19340.2",
+      "0.19342.1",
+      "0.19344.1",
+      "0.19344.4",
+      "0.20039.4",
+      "0.20040.4",
+      "0.20062.5",
+      "0.20109.26",
+      "0.20126.46",
+      "0.20130.27"
+    ],
+    "experta.expertaazurekeyvaultextension.uploadmultipleazurekeyvaultsecrets-build-release-task.uploadmultipleazurekeyvaultsecrets": [
+      "0.19340.2",
+      "0.19342.1",
+      "0.19344.1",
+      "0.19344.4",
+      "0.20039.4",
+      "0.20040.4",
+      "0.20062.5",
+      "0.20109.26",
+      "0.20126.46",
+      "0.20130.27"
+    ],
+    "uploadmultipleazurekeyvaultsecrets": [
+      "0.19340.2",
+      "0.19342.1",
+      "0.19344.1",
+      "0.19344.4",
+      "0.20039.4",
+      "0.20040.4",
+      "0.20062.5",
+      "0.20109.26",
+      "0.20126.46",
+      "0.20130.27"
+    ]
+  },
+  "warnings": []
+}

@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "CSE-DevOps",
+  "extension": "zap-scanner",
+  "sourceTree": "889c62daa132b56af3b84b14a106fda796347720",
+  "tasks": {
+    "866820e2-7f62-466f-94ec-afeeab860f89": [
+      "0.1.55",
+      "0.1.56",
+      "0.1.57",
+      "1.0.0",
+      "1.0.1"
+    ],
+    "cse-devops.zap-scanner.custom-build-release-task.866820e2-7f62-466f-94ec-afeeab860f89": [
+      "0.1.55",
+      "0.1.56",
+      "0.1.57",
+      "1.0.0",
+      "1.0.1"
+    ],
+    "cse-devops.zap-scanner.custom-build-release-task.owaspzap": [
+      "0.1.55",
+      "0.1.56",
+      "0.1.57",
+      "1.0.0",
+      "1.0.1"
+    ],
+    "owaspzap": [
+      "0.1.55",
+      "0.1.56",
+      "0.1.57",
+      "1.0.0",
+      "1.0.1"
+    ]
+  },
+  "warnings": []
+}

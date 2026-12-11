@@ -1,0 +1,134 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "PhilippManstein",
+  "extension": "arduino-cli",
+  "sourceTree": "6fc0dca50d6f73a998d814ac5da6823718da51a4",
+  "tasks": {
+    "2248cea6-9c7d-4a01-bb15-2f227990f2c3": [
+      "0.1.0",
+      "1.1.0",
+      "1.1.1"
+    ],
+    "353dedaa-3740-4ee5-a4f2-ee59f38fdc41": [
+      "0.1.0",
+      "1.1.0",
+      "1.1.1"
+    ],
+    "a4ec5f86-1f91-449e-8645-01f88a614e7a": [
+      "0.1.0",
+      "1.1.0",
+      "1.1.1"
+    ],
+    "arduinoclibuild": [
+      "0.1.0",
+      "1.1.0",
+      "1.1.1"
+    ],
+    "arduinoclicoreinstall": [
+      "0.1.0",
+      "1.1.0",
+      "1.1.1"
+    ],
+    "arduinoclicoreupdateindex": [
+      "0.1.0",
+      "1.1.0",
+      "1.1.1"
+    ],
+    "arduinocliinstall": [
+      "0.1.0",
+      "1.0.1",
+      "1.1.0",
+      "1.1.1"
+    ],
+    "arduinoclilibdateindex": [
+      "0.1.0",
+      "1.1.0",
+      "1.1.1"
+    ],
+    "arduinoclilibinstall": [
+      "0.1.0",
+      "1.1.0",
+      "1.1.1"
+    ],
+    "c8ca5130-47d5-4c9a-b4db-92637a484a31": [
+      "0.1.0",
+      "1.0.1",
+      "1.1.0",
+      "1.1.1"
+    ],
+    "c913f1e5-e16c-444a-b529-3499a877d040": [
+      "0.1.0",
+      "1.1.0",
+      "1.1.1"
+    ],
+    "dac8d6a6-b719-46b2-9267-ca7c200b92bc": [
+      "0.1.0",
+      "1.1.0",
+      "1.1.1"
+    ],
+    "philippmanstein.arduino-cli.arduino-cli-build.353dedaa-3740-4ee5-a4f2-ee59f38fdc41": [
+      "0.1.0",
+      "1.1.0",
+      "1.1.1"
+    ],
+    "philippmanstein.arduino-cli.arduino-cli-build.arduinoclibuild": [
+      "0.1.0",
+      "1.1.0",
+      "1.1.1"
+    ],
+    "philippmanstein.arduino-cli.arduino-cli-core-install.arduinoclicoreinstall": [
+      "0.1.0",
+      "1.1.0",
+      "1.1.1"
+    ],
+    "philippmanstein.arduino-cli.arduino-cli-core-install.c913f1e5-e16c-444a-b529-3499a877d040": [
+      "0.1.0",
+      "1.1.0",
+      "1.1.1"
+    ],
+    "philippmanstein.arduino-cli.arduino-cli-core-update-index.arduinoclicoreupdateindex": [
+      "0.1.0",
+      "1.1.0",
+      "1.1.1"
+    ],
+    "philippmanstein.arduino-cli.arduino-cli-core-update-index.dac8d6a6-b719-46b2-9267-ca7c200b92bc": [
+      "0.1.0",
+      "1.1.0",
+      "1.1.1"
+    ],
+    "philippmanstein.arduino-cli.arduino-cli-install.arduinocliinstall": [
+      "0.1.0",
+      "1.0.1",
+      "1.1.0",
+      "1.1.1"
+    ],
+    "philippmanstein.arduino-cli.arduino-cli-install.c8ca5130-47d5-4c9a-b4db-92637a484a31": [
+      "0.1.0",
+      "1.0.1",
+      "1.1.0",
+      "1.1.1"
+    ],
+    "philippmanstein.arduino-cli.arduino-cli-lib-install.a4ec5f86-1f91-449e-8645-01f88a614e7a": [
+      "0.1.0",
+      "1.1.0",
+      "1.1.1"
+    ],
+    "philippmanstein.arduino-cli.arduino-cli-lib-install.arduinoclilibinstall": [
+      "0.1.0",
+      "1.1.0",
+      "1.1.1"
+    ],
+    "philippmanstein.arduino-cli.arduino-cli-lib-update-index.2248cea6-9c7d-4a01-bb15-2f227990f2c3": [
+      "0.1.0",
+      "1.1.0",
+      "1.1.1"
+    ],
+    "philippmanstein.arduino-cli.arduino-cli-lib-update-index.arduinoclilibdateindex": [
+      "0.1.0",
+      "1.1.0",
+      "1.1.1"
+    ]
+  },
+  "warnings": []
+}

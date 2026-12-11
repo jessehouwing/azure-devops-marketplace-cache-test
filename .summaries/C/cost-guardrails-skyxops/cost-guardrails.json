@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "cost-guardrails-skyxops",
+  "extension": "cost-guardrails",
+  "sourceTree": "be165e8a0d6424c366fea3f31bb834cf1642004b",
+  "tasks": {
+    "cost-guardrails-skyxops.cost-guardrails.cost-guardrails.costguardrails": [
+      "1.4.0",
+      "1.4.1"
+    ],
+    "cost-guardrails-skyxops.cost-guardrails.cost-guardrails.ef4b2113-4c21-4f50-8ca7-42a1b2913047": [
+      "1.4.0",
+      "1.4.1"
+    ],
+    "costguardrails": [
+      "1.4.0",
+      "1.4.1"
+    ],
+    "ef4b2113-4c21-4f50-8ca7-42a1b2913047": [
+      "1.4.0",
+      "1.4.1"
+    ]
+  },
+  "warnings": []
+}

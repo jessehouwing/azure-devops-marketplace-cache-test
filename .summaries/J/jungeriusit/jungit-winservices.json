@@ -1,0 +1,94 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "jungeriusit",
+  "extension": "jungit-winservices",
+  "sourceTree": "5c3d80c5c4583809582cb5715f270297b7e70bb2",
+  "tasks": {
+    "7173bb2b-4983-4075-8098-dce9a3ccc450": [
+      "1.0.3",
+      "1.0.4",
+      "1.0.5",
+      "1.1.0",
+      "1.1.1"
+    ],
+    "createwindowsservice": [
+      "1.0.3",
+      "1.0.4",
+      "1.0.5",
+      "1.1.0",
+      "1.1.1"
+    ],
+    "d27c3760-d589-11e5-a59e-dd61894378b0": [
+      "1.0.3",
+      "1.0.4",
+      "1.0.5",
+      "1.1.0",
+      "1.1.1"
+    ],
+    "dce5f7d0-d58a-11e5-9705-6165ece307b2": [
+      "1.0.3",
+      "1.0.4",
+      "1.0.5",
+      "1.1.0",
+      "1.1.1"
+    ],
+    "jungeriusit.jungit-winservices.jungit-createwinservice.7173bb2b-4983-4075-8098-dce9a3ccc450": [
+      "1.0.3",
+      "1.0.4",
+      "1.0.5",
+      "1.1.0",
+      "1.1.1"
+    ],
+    "jungeriusit.jungit-winservices.jungit-createwinservice.createwindowsservice": [
+      "1.0.3",
+      "1.0.4",
+      "1.0.5",
+      "1.1.0",
+      "1.1.1"
+    ],
+    "jungeriusit.jungit-winservices.jungit-startwinservice.d27c3760-d589-11e5-a59e-dd61894378b0": [
+      "1.0.3",
+      "1.0.4",
+      "1.0.5",
+      "1.1.0",
+      "1.1.1"
+    ],
+    "jungeriusit.jungit-winservices.jungit-startwinservice.startwindowsservice": [
+      "1.0.3",
+      "1.0.4",
+      "1.0.5",
+      "1.1.0",
+      "1.1.1"
+    ],
+    "jungeriusit.jungit-winservices.jungit-stopwinservice.dce5f7d0-d58a-11e5-9705-6165ece307b2": [
+      "1.0.3",
+      "1.0.4",
+      "1.0.5",
+      "1.1.0",
+      "1.1.1"
+    ],
+    "jungeriusit.jungit-winservices.jungit-stopwinservice.stopwindowsservice": [
+      "1.0.3",
+      "1.0.4",
+      "1.0.5",
+      "1.1.0",
+      "1.1.1"
+    ],
+    "startwindowsservice": [
+      "1.0.3",
+      "1.0.4",
+      "1.0.5",
+      "1.1.0",
+      "1.1.1"
+    ],
+    "stopwindowsservice": [
+      "1.0.3",
+      "1.0.4",
+      "1.0.5",
+      "1.1.0",
+      "1.1.1"
+    ]
+  },
+  "warnings": []
+}

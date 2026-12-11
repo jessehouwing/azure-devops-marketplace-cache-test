@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "cse-nyc",
+  "extension": "run-r-script",
+  "sourceTree": "b17a9cdc8f33046e8ecb40f5072e8485148aa747",
+  "tasks": {
+    "402317f3-8cb1-4dd5-bb0d-2bf68ffedfda": [
+      "1.0.0",
+      "1.0.1"
+    ],
+    "cse-nyc.run-r-script.run-r-script-task.402317f3-8cb1-4dd5-bb0d-2bf68ffedfda": [
+      "1.0.0",
+      "1.0.1"
+    ],
+    "cse-nyc.run-r-script.run-r-script-task.runrscript": [
+      "1.0.0",
+      "1.0.1"
+    ],
+    "runrscript": [
+      "1.0.0",
+      "1.0.1"
+    ]
+  },
+  "warnings": []
+}

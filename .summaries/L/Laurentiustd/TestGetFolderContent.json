@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "Laurentiustd",
+  "extension": "TestGetFolderContent",
+  "sourceTree": "d256623befea2f71457c91065123ac3b2a61a49e",
+  "tasks": {
+    "695bf57c-770b-4251-9eaf-a9c3cdb54025": [
+      "1.0.0"
+    ],
+    "getfoldercontent": [
+      "1.0.0"
+    ],
+    "laurentiustd.testgetfoldercontent.getfoldercontent.695bf57c-770b-4251-9eaf-a9c3cdb54025": [
+      "1.0.0"
+    ],
+    "laurentiustd.testgetfoldercontent.getfoldercontent.getfoldercontent": [
+      "1.0.0"
+    ]
+  },
+  "warnings": []
+}

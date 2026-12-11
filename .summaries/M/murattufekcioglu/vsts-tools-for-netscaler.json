@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "murattufekcioglu",
+  "extension": "vsts-tools-for-netscaler",
+  "sourceTree": "c9364c5670ca271cee2c94cdd2933b99771d0899",
+  "tasks": {
+    "dc430740-1c3a-11e6-83ce-6ba349ca8939": [
+      "0.1.67",
+      "0.1.68"
+    ],
+    "murattufekcioglu.vsts-tools-for-netscaler.nstools-change-service-state.dc430740-1c3a-11e6-83ce-6ba349ca8939": [
+      "0.1.67",
+      "0.1.68"
+    ],
+    "murattufekcioglu.vsts-tools-for-netscaler.nstools-change-service-state.netscalerchangeservicestate": [
+      "0.1.67",
+      "0.1.68"
+    ],
+    "netscalerchangeservicestate": [
+      "0.1.67",
+      "0.1.68"
+    ]
+  },
+  "warnings": []
+}

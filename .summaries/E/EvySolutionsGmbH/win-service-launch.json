@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "EvySolutionsGmbH",
+  "extension": "win-service-launch",
+  "sourceTree": "061d60c4610b8add525c1b55b636c016086c33b1",
+  "tasks": {
+    "debf98c1-f645-459a-a64e-d8d00d8fdc7d": [
+      "1.0.0",
+      "1.0.1",
+      "1.0.2",
+      "1.0.3",
+      "1.0.4"
+    ],
+    "evysolutionsgmbh.win-service-launch.custom-win-service-launch.debf98c1-f645-459a-a64e-d8d00d8fdc7d": [
+      "1.0.0",
+      "1.0.1",
+      "1.0.2",
+      "1.0.3",
+      "1.0.4"
+    ],
+    "evysolutionsgmbh.win-service-launch.custom-win-service-launch.winservicelauncher": [
+      "1.0.0",
+      "1.0.1",
+      "1.0.2",
+      "1.0.3",
+      "1.0.4"
+    ],
+    "winservicelauncher": [
+      "1.0.0",
+      "1.0.1",
+      "1.0.2",
+      "1.0.3",
+      "1.0.4"
+    ]
+  },
+  "warnings": []
+}

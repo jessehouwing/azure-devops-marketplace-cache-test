@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "GSoft",
+  "extension": "HelmfileRunner",
+  "sourceTree": "9a1cc614db7587541e3bbcbf38a1a842ab2a9cd8",
+  "tasks": {
+    "be10e55f-92fd-41ad-adb3-c9cf905cc71f": [
+      "1.0.1",
+      "1.0.2",
+      "1.0.3"
+    ],
+    "gsoft.helmfilerunner.helmfilerunner.be10e55f-92fd-41ad-adb3-c9cf905cc71f": [
+      "1.0.1",
+      "1.0.2",
+      "1.0.3"
+    ],
+    "gsoft.helmfilerunner.helmfilerunner.helmfilerunner": [
+      "1.0.1",
+      "1.0.2",
+      "1.0.3"
+    ],
+    "helmfilerunner": [
+      "1.0.1",
+      "1.0.2",
+      "1.0.3"
+    ]
+  },
+  "warnings": []
+}

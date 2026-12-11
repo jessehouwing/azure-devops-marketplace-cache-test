@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "PRASENJITKUMARPAULSTAGING",
+  "extension": "SubnetAPICallExtension",
+  "sourceTree": "299ee045d069f508b32a2af61f1512e78cd1624d",
+  "tasks": {
+    "2d284e24-79dd-4906-b8fb-e60b1fd6be0c": [
+      "1.0.5",
+      "1.1.8"
+    ],
+    "prasenjitkumarpaulstaging.subnetapicallextension.custom-subnetextension.2d284e24-79dd-4906-b8fb-e60b1fd6be0c": [
+      "1.0.5",
+      "1.1.8"
+    ],
+    "prasenjitkumarpaulstaging.subnetapicallextension.custom-subnetextension.subnetapicalltask": [
+      "1.0.5",
+      "1.1.8"
+    ],
+    "subnetapicalltask": [
+      "1.0.5",
+      "1.1.8"
+    ]
+  },
+  "warnings": []
+}

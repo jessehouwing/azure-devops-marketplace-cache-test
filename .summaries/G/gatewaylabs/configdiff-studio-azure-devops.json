@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "gatewaylabs",
+  "extension": "configdiff-studio-azure-devops",
+  "sourceTree": "1a5a32932a2e7633aac43432ec2e7bbcc1690945",
+  "tasks": {
+    "b5f3e6b7-0c6f-4fd7-9c31-f6ec99b4a501": [
+      "0.1.2",
+      "0.1.4",
+      "0.1.5",
+      "0.1.7",
+      "0.1.8"
+    ],
+    "gatewaylabs.configdiff-studio-azure-devops.gatewaylabs-scan-task.b5f3e6b7-0c6f-4fd7-9c31-f6ec99b4a501": [
+      "0.1.2",
+      "0.1.4",
+      "0.1.5",
+      "0.1.7",
+      "0.1.8"
+    ],
+    "gatewaylabs.configdiff-studio-azure-devops.gatewaylabs-scan-task.gatewaylabsscan": [
+      "0.1.2",
+      "0.1.4",
+      "0.1.5",
+      "0.1.7",
+      "0.1.8"
+    ],
+    "gatewaylabsscan": [
+      "0.1.2",
+      "0.1.4",
+      "0.1.5",
+      "0.1.7",
+      "0.1.8"
+    ]
+  },
+  "warnings": []
+}

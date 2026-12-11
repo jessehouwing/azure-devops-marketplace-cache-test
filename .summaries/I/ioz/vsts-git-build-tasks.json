@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "ioz",
+  "extension": "vsts-git-build-tasks",
+  "sourceTree": "18d23f6346210750ce06c307a4e16f15dc45cc5e",
+  "tasks": {
+    "1cee85e7-7b58-4145-bdec-8ee70a1d29fe": [
+      "0.1.0",
+      "1.0.0"
+    ],
+    "ad5ee7de-41ec-42c8-84d0-8359bc39a4f5": [
+      "0.1.0",
+      "1.0.0"
+    ],
+    "enablegitremoteaccess": [
+      "0.1.0",
+      "1.0.0"
+    ],
+    "ioz.vsts-git-build-tasks.enable-git-remote-access.ad5ee7de-41ec-42c8-84d0-8359bc39a4f5": [
+      "0.1.0",
+      "1.0.0"
+    ],
+    "ioz.vsts-git-build-tasks.enable-git-remote-access.enablegitremoteaccess": [
+      "0.1.0",
+      "1.0.0"
+    ],
+    "ioz.vsts-git-build-tasks.restore-git-remote.1cee85e7-7b58-4145-bdec-8ee70a1d29fe": [
+      "0.1.0",
+      "1.0.0"
+    ],
+    "ioz.vsts-git-build-tasks.restore-git-remote.restoregitremote": [
+      "0.1.0",
+      "1.0.0"
+    ],
+    "restoregitremote": [
+      "0.1.0",
+      "1.0.0"
+    ]
+  },
+  "warnings": []
+}

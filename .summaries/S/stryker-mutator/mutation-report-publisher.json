@@ -1,0 +1,98 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "stryker-mutator",
+  "extension": "mutation-report-publisher",
+  "sourceTree": "488876639f09d9efab67156a4518f842c9450491",
+  "tasks": {
+    "2c6a6ed5-01c9-5295-aece-eb07bf07379f": [
+      "0.0.10",
+      "0.0.13",
+      "0.0.14",
+      "0.0.15",
+      "0.1.0",
+      "1.0.0",
+      "1.1.0",
+      "1.2.0",
+      "2.0.0"
+    ],
+    "44d9cfb7-7efd-48e2-b2ae-4750950271be": [
+      "0.0.1",
+      "0.0.2",
+      "0.0.3",
+      "0.0.4",
+      "0.0.5",
+      "0.0.6",
+      "0.0.7",
+      "0.0.8",
+      "0.0.10"
+    ],
+    "publish-mutation-report": [
+      "0.0.1",
+      "0.0.2",
+      "0.0.3",
+      "0.0.4",
+      "0.0.5",
+      "0.0.6",
+      "0.0.7",
+      "0.0.8",
+      "0.0.10"
+    ],
+    "publishmutationreport": [
+      "0.0.10",
+      "0.0.13",
+      "0.0.14",
+      "0.0.15",
+      "0.1.0",
+      "1.0.0",
+      "1.1.0",
+      "1.2.0",
+      "2.0.0"
+    ],
+    "stryker-mutator.mutation-report-publisher.44d9cfb7-7efd-48e2-b2ae-4750950271be.2c6a6ed5-01c9-5295-aece-eb07bf07379f": [
+      "0.0.10",
+      "0.0.13",
+      "0.0.14",
+      "0.0.15",
+      "0.1.0",
+      "1.0.0",
+      "1.1.0",
+      "1.2.0",
+      "2.0.0"
+    ],
+    "stryker-mutator.mutation-report-publisher.44d9cfb7-7efd-48e2-b2ae-4750950271be.publishmutationreport": [
+      "0.0.10",
+      "0.0.13",
+      "0.0.14",
+      "0.0.15",
+      "0.1.0",
+      "1.0.0",
+      "1.1.0",
+      "1.2.0",
+      "2.0.0"
+    ],
+    "stryker-mutator.mutation-report-publisher.publish-mutation-report.44d9cfb7-7efd-48e2-b2ae-4750950271be": [
+      "0.0.1",
+      "0.0.2",
+      "0.0.3",
+      "0.0.4",
+      "0.0.5",
+      "0.0.6",
+      "0.0.7",
+      "0.0.8",
+      "0.0.10"
+    ],
+    "stryker-mutator.mutation-report-publisher.publish-mutation-report.publish-mutation-report": [
+      "0.0.1",
+      "0.0.2",
+      "0.0.3",
+      "0.0.4",
+      "0.0.5",
+      "0.0.6",
+      "0.0.7",
+      "0.0.8",
+      "0.0.10"
+    ]
+  },
+  "warnings": []
+}

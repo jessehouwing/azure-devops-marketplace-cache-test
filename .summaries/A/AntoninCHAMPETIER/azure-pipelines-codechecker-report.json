@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "AntoninCHAMPETIER",
+  "extension": "azure-pipelines-codechecker-report",
+  "sourceTree": "a5f98ba73a6c4eb515a40944fc02fd45bc4270fa",
+  "tasks": {
+    "88d4e67b-f40e-4a18-b781-3821eaaa620d": [
+      "0.1.0"
+    ],
+    "antoninchampetier.azure-pipelines-codechecker-report.publishclangformatreport.e9c2277e-5bd3-41dd-9311-a7fa1c4217b6": [
+      "0.1.0",
+      "0.1.1"
+    ],
+    "antoninchampetier.azure-pipelines-codechecker-report.publishclangformatreport.publishclangformatreport": [
+      "0.1.0",
+      "0.1.1"
+    ],
+    "antoninchampetier.azure-pipelines-codechecker-report.publishcodecheckerreport.88d4e67b-f40e-4a18-b781-3821eaaa620d": [
+      "0.1.0"
+    ],
+    "antoninchampetier.azure-pipelines-codechecker-report.publishcodecheckerreport.publishcodecheckerreport": [
+      "0.1.0"
+    ],
+    "e9c2277e-5bd3-41dd-9311-a7fa1c4217b6": [
+      "0.1.0",
+      "0.1.1"
+    ],
+    "publishclangformatreport": [
+      "0.1.0",
+      "0.1.1"
+    ],
+    "publishcodecheckerreport": [
+      "0.1.0"
+    ]
+  },
+  "warnings": []
+}

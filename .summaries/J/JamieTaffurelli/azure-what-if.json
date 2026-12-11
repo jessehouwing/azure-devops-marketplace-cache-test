@@ -1,0 +1,62 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "JamieTaffurelli",
+  "extension": "azure-what-if",
+  "sourceTree": "e6385d7059c98a420e4a7fb03eeafad63daf1272",
+  "tasks": {
+    "azure-what-if": [
+      "0.0.1",
+      "0.1.0",
+      "0.1.1",
+      "0.2.0",
+      "0.2.1",
+      "0.2.2",
+      "0.2.3",
+      "0.2.4",
+      "0.2.5",
+      "0.2.6",
+      "0.3.0"
+    ],
+    "e659bea1-b0ce-4f75-b063-407da66949f3": [
+      "0.0.1",
+      "0.1.0",
+      "0.1.1",
+      "0.2.0",
+      "0.2.1",
+      "0.2.2",
+      "0.2.3",
+      "0.2.4",
+      "0.2.5",
+      "0.2.6",
+      "0.3.0"
+    ],
+    "jamietaffurelli.azure-what-if.azure-what-if.azure-what-if": [
+      "0.0.1",
+      "0.1.0",
+      "0.1.1",
+      "0.2.0",
+      "0.2.1",
+      "0.2.2",
+      "0.2.3",
+      "0.2.4",
+      "0.2.5",
+      "0.2.6",
+      "0.3.0"
+    ],
+    "jamietaffurelli.azure-what-if.azure-what-if.e659bea1-b0ce-4f75-b063-407da66949f3": [
+      "0.0.1",
+      "0.1.0",
+      "0.1.1",
+      "0.2.0",
+      "0.2.1",
+      "0.2.2",
+      "0.2.3",
+      "0.2.4",
+      "0.2.5",
+      "0.2.6",
+      "0.3.0"
+    ]
+  },
+  "warnings": []
+}

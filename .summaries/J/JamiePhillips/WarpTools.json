@@ -1,0 +1,78 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "JamiePhillips",
+  "extension": "WarpTools",
+  "sourceTree": "c6b4cee087e0c9dbcdfa8f044c07c11b745a3698",
+  "tasks": {
+    "0f091cb5-bc18-48f1-8e09-ac8b1639c139": [
+      "0.8.0",
+      "0.9.0",
+      "0.10.0",
+      "0.11.0",
+      "0.12.0"
+    ],
+    "75ff9275-8dc5-4078-b9d4-19375d45c980": [
+      "0.1.0",
+      "0.5.0",
+      "0.6.0",
+      "0.8.0",
+      "0.9.0",
+      "0.10.0",
+      "0.11.0",
+      "0.12.0"
+    ],
+    "jamiephillips.warptools.warp.0f091cb5-bc18-48f1-8e09-ac8b1639c139": [
+      "0.8.0",
+      "0.9.0",
+      "0.10.0",
+      "0.11.0",
+      "0.12.0"
+    ],
+    "jamiephillips.warptools.warp.warp-packer": [
+      "0.8.0",
+      "0.9.0",
+      "0.10.0",
+      "0.11.0",
+      "0.12.0"
+    ],
+    "jamiephillips.warptools.warptools.75ff9275-8dc5-4078-b9d4-19375d45c980": [
+      "0.1.0",
+      "0.5.0",
+      "0.6.0",
+      "0.8.0",
+      "0.9.0",
+      "0.10.0",
+      "0.11.0",
+      "0.12.0"
+    ],
+    "jamiephillips.warptools.warptools.warppackertool": [
+      "0.1.0",
+      "0.5.0",
+      "0.6.0",
+      "0.8.0",
+      "0.9.0",
+      "0.10.0",
+      "0.11.0",
+      "0.12.0"
+    ],
+    "warp-packer": [
+      "0.8.0",
+      "0.9.0",
+      "0.10.0",
+      "0.11.0",
+      "0.12.0"
+    ],
+    "warppackertool": [
+      "0.1.0",
+      "0.5.0",
+      "0.6.0",
+      "0.8.0",
+      "0.9.0",
+      "0.10.0",
+      "0.11.0",
+      "0.12.0"
+    ]
+  },
+  "warnings": []
+}

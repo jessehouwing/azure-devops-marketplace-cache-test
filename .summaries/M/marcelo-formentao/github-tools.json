@@ -1,0 +1,100 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "marcelo-formentao",
+  "extension": "github-tools",
+  "sourceTree": "e48ddfaa4652beae35b3f37ba9860ab32806eb17",
+  "tasks": {
+    "0e54b1de-2c34-4acd-b93d-0fa1b9730bbe": [
+      "0.1.0",
+      "0.1.1",
+      "0.1.2",
+      "0.1.4",
+      "0.1.5",
+      "0.1.6",
+      "0.1.7",
+      "0.1.46000",
+      "0.1.47000",
+      "0.1.49000",
+      "0.1.51000",
+      "0.2.0",
+      "0.3.0",
+      "0.3.2",
+      "0.3.3",
+      "0.3.4",
+      "0.4.1",
+      "0.5.0",
+      "1.0.0"
+    ],
+    "github-tools": [
+      "0.1.0",
+      "0.1.1",
+      "0.1.2",
+      "0.1.4",
+      "0.1.5",
+      "0.1.6",
+      "0.1.7"
+    ],
+    "githubreleasepublish": [
+      "0.1.46000",
+      "0.1.47000",
+      "0.1.49000",
+      "0.1.51000",
+      "0.2.0",
+      "0.3.0",
+      "0.3.2",
+      "0.3.3",
+      "0.3.4",
+      "0.4.1",
+      "0.5.0",
+      "1.0.0"
+    ],
+    "marcelo-formentao.github-tools.github-release-publish-task.0e54b1de-2c34-4acd-b93d-0fa1b9730bbe": [
+      "0.1.46000",
+      "0.1.47000",
+      "0.1.49000",
+      "0.1.51000",
+      "0.2.0",
+      "0.3.0",
+      "0.3.2",
+      "0.3.3",
+      "0.3.4",
+      "0.4.1",
+      "0.5.0",
+      "1.0.0"
+    ],
+    "marcelo-formentao.github-tools.github-release-publish-task.githubreleasepublish": [
+      "0.1.46000",
+      "0.1.47000",
+      "0.1.49000",
+      "0.1.51000",
+      "0.2.0",
+      "0.3.0",
+      "0.3.2",
+      "0.3.3",
+      "0.3.4",
+      "0.4.1",
+      "0.5.0",
+      "1.0.0"
+    ],
+    "marcelo-formentao.github-tools.github-release-publish.0e54b1de-2c34-4acd-b93d-0fa1b9730bbe": [
+      "0.1.0",
+      "0.1.1",
+      "0.1.2",
+      "0.1.4",
+      "0.1.5",
+      "0.1.6",
+      "0.1.7"
+    ],
+    "marcelo-formentao.github-tools.github-release-publish.github-tools": [
+      "0.1.0",
+      "0.1.1",
+      "0.1.2",
+      "0.1.4",
+      "0.1.5",
+      "0.1.6",
+      "0.1.7"
+    ]
+  },
+  "warnings": []
+}

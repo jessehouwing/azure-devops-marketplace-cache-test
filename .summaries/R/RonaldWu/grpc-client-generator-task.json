@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "RonaldWu",
+  "extension": "grpc-client-generator-task",
+  "sourceTree": "0e8deb56b618200b062df81bb4c90e998d72b132",
+  "tasks": {
+    "c8da9d32-066f-4ac7-a42c-43d5794020bf": [
+      "0.1.0",
+      "1.0.1",
+      "1.0.2",
+      "1.0.3",
+      "1.0.5",
+      "1.0.6",
+      "1.0.7",
+      "1.0.8"
+    ],
+    "grpcclientgeneratortask": [
+      "0.1.0",
+      "1.0.1",
+      "1.0.2",
+      "1.0.3",
+      "1.0.5",
+      "1.0.6",
+      "1.0.7",
+      "1.0.8"
+    ],
+    "ronaldwu.grpc-client-generator-task.grpc-client-generator-task.c8da9d32-066f-4ac7-a42c-43d5794020bf": [
+      "0.1.0",
+      "1.0.1",
+      "1.0.2",
+      "1.0.3",
+      "1.0.5",
+      "1.0.6",
+      "1.0.7",
+      "1.0.8"
+    ],
+    "ronaldwu.grpc-client-generator-task.grpc-client-generator-task.grpcclientgeneratortask": [
+      "0.1.0",
+      "1.0.1",
+      "1.0.2",
+      "1.0.3",
+      "1.0.5",
+      "1.0.6",
+      "1.0.7",
+      "1.0.8"
+    ]
+  },
+  "warnings": []
+}

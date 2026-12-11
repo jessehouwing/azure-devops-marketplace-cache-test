@@ -1,0 +1,82 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "ToddWhitehead",
+  "extension": "acme-build-extension",
+  "sourceTree": "185d9fe8ce09d8632f905c0c31d966b37ca14208",
+  "tasks": {
+    "18266cf5-298a-4d59-9805-006a6b94bdc2": [
+      "1.1.5",
+      "2.1.5"
+    ],
+    "2c7fd6a2-7276-43ca-bb16-3caae1dd4698": [
+      "0.1.1",
+      "0.2.1",
+      "0.3.1"
+    ],
+    "6fcbe666-da04-4041-a3e4-8e3f9065b270": [
+      "0.1.1",
+      "0.2.1",
+      "0.3.2"
+    ],
+    "acme-cross-assemble-task": [
+      "0.1.1",
+      "0.2.1",
+      "0.3.1"
+    ],
+    "acme-tool-install-task": [
+      "1.1.5",
+      "2.1.5"
+    ],
+    "db78abfc-fb64-47b0-b089-e2965d17a4ab": [
+      "1.0.0",
+      "1.1.0"
+    ],
+    "pucrunch-compress-task": [
+      "0.1.1",
+      "0.2.1",
+      "0.3.2"
+    ],
+    "pucrunch-tool-install-task": [
+      "1.0.0",
+      "1.1.0"
+    ],
+    "toddwhitehead.acme-build-extension.acme-install-tool-task.18266cf5-298a-4d59-9805-006a6b94bdc2": [
+      "1.1.5",
+      "2.1.5"
+    ],
+    "toddwhitehead.acme-build-extension.acme-install-tool-task.acme-tool-install-task": [
+      "1.1.5",
+      "2.1.5"
+    ],
+    "toddwhitehead.acme-build-extension.custom-build-release-task.2c7fd6a2-7276-43ca-bb16-3caae1dd4698": [
+      "0.1.1",
+      "0.2.1",
+      "0.3.1"
+    ],
+    "toddwhitehead.acme-build-extension.custom-build-release-task.acme-cross-assemble-task": [
+      "0.1.1",
+      "0.2.1",
+      "0.3.1"
+    ],
+    "toddwhitehead.acme-build-extension.pucrunch-compress-task.6fcbe666-da04-4041-a3e4-8e3f9065b270": [
+      "0.1.1",
+      "0.2.1",
+      "0.3.2"
+    ],
+    "toddwhitehead.acme-build-extension.pucrunch-compress-task.pucrunch-compress-task": [
+      "0.1.1",
+      "0.2.1",
+      "0.3.2"
+    ],
+    "toddwhitehead.acme-build-extension.pucrunch-install-tool-task.db78abfc-fb64-47b0-b089-e2965d17a4ab": [
+      "1.0.0",
+      "1.1.0"
+    ],
+    "toddwhitehead.acme-build-extension.pucrunch-install-tool-task.pucrunch-tool-install-task": [
+      "1.0.0",
+      "1.1.0"
+    ]
+  },
+  "warnings": []
+}

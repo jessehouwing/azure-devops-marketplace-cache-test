@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "Conviso",
+  "extension": "convisoAstTask",
+  "sourceTree": "e11aedaa4f9e69e245b1159d555f52569c91695d",
+  "tasks": {
+    "8319fee2-575e-4e6c-9d5b-442ae52b778f": [
+      "1.0.0",
+      "1.0.1",
+      "1.0.2",
+      "1.0.3",
+      "1.0.4"
+    ],
+    "conviso.convisoasttask.convisoast.8319fee2-575e-4e6c-9d5b-442ae52b778f": [
+      "1.0.0",
+      "1.0.1",
+      "1.0.2",
+      "1.0.3",
+      "1.0.4"
+    ],
+    "conviso.convisoasttask.convisoast.convisoast": [
+      "1.0.0",
+      "1.0.1",
+      "1.0.2",
+      "1.0.3",
+      "1.0.4"
+    ],
+    "convisoast": [
+      "1.0.0",
+      "1.0.1",
+      "1.0.2",
+      "1.0.3",
+      "1.0.4"
+    ]
+  },
+  "warnings": []
+}

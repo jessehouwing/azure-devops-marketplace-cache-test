@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "SmartBearSoftware",
+  "extension": "soapui-pro-for-azure-devops",
+  "sourceTree": "3d84089fc6d794302dbe6cc5172745cf50013bb3",
+  "tasks": {
+    "712dda37-2b62-4e68-950d-e85a85d51fc4": [
+      "1.0.0",
+      "2.0.0",
+      "2.1.0",
+      "2.1.1",
+      "2.1.2",
+      "2.1.5",
+      "2.1.6",
+      "2.1.7",
+      "2.1.8",
+      "2.1.9"
+    ],
+    "smartbearsoftware.soapui-pro-for-azure-devops.soapui-pro-for-azure-devops.712dda37-2b62-4e68-950d-e85a85d51fc4": [
+      "1.0.0",
+      "2.0.0",
+      "2.1.0",
+      "2.1.1",
+      "2.1.2",
+      "2.1.5",
+      "2.1.6",
+      "2.1.7",
+      "2.1.8",
+      "2.1.9"
+    ],
+    "smartbearsoftware.soapui-pro-for-azure-devops.soapui-pro-for-azure-devops.soapuiproforazuredevopstask": [
+      "1.0.0",
+      "2.0.0",
+      "2.1.0",
+      "2.1.1",
+      "2.1.2",
+      "2.1.5",
+      "2.1.6",
+      "2.1.7",
+      "2.1.8",
+      "2.1.9"
+    ],
+    "soapuiproforazuredevopstask": [
+      "1.0.0",
+      "2.0.0",
+      "2.1.0",
+      "2.1.1",
+      "2.1.2",
+      "2.1.5",
+      "2.1.6",
+      "2.1.7",
+      "2.1.8",
+      "2.1.9"
+    ]
+  },
+  "warnings": []
+}

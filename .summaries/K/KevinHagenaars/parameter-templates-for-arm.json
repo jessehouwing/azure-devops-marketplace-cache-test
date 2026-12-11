@@ -1,0 +1,62 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "KevinHagenaars",
+  "extension": "parameter-templates-for-arm",
+  "sourceTree": "f60d94b88522572a78e89df582a74411a3b47f27",
+  "tasks": {
+    "6ea9b0f1-2fb0-4735-bd6e-0f3f58f094ae": [
+      "0.2.6",
+      "0.2.7",
+      "0.2.8",
+      "0.2.9",
+      "0.2.11",
+      "0.2.12",
+      "0.2.13",
+      "1.0.0",
+      "1.0.1",
+      "1.0.2",
+      "1.1.2"
+    ],
+    "injectparamtpl": [
+      "0.2.6",
+      "0.2.7",
+      "0.2.8",
+      "0.2.9",
+      "0.2.11",
+      "0.2.12",
+      "0.2.13",
+      "1.0.0",
+      "1.0.1",
+      "1.0.2",
+      "1.1.2"
+    ],
+    "kevinhagenaars.parameter-templates-for-arm.custom-build-release-task.6ea9b0f1-2fb0-4735-bd6e-0f3f58f094ae": [
+      "0.2.6",
+      "0.2.7",
+      "0.2.8",
+      "0.2.9",
+      "0.2.11",
+      "0.2.12",
+      "0.2.13",
+      "1.0.0",
+      "1.0.1",
+      "1.0.2",
+      "1.1.2"
+    ],
+    "kevinhagenaars.parameter-templates-for-arm.custom-build-release-task.injectparamtpl": [
+      "0.2.6",
+      "0.2.7",
+      "0.2.8",
+      "0.2.9",
+      "0.2.11",
+      "0.2.12",
+      "0.2.13",
+      "1.0.0",
+      "1.0.1",
+      "1.0.2",
+      "1.1.2"
+    ]
+  },
+  "warnings": []
+}

@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "CygnetInfotech2",
+  "extension": "build-release-task12345",
+  "sourceTree": "ab4fd797bffc7c1a580b8a970af18ea6380c6292",
+  "tasks": {
+    "75791037-6539-683a-bfa1-a310d82016b8": [
+      "2.0.0",
+      "2.4.0",
+      "2.5.0",
+      "2.6.0"
+    ],
+    "75791037-6539-683a-bfa1-a310d82016d3": [
+      "2.2.0",
+      "2.3.0",
+      "2.7.2"
+    ],
+    "cygnetinfotech2.build-release-task12345.custom-build-release-task-4twex.75791037-6539-683a-bfa1-a310d82016b8": [
+      "2.0.0",
+      "2.4.0",
+      "2.5.0",
+      "2.6.0"
+    ],
+    "cygnetinfotech2.build-release-task12345.custom-build-release-task-4twex.twextension": [
+      "2.4.0",
+      "2.5.0",
+      "2.6.0"
+    ],
+    "cygnetinfotech2.build-release-task12345.custom-build-release-task-4twex.twextension12345": [
+      "2.0.0"
+    ],
+    "cygnetinfotech2.build-release-task12345.custom-build-release-task.75791037-6539-683a-bfa1-a310d82016d3": [
+      "2.2.0",
+      "2.3.0",
+      "2.7.2"
+    ],
+    "cygnetinfotech2.build-release-task12345.custom-build-release-task.twextension": [
+      "2.2.0",
+      "2.3.0",
+      "2.7.2"
+    ],
+    "twextension": [
+      "2.2.0",
+      "2.3.0",
+      "2.4.0",
+      "2.5.0",
+      "2.6.0",
+      "2.7.2"
+    ],
+    "twextension12345": [
+      "2.0.0"
+    ]
+  },
+  "warnings": []
+}

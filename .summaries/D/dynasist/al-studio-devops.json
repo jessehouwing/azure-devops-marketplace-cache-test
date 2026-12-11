@@ -1,0 +1,158 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "dynasist",
+  "extension": "al-studio-devops",
+  "sourceTree": "68372a440f5681dd660ebb7426664d16f053c7f5",
+  "tasks": {
+    "08210a50-6dfe-42f9-84cb-09d40306178e": [
+      "0.1.0",
+      "1.0.0",
+      "1.0.1"
+    ],
+    "33d6fc58-836c-4734-a288-87b37a4df298": [
+      "0.1.0",
+      "1.0.0",
+      "1.0.1",
+      "1.0.2",
+      "1.0.3",
+      "1.0.4",
+      "1.0.5"
+    ],
+    "871897e6-5941-40f1-ac2a-da4c0507ef72": [
+      "0.1.0",
+      "0.1.1",
+      "0.1.2",
+      "1.0.0",
+      "1.0.1",
+      "1.0.2"
+    ],
+    "a6f5be2d-4cbe-4336-a133-e3e5be58e5c9": [
+      "0.1.0"
+    ],
+    "alstudiodocs": [
+      "1.0.0",
+      "1.0.1"
+    ],
+    "alstudiosetup": [
+      "1.0.0",
+      "1.0.1"
+    ],
+    "alstudiotransferfields": [
+      "1.0.0",
+      "1.0.1",
+      "1.0.2",
+      "1.0.3",
+      "1.0.4",
+      "1.0.5"
+    ],
+    "alstudiotranslate": [
+      "1.0.0",
+      "1.0.1",
+      "1.0.2"
+    ],
+    "d640630c-763d-4f48-88c8-78cdef2b80fd": [
+      "0.1.0"
+    ],
+    "docs": [
+      "0.1.0"
+    ],
+    "dynasist.al-studio-devops.al-studio-docs-task.08210a50-6dfe-42f9-84cb-09d40306178e": [
+      "0.1.0",
+      "1.0.0",
+      "1.0.1"
+    ],
+    "dynasist.al-studio-devops.al-studio-docs-task.alstudiodocs": [
+      "1.0.0",
+      "1.0.1"
+    ],
+    "dynasist.al-studio-devops.al-studio-docs-task.docs": [
+      "0.1.0"
+    ],
+    "dynasist.al-studio-devops.al-studio-setup-task.a6f5be2d-4cbe-4336-a133-e3e5be58e5c9": [
+      "0.1.0"
+    ],
+    "dynasist.al-studio-devops.al-studio-setup-task.alstudiosetup": [
+      "1.0.0",
+      "1.0.1"
+    ],
+    "dynasist.al-studio-devops.al-studio-setup-task.d640630c-763d-4f48-88c8-78cdef2b80fd": [
+      "0.1.0"
+    ],
+    "dynasist.al-studio-devops.al-studio-setup-task.f0c32ed1-0e48-4210-b654-f5470df0d7fa": [
+      "0.1.0",
+      "1.0.0",
+      "1.0.1"
+    ],
+    "dynasist.al-studio-devops.al-studio-setup-task.setup": [
+      "0.1.0"
+    ],
+    "dynasist.al-studio-devops.al-studio-setup-task.translationhelper": [
+      "0.1.0"
+    ],
+    "dynasist.al-studio-devops.al-studio-transferfields-task.33d6fc58-836c-4734-a288-87b37a4df298": [
+      "0.1.0",
+      "1.0.0",
+      "1.0.1",
+      "1.0.2",
+      "1.0.3",
+      "1.0.4",
+      "1.0.5"
+    ],
+    "dynasist.al-studio-devops.al-studio-transferfields-task.alstudiotransferfields": [
+      "1.0.0",
+      "1.0.1",
+      "1.0.2",
+      "1.0.3",
+      "1.0.4",
+      "1.0.5"
+    ],
+    "dynasist.al-studio-devops.al-studio-transferfields-task.transferfields": [
+      "0.1.0"
+    ],
+    "dynasist.al-studio-devops.al-studio-translation-task.871897e6-5941-40f1-ac2a-da4c0507ef72": [
+      "0.1.0",
+      "0.1.1",
+      "0.1.2",
+      "1.0.0",
+      "1.0.1",
+      "1.0.2"
+    ],
+    "dynasist.al-studio-devops.al-studio-translation-task.alstudiotranslate": [
+      "1.0.0",
+      "1.0.1",
+      "1.0.2"
+    ],
+    "dynasist.al-studio-devops.al-studio-translation-task.d640630c-763d-4f48-88c8-78cdef2b80fd": [
+      "0.1.0"
+    ],
+    "dynasist.al-studio-devops.al-studio-translation-task.translate": [
+      "0.1.0",
+      "0.1.1",
+      "0.1.2"
+    ],
+    "dynasist.al-studio-devops.al-studio-translation-task.translationhelper": [
+      "0.1.0"
+    ],
+    "f0c32ed1-0e48-4210-b654-f5470df0d7fa": [
+      "0.1.0",
+      "1.0.0",
+      "1.0.1"
+    ],
+    "setup": [
+      "0.1.0"
+    ],
+    "transferfields": [
+      "0.1.0"
+    ],
+    "translate": [
+      "0.1.0",
+      "0.1.1",
+      "0.1.2"
+    ],
+    "translationhelper": [
+      "0.1.0"
+    ]
+  },
+  "warnings": []
+}

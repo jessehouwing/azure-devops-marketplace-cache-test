@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "spirit21",
+  "extension": "AwsBeanstalkReleaseExtension",
+  "sourceTree": "c8d390f192b3ef6b7f5c86edaa00cc1a61e5fdf1",
+  "tasks": {
+    "506e537c-a122-40ae-928d-13e78628f6ff": [
+      "1.0.0"
+    ],
+    "awsbeanstalkrelease": [
+      "1.0.0"
+    ],
+    "spirit21.awsbeanstalkreleaseextension.custom-build-task.506e537c-a122-40ae-928d-13e78628f6ff": [
+      "1.0.0"
+    ],
+    "spirit21.awsbeanstalkreleaseextension.custom-build-task.awsbeanstalkrelease": [
+      "1.0.0"
+    ]
+  },
+  "warnings": []
+}

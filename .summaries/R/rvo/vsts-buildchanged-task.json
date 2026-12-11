@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "rvo",
+  "extension": "vsts-buildchanged-task",
+  "sourceTree": "f3fb3e0163be15946fd4f18969af2985a711d1d6",
+  "tasks": {
+    "e4e2625a-f2ba-4f03-a0d4-985103b3c746": [
+      "1.0.1",
+      "1.0.2",
+      "1.0.3"
+    ],
+    "rvo-vsts-buildchanged-task": [
+      "1.0.1",
+      "1.0.2",
+      "1.0.3"
+    ],
+    "rvo.vsts-buildchanged-task.vsts-buildchanged-task.e4e2625a-f2ba-4f03-a0d4-985103b3c746": [
+      "1.0.1",
+      "1.0.2",
+      "1.0.3"
+    ],
+    "rvo.vsts-buildchanged-task.vsts-buildchanged-task.rvo-vsts-buildchanged-task": [
+      "1.0.1",
+      "1.0.2",
+      "1.0.3"
+    ]
+  },
+  "warnings": []
+}

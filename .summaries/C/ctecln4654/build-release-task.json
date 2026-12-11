@@ -1,0 +1,34 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "ctecln4654",
+  "extension": "build-release-task",
+  "sourceTree": "ecf553bb1d85cb641bfa0f6a65649b1f176c07dc",
+  "tasks": {
+    "39557776-6628-4049-ae0b-35f6e48e57dc": [
+      "2.13.0",
+      "3.13.0",
+      "4.13.0",
+      "5.13.0"
+    ],
+    "azurepoc": [
+      "2.13.0",
+      "3.13.0",
+      "4.13.0",
+      "5.13.0"
+    ],
+    "ctecln4654.build-release-task.custom-build-release-task.39557776-6628-4049-ae0b-35f6e48e57dc": [
+      "2.13.0",
+      "3.13.0",
+      "4.13.0",
+      "5.13.0"
+    ],
+    "ctecln4654.build-release-task.custom-build-release-task.azurepoc": [
+      "2.13.0",
+      "3.13.0",
+      "4.13.0",
+      "5.13.0"
+    ]
+  },
+  "warnings": []
+}

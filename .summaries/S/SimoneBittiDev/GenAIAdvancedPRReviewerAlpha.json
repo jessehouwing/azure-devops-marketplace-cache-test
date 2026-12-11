@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "SimoneBittiDev",
+  "extension": "GenAIAdvancedPRReviewerAlpha",
+  "sourceTree": "58fbdba62bf1ce55f4ee4eeb054f1940a4ec39c6",
+  "tasks": {
+    "d425d091-96ae-4b9e-8336-9aae93e07bfb": [
+      "2.74.0",
+      "3.0.2",
+      "3.0.3",
+      "3.0.4",
+      "3.0.5",
+      "3.0.6",
+      "3.0.7"
+    ],
+    "genaiadvancedprreviewer": [
+      "2.74.0",
+      "3.0.2",
+      "3.0.3",
+      "3.0.4",
+      "3.0.5",
+      "3.0.6",
+      "3.0.7"
+    ],
+    "simonebittidev.genaiadvancedprrevieweralpha.genaiadvancedprreviewer.d425d091-96ae-4b9e-8336-9aae93e07bfb": [
+      "2.74.0",
+      "3.0.2",
+      "3.0.3",
+      "3.0.4",
+      "3.0.5",
+      "3.0.6",
+      "3.0.7"
+    ],
+    "simonebittidev.genaiadvancedprrevieweralpha.genaiadvancedprreviewer.genaiadvancedprreviewer": [
+      "2.74.0",
+      "3.0.2",
+      "3.0.3",
+      "3.0.4",
+      "3.0.5",
+      "3.0.6",
+      "3.0.7"
+    ]
+  },
+  "warnings": []
+}

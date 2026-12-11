@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "pablotoledo",
+  "extension": "bitbucket-commit-status",
+  "sourceTree": "832deb454324c4defe22f5648b3a99ba1a2ac48c",
+  "tasks": {
+    "8f70bff0-34b9-11ec-8d3d-0242ac130003": [
+      "0.1.0"
+    ],
+    "bitbucketupdatecommitbuildstatus": [
+      "0.1.0"
+    ],
+    "pablotoledo.bitbucket-commit-status.bitbucket-commit-status-task.8f70bff0-34b9-11ec-8d3d-0242ac130003": [
+      "0.1.0"
+    ],
+    "pablotoledo.bitbucket-commit-status.bitbucket-commit-status-task.bitbucketupdatecommitbuildstatus": [
+      "0.1.0"
+    ]
+  },
+  "warnings": []
+}

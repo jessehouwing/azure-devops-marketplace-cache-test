@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "MushtaqMA",
+  "extension": "mac-connector-ios",
+  "sourceTree": "dd9a5e8a6ef0a4908fd99adeb8e6e26ea274f514",
+  "tasks": {
+    "65adbc41-6bcc-4552-a8d0-f327ed4f56be": [
+      "0.1.0",
+      "0.1.1"
+    ],
+    "macconnectorios": [
+      "0.1.0",
+      "0.1.1"
+    ],
+    "mushtaqma.mac-connector-ios.mac-connector-ios-task.65adbc41-6bcc-4552-a8d0-f327ed4f56be": [
+      "0.1.0",
+      "0.1.1"
+    ],
+    "mushtaqma.mac-connector-ios.mac-connector-ios-task.macconnectorios": [
+      "0.1.0",
+      "0.1.1"
+    ]
+  },
+  "warnings": []
+}

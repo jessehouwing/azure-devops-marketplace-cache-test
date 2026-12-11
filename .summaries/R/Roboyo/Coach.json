@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "Roboyo",
+  "extension": "Coach",
+  "sourceTree": "bcc1950316e60db4e674adcf434c43b84c3ad3bd",
+  "tasks": {
+    "4b2b856e-19b4-4fcc-b450-4660dd2d0272": [
+      "2.1.69",
+      "2.1.70",
+      "2.1.71",
+      "2.1.72",
+      "2.1.73",
+      "2.1.74"
+    ],
+    "coach": [
+      "2.1.69",
+      "2.1.70",
+      "2.1.71",
+      "2.1.72",
+      "2.1.73",
+      "2.1.74"
+    ],
+    "roboyo.coach.coach.4b2b856e-19b4-4fcc-b450-4660dd2d0272": [
+      "2.1.69",
+      "2.1.70",
+      "2.1.71",
+      "2.1.72",
+      "2.1.73",
+      "2.1.74"
+    ],
+    "roboyo.coach.coach.coach": [
+      "2.1.69",
+      "2.1.70",
+      "2.1.71",
+      "2.1.72",
+      "2.1.73",
+      "2.1.74"
+    ]
+  },
+  "warnings": []
+}

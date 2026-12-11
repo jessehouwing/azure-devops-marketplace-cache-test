@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "Sofy-ai",
+  "extension": "sofy-ai",
+  "sourceTree": "203ec0e3ebdffbc583872562865234e7ba5fa22b",
+  "tasks": {
+    "8a577db2-cddb-4402-a4c7-4ed85d01a495": [
+      "1.0.0"
+    ],
+    "runtestonsofy": [
+      "1.0.0"
+    ],
+    "sofy-ai.sofy-ai.custom-build-release-task.8a577db2-cddb-4402-a4c7-4ed85d01a495": [
+      "1.0.0"
+    ],
+    "sofy-ai.sofy-ai.custom-build-release-task.runtestonsofy": [
+      "1.0.0"
+    ]
+  },
+  "warnings": []
+}

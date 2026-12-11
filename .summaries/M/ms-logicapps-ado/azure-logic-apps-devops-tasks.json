@@ -1,0 +1,122 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "ms-logicapps-ado",
+  "extension": "azure-logic-apps-devops-tasks",
+  "sourceTree": "a6ddec8c24b8b8a657b47a6097383323e37b3d6f",
+  "tasks": {
+    "2a3b5a62-9c4e-4d8b-b2a8-efb1d71c0e3a": [
+      "0.0.1",
+      "0.0.2"
+    ],
+    "30b2526b-63f7-4967-82aa-cb7a436d8141": [
+      "0.0.1",
+      "0.0.2",
+      "1.0.0"
+    ],
+    "33116e98-b506-4046-981f-78aa4af9fc42": [
+      "0.0.1",
+      "0.0.2",
+      "1.0.0"
+    ],
+    "3e1fe848-9b85-4cef-8350-da92f138f000": [
+      "0.0.1"
+    ],
+    "50a53680-989d-4843-9bbd-2d27fea37f3f": [
+      "0.0.1"
+    ],
+    "9337a7a6-26c0-434e-8d22-9084942f6a74": [
+      "0.0.1"
+    ],
+    "azurelogicappshybridbuild": [
+      "0.0.1"
+    ],
+    "azurelogicappshybridconnectionsdeployment": [
+      "0.0.1"
+    ],
+    "azurelogicappshybridrelease": [
+      "0.0.1"
+    ],
+    "azurelogicappsstandardbuild": [
+      "0.0.1",
+      "0.0.2",
+      "1.0.0"
+    ],
+    "azurelogicappsstandardbusinessprocessartifactsbuild": [
+      "0.0.1",
+      "0.0.2"
+    ],
+    "azurelogicappsstandardconnectionsdeployment": [
+      "0.0.1",
+      "0.0.2",
+      "1.0.0"
+    ],
+    "azurelogicappsstandardrelease": [
+      "0.0.1",
+      "0.0.2",
+      "1.0.0"
+    ],
+    "eeb44f90-ff90-40d4-b79c-8dc7d0043e89": [
+      "0.0.1",
+      "0.0.2",
+      "1.0.0"
+    ],
+    "ms-logicapps-ado.azure-logic-apps-devops-tasks.logic-apps-build-task.30b2526b-63f7-4967-82aa-cb7a436d8141": [
+      "0.0.1",
+      "0.0.2",
+      "1.0.0"
+    ],
+    "ms-logicapps-ado.azure-logic-apps-devops-tasks.logic-apps-build-task.azurelogicappsstandardbuild": [
+      "0.0.1",
+      "0.0.2",
+      "1.0.0"
+    ],
+    "ms-logicapps-ado.azure-logic-apps-devops-tasks.logic-apps-business-process-artifacts-build-task.2a3b5a62-9c4e-4d8b-b2a8-efb1d71c0e3a": [
+      "0.0.1",
+      "0.0.2"
+    ],
+    "ms-logicapps-ado.azure-logic-apps-devops-tasks.logic-apps-business-process-artifacts-build-task.azurelogicappsstandardbusinessprocessartifactsbuild": [
+      "0.0.1",
+      "0.0.2"
+    ],
+    "ms-logicapps-ado.azure-logic-apps-devops-tasks.logic-apps-connections-task.33116e98-b506-4046-981f-78aa4af9fc42": [
+      "0.0.1",
+      "0.0.2",
+      "1.0.0"
+    ],
+    "ms-logicapps-ado.azure-logic-apps-devops-tasks.logic-apps-connections-task.azurelogicappsstandardconnectionsdeployment": [
+      "0.0.1",
+      "0.0.2",
+      "1.0.0"
+    ],
+    "ms-logicapps-ado.azure-logic-apps-devops-tasks.logic-apps-hybrid-build-task.3e1fe848-9b85-4cef-8350-da92f138f000": [
+      "0.0.1"
+    ],
+    "ms-logicapps-ado.azure-logic-apps-devops-tasks.logic-apps-hybrid-build-task.azurelogicappshybridbuild": [
+      "0.0.1"
+    ],
+    "ms-logicapps-ado.azure-logic-apps-devops-tasks.logic-apps-hybrid-connections-deployment-task.9337a7a6-26c0-434e-8d22-9084942f6a74": [
+      "0.0.1"
+    ],
+    "ms-logicapps-ado.azure-logic-apps-devops-tasks.logic-apps-hybrid-connections-deployment-task.azurelogicappshybridconnectionsdeployment": [
+      "0.0.1"
+    ],
+    "ms-logicapps-ado.azure-logic-apps-devops-tasks.logic-apps-hybrid-release-task.50a53680-989d-4843-9bbd-2d27fea37f3f": [
+      "0.0.1"
+    ],
+    "ms-logicapps-ado.azure-logic-apps-devops-tasks.logic-apps-hybrid-release-task.azurelogicappshybridrelease": [
+      "0.0.1"
+    ],
+    "ms-logicapps-ado.azure-logic-apps-devops-tasks.logic-apps-release-task.azurelogicappsstandardrelease": [
+      "0.0.1",
+      "0.0.2",
+      "1.0.0"
+    ],
+    "ms-logicapps-ado.azure-logic-apps-devops-tasks.logic-apps-release-task.eeb44f90-ff90-40d4-b79c-8dc7d0043e89": [
+      "0.0.1",
+      "0.0.2",
+      "1.0.0"
+    ]
+  },
+  "warnings": []
+}

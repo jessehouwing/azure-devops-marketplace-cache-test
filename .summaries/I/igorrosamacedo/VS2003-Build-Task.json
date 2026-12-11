@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "igorrosamacedo",
+  "extension": "VS2003-Build-Task",
+  "sourceTree": "f361d24c984034b9c0c3756b93ef47b8957f72f2",
+  "tasks": {
+    "97d66551-c039-4f16-bd68-3693c192abcb": [
+      "0.1.0"
+    ],
+    "igorrosamacedo.vs2003-build-task.buildvs2003.97d66551-c039-4f16-bd68-3693c192abcb": [
+      "0.1.0"
+    ],
+    "igorrosamacedo.vs2003-build-task.buildvs2003.visual studio .net 2003 build task": [
+      "0.1.0"
+    ],
+    "visual studio .net 2003 build task": [
+      "0.1.0"
+    ]
+  },
+  "warnings": []
+}

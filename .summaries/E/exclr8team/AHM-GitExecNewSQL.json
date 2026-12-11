@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "exclr8team",
+  "extension": "AHM-GitExecNewSQL",
+  "sourceTree": "35d6fa83096551d16c1141f46431bab0b94d6f7e",
+  "tasks": {
+    "486deda6-0cae-4d20-918b-94d6cdfab789": [
+      "1.0.0",
+      "1.0.12",
+      "1.2.12",
+      "1.2.17",
+      "1.2.24",
+      "1.2.38",
+      "1.2.39",
+      "1.2.40",
+      "1.2.41"
+    ],
+    "exclr8team.ahm-gitexecnewsql.gitexecnewsql.486deda6-0cae-4d20-918b-94d6cdfab789": [
+      "1.0.0",
+      "1.0.12",
+      "1.2.12",
+      "1.2.17",
+      "1.2.24",
+      "1.2.38",
+      "1.2.39",
+      "1.2.40",
+      "1.2.41"
+    ],
+    "exclr8team.ahm-gitexecnewsql.gitexecnewsql.gitexecnewsql": [
+      "1.0.0",
+      "1.0.12",
+      "1.2.12",
+      "1.2.17",
+      "1.2.24",
+      "1.2.38",
+      "1.2.39",
+      "1.2.40",
+      "1.2.41"
+    ],
+    "gitexecnewsql": [
+      "1.0.0",
+      "1.0.12",
+      "1.2.12",
+      "1.2.17",
+      "1.2.24",
+      "1.2.38",
+      "1.2.39",
+      "1.2.40",
+      "1.2.41"
+    ]
+  },
+  "warnings": []
+}

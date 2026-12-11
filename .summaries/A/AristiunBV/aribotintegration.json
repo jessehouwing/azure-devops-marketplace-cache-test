@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "AristiunBV",
+  "extension": "aribotintegration",
+  "sourceTree": "b16e3f6fbc19bb8019c613ba742a2f3c1e78f159",
+  "tasks": {
+    "584c673a-b902-4298-a746-0e68b1b7da64": [
+      "1.0.1",
+      "1.0.2",
+      "1.0.3"
+    ],
+    "6453de86-3048-41a2-a9b8-d14812f5d2a5": [
+      "1.0.4",
+      "1.0.5",
+      "1.0.6",
+      "1.1.0",
+      "1.1.2"
+    ],
+    "aribotintegration": [
+      "1.0.4",
+      "1.0.5",
+      "1.0.6",
+      "1.1.0",
+      "1.1.2"
+    ],
+    "aribottest": [
+      "1.0.1",
+      "1.0.2",
+      "1.0.3"
+    ],
+    "aristiunbv.aribotintegration.aribotintegrationtask.584c673a-b902-4298-a746-0e68b1b7da64": [
+      "1.0.1",
+      "1.0.2",
+      "1.0.3"
+    ],
+    "aristiunbv.aribotintegration.aribotintegrationtask.6453de86-3048-41a2-a9b8-d14812f5d2a5": [
+      "1.0.4",
+      "1.0.5",
+      "1.0.6",
+      "1.1.0",
+      "1.1.2"
+    ],
+    "aristiunbv.aribotintegration.aribotintegrationtask.aribotintegration": [
+      "1.0.4",
+      "1.0.5",
+      "1.0.6",
+      "1.1.0",
+      "1.1.2"
+    ],
+    "aristiunbv.aribotintegration.aribotintegrationtask.aribottest": [
+      "1.0.1",
+      "1.0.2",
+      "1.0.3"
+    ]
+  },
+  "warnings": []
+}

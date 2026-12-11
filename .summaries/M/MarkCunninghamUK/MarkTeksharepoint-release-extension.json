@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "MarkCunninghamUK",
+  "extension": "MarkTeksharepoint-release-extension",
+  "sourceTree": "eec21ffa11660308370769e8142bc57d51c86e1e",
+  "tasks": {
+    "2424e079-a68f-4730-a6fc-04d999566394": [
+      "1.0.1",
+      "1.0.2",
+      "1.0.3"
+    ],
+    "markcunninghamuk.markteksharepoint-release-extension.releasesharepointcustomisations-task.2424e079-a68f-4730-a6fc-04d999566394": [
+      "1.0.1",
+      "1.0.2",
+      "1.0.3"
+    ],
+    "markcunninghamuk.markteksharepoint-release-extension.releasesharepointcustomisations-task.releasesharepointcustomisations": [
+      "1.0.1",
+      "1.0.2",
+      "1.0.3"
+    ],
+    "releasesharepointcustomisations": [
+      "1.0.1",
+      "1.0.2",
+      "1.0.3"
+    ]
+  },
+  "warnings": []
+}

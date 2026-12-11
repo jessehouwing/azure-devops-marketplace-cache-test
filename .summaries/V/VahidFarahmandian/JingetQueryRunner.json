@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "VahidFarahmandian",
+  "extension": "JingetQueryRunner",
+  "sourceTree": "9c40b25fa228ff543ca9e8e971ee9d30054f09ef",
+  "tasks": {
+    "c99695f1-d1b8-46f2-95ec-3f8e1f3b7d03": [
+      "1.0.0",
+      "1.0.1"
+    ],
+    "jingetqueryrunner": [
+      "1.0.0",
+      "1.0.1"
+    ],
+    "vahidfarahmandian.jingetqueryrunner.jingetqueryrunner.c99695f1-d1b8-46f2-95ec-3f8e1f3b7d03": [
+      "1.0.0",
+      "1.0.1"
+    ],
+    "vahidfarahmandian.jingetqueryrunner.jingetqueryrunner.jingetqueryrunner": [
+      "1.0.0",
+      "1.0.1"
+    ]
+  },
+  "warnings": []
+}

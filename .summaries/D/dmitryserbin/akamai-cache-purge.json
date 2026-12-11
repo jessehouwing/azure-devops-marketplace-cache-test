@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "dmitryserbin",
+  "extension": "akamai-cache-purge",
+  "sourceTree": "cda3f0615f0081eeb8f6827c8de757ccd99eec5e",
+  "tasks": {
+    "akamaicachepurge": [
+      "1.0.1083",
+      "1.0.1084",
+      "1.0.1629",
+      "1.0.1659",
+      "1.0.1666"
+    ],
+    "d65d1fab-63ad-41fa-9050-9d161eadb1bd": [
+      "1.0.1083",
+      "1.0.1084",
+      "1.0.1629",
+      "1.0.1659",
+      "1.0.1666"
+    ],
+    "dmitryserbin.akamai-cache-purge.akamai-cache-purge.akamaicachepurge": [
+      "1.0.1083",
+      "1.0.1084",
+      "1.0.1629",
+      "1.0.1659",
+      "1.0.1666"
+    ],
+    "dmitryserbin.akamai-cache-purge.akamai-cache-purge.d65d1fab-63ad-41fa-9050-9d161eadb1bd": [
+      "1.0.1083",
+      "1.0.1084",
+      "1.0.1629",
+      "1.0.1659",
+      "1.0.1666"
+    ]
+  },
+  "warnings": []
+}

@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "SanthoshKumar",
+  "extension": "fortify-report-extension",
+  "sourceTree": "e4f2d69013d2dc59f1fe1d1af1fd174845accdf1",
+  "tasks": {
+    "53ab706a-68b4-4acc-b807-eaffedfab2b0": [
+      "1.0.0",
+      "1.1.0",
+      "2.0.0",
+      "13.0.0",
+      "16.0.0",
+      "17.0.0",
+      "17.1.0",
+      "17.2.0",
+      "17.3.0"
+    ],
+    "fortifyreport": [
+      "1.0.0",
+      "1.1.0",
+      "2.0.0",
+      "13.0.0",
+      "16.0.0",
+      "17.0.0",
+      "17.1.0",
+      "17.2.0",
+      "17.3.0"
+    ],
+    "santhoshkumar.fortify-report-extension.fortifyreport.53ab706a-68b4-4acc-b807-eaffedfab2b0": [
+      "1.0.0",
+      "1.1.0",
+      "2.0.0",
+      "13.0.0",
+      "16.0.0",
+      "17.0.0",
+      "17.1.0",
+      "17.2.0",
+      "17.3.0"
+    ],
+    "santhoshkumar.fortify-report-extension.fortifyreport.fortifyreport": [
+      "1.0.0",
+      "1.1.0",
+      "2.0.0",
+      "13.0.0",
+      "16.0.0",
+      "17.0.0",
+      "17.1.0",
+      "17.2.0",
+      "17.3.0"
+    ]
+  },
+  "warnings": []
+}

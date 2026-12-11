@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "VineetTripathi",
+  "extension": "CTEC-build-release-task",
+  "sourceTree": "e2c25fa8a447c844d8fe0d3d912f8f267940f2ef",
+  "tasks": {
+    "c874ebd9-41be-4f8c-964f-2c911ec032dc": [
+      "285.13.0",
+      "286.13.0"
+    ],
+    "ctecbuildandrelease": [
+      "285.13.0",
+      "286.13.0"
+    ],
+    "vineettripathi.ctec-build-release-task.custom-build-release-task.c874ebd9-41be-4f8c-964f-2c911ec032dc": [
+      "285.13.0",
+      "286.13.0"
+    ],
+    "vineettripathi.ctec-build-release-task.custom-build-release-task.ctecbuildandrelease": [
+      "285.13.0",
+      "286.13.0"
+    ]
+  },
+  "warnings": []
+}

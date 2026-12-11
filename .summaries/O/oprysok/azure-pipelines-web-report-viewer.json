@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "oprysok",
+  "extension": "azure-pipelines-web-report-viewer",
+  "sourceTree": "ac6dc96bf80cd19ad3367dea0ef48f8d00b106ad",
+  "tasks": {
+    "c8dda2c7-518c-453d-a296-89daf80c1f86": [
+      "1.0.0"
+    ],
+    "oprysok.azure-pipelines-web-report-viewer.setup-web-report-task.c8dda2c7-518c-453d-a296-89daf80c1f86": [
+      "1.0.0"
+    ],
+    "oprysok.azure-pipelines-web-report-viewer.setup-web-report-task.setupwebreporttask": [
+      "1.0.0"
+    ],
+    "setupwebreporttask": [
+      "1.0.0"
+    ]
+  },
+  "warnings": []
+}

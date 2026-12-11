@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "Oversecured",
+  "extension": "oversecured-azure-extension",
+  "sourceTree": "62717a9fe3b3fa885e29bf16e323b4d594d6d962",
+  "tasks": {
+    "2019b673-36a6-4e7c-b6bb-27c6542ad7df": [
+      "0.0.0",
+      "1.0.5",
+      "1.0.6",
+      "1.0.7",
+      "1.0.9",
+      "1.0.10"
+    ],
+    "f7269650-11b7-49b9-8b4a-ba62504a0d1f": [
+      "0.0.0"
+    ],
+    "oversecured": [
+      "0.0.0"
+    ],
+    "oversecured-azure-extension": [
+      "0.0.0",
+      "1.0.5",
+      "1.0.6",
+      "1.0.7",
+      "1.0.9",
+      "1.0.10"
+    ],
+    "oversecured.oversecured-azure-extension.oversecured-azure-extension-task.2019b673-36a6-4e7c-b6bb-27c6542ad7df": [
+      "0.0.0",
+      "1.0.5",
+      "1.0.6",
+      "1.0.7",
+      "1.0.9",
+      "1.0.10"
+    ],
+    "oversecured.oversecured-azure-extension.oversecured-azure-extension-task.oversecured-azure-extension": [
+      "0.0.0",
+      "1.0.5",
+      "1.0.6",
+      "1.0.7",
+      "1.0.9",
+      "1.0.10"
+    ],
+    "oversecured.oversecured-azure-extension.oversecured-azure-extension.f7269650-11b7-49b9-8b4a-ba62504a0d1f": [
+      "0.0.0"
+    ],
+    "oversecured.oversecured-azure-extension.oversecured-azure-extension.oversecured": [
+      "0.0.0"
+    ],
+    "oversecured.oversecured-azure-extension.oversecured-azure-extension.oversecured-azure-extension": [
+      "0.0.0"
+    ]
+  },
+  "warnings": []
+}

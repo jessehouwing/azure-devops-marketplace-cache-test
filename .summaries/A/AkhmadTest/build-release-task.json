@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "AkhmadTest",
+  "extension": "build-release-task",
+  "sourceTree": "85d570c517a4fd0e4bc0641d2dce73234d7a3fc8",
+  "tasks": {
+    "660c8445-8671-4fb0-9c77-2ea7d3a3072f": [
+      "1.0.0"
+    ],
+    "akhmadtest.build-release-task.custom-build-release-task.660c8445-8671-4fb0-9c77-2ea7d3a3072f": [
+      "1.0.0"
+    ],
+    "akhmadtest.build-release-task.custom-build-release-task.buildandreleasetask": [
+      "1.0.0"
+    ],
+    "buildandreleasetask": [
+      "1.0.0"
+    ]
+  },
+  "warnings": []
+}

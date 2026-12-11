@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "Southworks-Pipelines-Test",
+  "extension": "bf-cli-task-qna-temp",
+  "sourceTree": "56888398fbe5ebfbe1a8a0d7d0b885f03bb837e2",
+  "tasks": {
+    "bf-cli-task-qna-temp": [
+      "4.8.0"
+    ],
+    "d7524c59-0349-47e0-be09-7a44181baaf8": [
+      "4.8.0"
+    ],
+    "ffb99aab-07cd-4fc7-8c29-257ade31dbd3": [
+      "4.8.0"
+    ],
+    "southworks-pipelines-test.bf-cli-task-qna-temp.custom-bf-cli-task-temp.bf-cli-task-qna-temp": [
+      "4.8.0"
+    ],
+    "southworks-pipelines-test.bf-cli-task-qna-temp.custom-bf-cli-task-temp.ffb99aab-07cd-4fc7-8c29-257ade31dbd3": [
+      "4.8.0"
+    ],
+    "southworks-pipelines-test.bf-cli-task-qna-temp.custom-bf-cli-task.bf-cli-task-qna-temp": [
+      "4.8.0"
+    ],
+    "southworks-pipelines-test.bf-cli-task-qna-temp.custom-bf-cli-task.d7524c59-0349-47e0-be09-7a44181baaf8": [
+      "4.8.0"
+    ]
+  },
+  "warnings": []
+}

@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "bnicoll-oak9",
+  "extension": "bnicoll-oak9",
+  "sourceTree": "f7073d8ff067df750ce019b6a72d7a33e7171c12",
+  "tasks": {
+    "bnicoll oak9 analysis task": [
+      "2.0.125",
+      "2.0.128",
+      "2.0.129",
+      "2.0.131",
+      "2.0.132",
+      "2.0.133"
+    ],
+    "bnicoll-oak9.bnicoll-oak9.eb8e40b6-da90-b411-4809-5d1b49b40164.bnicoll oak9 analysis task": [
+      "2.0.125",
+      "2.0.128",
+      "2.0.129"
+    ],
+    "bnicoll-oak9.bnicoll-oak9.eb8e40b6-da90-b411-4809-5d1b49b40164.eb8e40b6-da90-b411-4809-5d1b49b40164": [
+      "2.0.125",
+      "2.0.128",
+      "2.0.129"
+    ],
+    "bnicoll-oak9.bnicoll-oak9.fd52b192-78cb-d8bd-5c2e-240a9227c703.bnicoll oak9 analysis task": [
+      "2.0.131",
+      "2.0.132",
+      "2.0.133"
+    ],
+    "bnicoll-oak9.bnicoll-oak9.fd52b192-78cb-d8bd-5c2e-240a9227c703.fd52b192-78cb-d8bd-5c2e-240a9227c703": [
+      "2.0.131",
+      "2.0.132",
+      "2.0.133"
+    ],
+    "eb8e40b6-da90-b411-4809-5d1b49b40164": [
+      "2.0.125",
+      "2.0.128",
+      "2.0.129"
+    ],
+    "fd52b192-78cb-d8bd-5c2e-240a9227c703": [
+      "2.0.131",
+      "2.0.132",
+      "2.0.133"
+    ]
+  },
+  "warnings": []
+}

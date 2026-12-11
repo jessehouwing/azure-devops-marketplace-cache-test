@@ -1,0 +1,98 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "chamindac",
+  "extension": "chamindac-vsts-release-task-download-artifacts",
+  "sourceTree": "c7351f3b83d9c3fb23952f9229f89b74bf04e72d",
+  "tasks": {
+    "22805355-0fa1-421d-893a-f40ebc51a4de": [
+      "2.0.2"
+    ],
+    "a14c4ccb-7bf2-47ad-a1e5-395a609d3d9a": [
+      "1.0.0",
+      "1.0.7",
+      "1.0.8",
+      "1.0.9",
+      "1.0.10",
+      "1.0.11",
+      "1.0.12",
+      "1.0.13",
+      "1.0.14",
+      "1.0.15",
+      "1.0.16",
+      "1.0.17",
+      "1.0.18",
+      "1.1.11",
+      "1.1.14",
+      "1.1.15",
+      "1.1.16"
+    ],
+    "chamindac.chamindac-vsts-release-task-download-artifacts.download-artifacts-new.22805355-0fa1-421d-893a-f40ebc51a4de": [
+      "2.0.2"
+    ],
+    "chamindac.chamindac-vsts-release-task-download-artifacts.download-artifacts-new.download-artifacts-new": [
+      "2.0.2"
+    ],
+    "chamindac.chamindac-vsts-release-task-download-artifacts.download-artifacts.a14c4ccb-7bf2-47ad-a1e5-395a609d3d9a": [
+      "1.0.0",
+      "1.0.7",
+      "1.0.8",
+      "1.0.9",
+      "1.0.10",
+      "1.0.11",
+      "1.0.12",
+      "1.0.13",
+      "1.0.14",
+      "1.0.15",
+      "1.0.16",
+      "1.0.17",
+      "1.0.18",
+      "1.1.11",
+      "1.1.14",
+      "1.1.15",
+      "1.1.16"
+    ],
+    "chamindac.chamindac-vsts-release-task-download-artifacts.download-artifacts.download-artifacts": [
+      "1.0.0",
+      "1.0.7",
+      "1.0.8",
+      "1.0.9",
+      "1.0.10",
+      "1.0.11",
+      "1.0.12",
+      "1.0.13",
+      "1.0.14",
+      "1.0.15",
+      "1.0.16",
+      "1.0.17",
+      "1.0.18",
+      "1.1.11",
+      "1.1.14",
+      "1.1.15",
+      "1.1.16"
+    ],
+    "download-artifacts": [
+      "1.0.0",
+      "1.0.7",
+      "1.0.8",
+      "1.0.9",
+      "1.0.10",
+      "1.0.11",
+      "1.0.12",
+      "1.0.13",
+      "1.0.14",
+      "1.0.15",
+      "1.0.16",
+      "1.0.17",
+      "1.0.18",
+      "1.1.11",
+      "1.1.14",
+      "1.1.15",
+      "1.1.16"
+    ],
+    "download-artifacts-new": [
+      "2.0.2"
+    ]
+  },
+  "warnings": []
+}

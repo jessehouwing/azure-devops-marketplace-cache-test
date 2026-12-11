@@ -1,0 +1,82 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "IndependentHealth",
+  "extension": "IHA-UFT-Azure-extension",
+  "sourceTree": "a5c7060b7932f55589bc3baf84844a44c83e16a5",
+  "tasks": {
+    "aaa08daf-aff5-4e1a-a6ff-8acf9d229e3c": [
+      "5.0.1"
+    ],
+    "aaa1ae7c-e100-42e1-8ced-498b46029772": [
+      "5.0.1"
+    ],
+    "aaa2d98c-8838-40ba-be69-c0b5d88743f5": [
+      "4.0.1"
+    ],
+    "aaaa673b-d762-486b-854d-75c57e8d6b8a": [
+      "6.0.1"
+    ],
+    "aaae1493-3bb1-44d5-ac87-7f14a148a6f2": [
+      "6.0.0"
+    ],
+    "aaae3299-d0b4-4e23-b5f1-580e758d5406": [
+      "5.0.0"
+    ],
+    "iha-almlabenvpreparetask": [
+      "4.0.1"
+    ],
+    "iha-almlabmanagementtask": [
+      "5.0.1"
+    ],
+    "iha-getmobiledevicestask": [
+      "5.0.0"
+    ],
+    "iha-parallelrunnertask": [
+      "6.0.1"
+    ],
+    "iha-runfromalmtask": [
+      "5.0.1"
+    ],
+    "iha-runfromfilesystemtask": [
+      "6.0.0"
+    ],
+    "independenthealth.iha-uft-azure-extension.custom-build-task-1.aaa2d98c-8838-40ba-be69-c0b5d88743f5": [
+      "4.0.1"
+    ],
+    "independenthealth.iha-uft-azure-extension.custom-build-task-1.iha-almlabenvpreparetask": [
+      "4.0.1"
+    ],
+    "independenthealth.iha-uft-azure-extension.custom-build-task-2.aaa08daf-aff5-4e1a-a6ff-8acf9d229e3c": [
+      "5.0.1"
+    ],
+    "independenthealth.iha-uft-azure-extension.custom-build-task-2.iha-almlabmanagementtask": [
+      "5.0.1"
+    ],
+    "independenthealth.iha-uft-azure-extension.custom-build-task-3.aaa1ae7c-e100-42e1-8ced-498b46029772": [
+      "5.0.1"
+    ],
+    "independenthealth.iha-uft-azure-extension.custom-build-task-3.iha-runfromalmtask": [
+      "5.0.1"
+    ],
+    "independenthealth.iha-uft-azure-extension.custom-build-task-4.aaae1493-3bb1-44d5-ac87-7f14a148a6f2": [
+      "6.0.0"
+    ],
+    "independenthealth.iha-uft-azure-extension.custom-build-task-4.iha-runfromfilesystemtask": [
+      "6.0.0"
+    ],
+    "independenthealth.iha-uft-azure-extension.custom-build-task-5-new.aaae3299-d0b4-4e23-b5f1-580e758d5406": [
+      "5.0.0"
+    ],
+    "independenthealth.iha-uft-azure-extension.custom-build-task-5-new.iha-getmobiledevicestask": [
+      "5.0.0"
+    ],
+    "independenthealth.iha-uft-azure-extension.custom-build-task-6.aaaa673b-d762-486b-854d-75c57e8d6b8a": [
+      "6.0.1"
+    ],
+    "independenthealth.iha-uft-azure-extension.custom-build-task-6.iha-parallelrunnertask": [
+      "6.0.1"
+    ]
+  },
+  "warnings": []
+}

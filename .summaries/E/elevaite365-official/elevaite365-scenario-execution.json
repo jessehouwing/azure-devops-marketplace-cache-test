@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "elevaite365-official",
+  "extension": "elevaite365-scenario-execution",
+  "sourceTree": "ac231cb341c4ebad17e8f75e190389e9ce7354d5",
+  "tasks": {
+    "e5e8a9b2-2e7f-4a1f-b3a4-9b7c2c1de2c2": [
+      "2.0.0",
+      "2.0.1",
+      "2.0.3",
+      "2.0.4",
+      "2.0.5",
+      "2.0.6"
+    ],
+    "elevaite365-official.elevaite365-scenario-execution.elevaite365-run-scenario-task-v2.e5e8a9b2-2e7f-4a1f-b3a4-9b7c2c1de2c2": [
+      "2.0.0",
+      "2.0.1",
+      "2.0.3",
+      "2.0.4",
+      "2.0.5",
+      "2.0.6"
+    ],
+    "elevaite365-official.elevaite365-scenario-execution.elevaite365-run-scenario-task-v2.runelevaite365scenariotask": [
+      "2.0.0"
+    ],
+    "elevaite365-official.elevaite365-scenario-execution.elevaite365-run-scenario-task-v2.runelevaite365scenariotaskv2": [
+      "2.0.1",
+      "2.0.3",
+      "2.0.4",
+      "2.0.5",
+      "2.0.6"
+    ],
+    "elevaite365-official.elevaite365-scenario-execution.elevaite365-run-scenario-task.f8912d45-7cf6-4479-8688-1f1365e1d324": [
+      "1.0.2",
+      "1.0.3",
+      "1.0.4",
+      "1.0.5",
+      "1.0.6"
+    ],
+    "elevaite365-official.elevaite365-scenario-execution.elevaite365-run-scenario-task.runelevaite365scenariotask": [
+      "1.0.2",
+      "1.0.3",
+      "1.0.4",
+      "1.0.5",
+      "1.0.6"
+    ],
+    "f8912d45-7cf6-4479-8688-1f1365e1d324": [
+      "1.0.2",
+      "1.0.3",
+      "1.0.4",
+      "1.0.5",
+      "1.0.6"
+    ],
+    "runelevaite365scenariotask": [
+      "1.0.2",
+      "1.0.3",
+      "1.0.4",
+      "1.0.5",
+      "1.0.6",
+      "2.0.0"
+    ],
+    "runelevaite365scenariotaskv2": [
+      "2.0.1",
+      "2.0.3",
+      "2.0.4",
+      "2.0.5",
+      "2.0.6"
+    ]
+  },
+  "warnings": []
+}

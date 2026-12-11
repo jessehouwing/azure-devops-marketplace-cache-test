@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "TimZander",
+  "extension": "NewRelicDeploymentMarker",
+  "sourceTree": "a877f98811706ee9eb0bb015ba5ff7c1602950d0",
+  "tasks": {
+    "c0509c84-0c77-5b06-8bd8-74a1e8151dc1": [
+      "1.3.6",
+      "1.3.7",
+      "1.3.8"
+    ],
+    "newrelic deployment marker": [
+      "1.3.6",
+      "1.3.7",
+      "1.3.8"
+    ],
+    "timzander.newrelicdeploymentmarker.newrelicdeploymentmarker.c0509c84-0c77-5b06-8bd8-74a1e8151dc1": [
+      "1.3.6",
+      "1.3.7",
+      "1.3.8"
+    ],
+    "timzander.newrelicdeploymentmarker.newrelicdeploymentmarker.newrelic deployment marker": [
+      "1.3.6",
+      "1.3.7",
+      "1.3.8"
+    ]
+  },
+  "warnings": []
+}

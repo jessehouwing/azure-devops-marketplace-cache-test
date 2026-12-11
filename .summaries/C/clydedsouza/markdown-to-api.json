@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "clydedsouza",
+  "extension": "markdown-to-api",
+  "sourceTree": "d937a1b8fdfbd5904700941c58e90692a1bfd876",
+  "tasks": {
+    "5a00c9ee-cdb8-4bdb-a3af-97137d8355ba": [
+      "0.1.6",
+      "0.1.7",
+      "0.1.8",
+      "0.1.9",
+      "0.2.0",
+      "0.2.1",
+      "0.3.0",
+      "1.0.0"
+    ],
+    "a28f9443-9c29-4f06-a335-c2b3676e4374": [
+      "0.1.6",
+      "0.1.7",
+      "0.1.8",
+      "0.1.9",
+      "0.2.0",
+      "0.2.1",
+      "0.3.0",
+      "1.0.0"
+    ],
+    "clydedsouza.markdown-to-api.install-task.a28f9443-9c29-4f06-a335-c2b3676e4374": [
+      "0.1.6",
+      "0.1.7",
+      "0.1.8",
+      "0.1.9",
+      "0.2.0",
+      "0.2.1",
+      "0.3.0",
+      "1.0.0"
+    ],
+    "clydedsouza.markdown-to-api.install-task.install-markdown-to-api": [
+      "0.1.6",
+      "0.1.7",
+      "0.1.8",
+      "0.1.9",
+      "0.2.0",
+      "0.2.1",
+      "0.3.0",
+      "1.0.0"
+    ],
+    "clydedsouza.markdown-to-api.process-task.5a00c9ee-cdb8-4bdb-a3af-97137d8355ba": [
+      "0.1.6",
+      "0.1.7",
+      "0.1.8",
+      "0.1.9",
+      "0.2.0",
+      "0.2.1",
+      "0.3.0",
+      "1.0.0"
+    ],
+    "clydedsouza.markdown-to-api.process-task.markdown-to-api": [
+      "0.1.6",
+      "0.1.7",
+      "0.1.8",
+      "0.1.9",
+      "0.2.0",
+      "0.2.1",
+      "0.3.0",
+      "1.0.0"
+    ],
+    "install-markdown-to-api": [
+      "0.1.6",
+      "0.1.7",
+      "0.1.8",
+      "0.1.9",
+      "0.2.0",
+      "0.2.1",
+      "0.3.0",
+      "1.0.0"
+    ],
+    "markdown-to-api": [
+      "0.1.6",
+      "0.1.7",
+      "0.1.8",
+      "0.1.9",
+      "0.2.0",
+      "0.2.1",
+      "0.3.0",
+      "1.0.0"
+    ]
+  },
+  "warnings": []
+}

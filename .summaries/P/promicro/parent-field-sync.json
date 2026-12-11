@@ -1,0 +1,34 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "promicro",
+  "extension": "parent-field-sync",
+  "sourceTree": "d0bd92818bfc0f0b79b8894171ba3ff8d5ecfdca",
+  "tasks": {
+    "074f1bb4-78b5-4c6b-878d-7ce408824409": [
+      "1.0.0",
+      "1.0.1",
+      "1.0.2",
+      "1.1.0"
+    ],
+    "parentfieldsync": [
+      "1.0.0",
+      "1.0.1",
+      "1.0.2",
+      "1.1.0"
+    ],
+    "promicro.parent-field-sync.parent-field-sync-task.074f1bb4-78b5-4c6b-878d-7ce408824409": [
+      "1.0.0",
+      "1.0.1",
+      "1.0.2",
+      "1.1.0"
+    ],
+    "promicro.parent-field-sync.parent-field-sync-task.parentfieldsync": [
+      "1.0.0",
+      "1.0.1",
+      "1.0.2",
+      "1.1.0"
+    ]
+  },
+  "warnings": []
+}

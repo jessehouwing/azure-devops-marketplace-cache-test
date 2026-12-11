@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "saeidbabaei",
+  "extension": "remotezipsaeid",
+  "sourceTree": "d76e3affac58fbb006614356941b62de55bf0b9d",
+  "tasks": {
+    "d1ba8820-5bf4-11e7-8bbc-45ea700e66ab": [
+      "1.0.0"
+    ],
+    "remotezip": [
+      "1.0.0"
+    ],
+    "saeidbabaei.remotezipsaeid.remotezip-saeidbabaei.d1ba8820-5bf4-11e7-8bbc-45ea700e66ab": [
+      "1.0.0"
+    ],
+    "saeidbabaei.remotezipsaeid.remotezip-saeidbabaei.remotezip": [
+      "1.0.0"
+    ]
+  },
+  "warnings": []
+}

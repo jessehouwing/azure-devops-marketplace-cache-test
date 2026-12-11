@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "geeklearningio",
+  "extension": "gl-vsts-tasks-files",
+  "sourceTree": "467f319af5f7a87d21545a04b282487945e4021a",
+  "tasks": {
+    "2a5ebcd8-1d48-44f8-ad41-8c1af81f24c3": [
+      "1.1.0",
+      "1.1.1000",
+      "1.1.2000",
+      "1.1.3001",
+      "1.2.999",
+      "1.3.999"
+    ],
+    "2bd10ecc-0b4d-4c9d-8833-9e55f436cb83": [
+      "1.1.0",
+      "1.1.1000",
+      "1.1.2000",
+      "1.1.3001",
+      "1.2.999",
+      "1.3.999"
+    ],
+    "copyext": [
+      "1.1.0",
+      "1.1.1000",
+      "1.1.2000",
+      "1.1.3001",
+      "1.2.999",
+      "1.3.999"
+    ],
+    "geeklearningio.gl-vsts-tasks-files.copy-ext-task.2a5ebcd8-1d48-44f8-ad41-8c1af81f24c3": [
+      "1.1.0",
+      "1.1.1000",
+      "1.1.2000",
+      "1.1.3001",
+      "1.2.999",
+      "1.3.999"
+    ],
+    "geeklearningio.gl-vsts-tasks-files.copy-ext-task.copyext": [
+      "1.1.0",
+      "1.1.1000",
+      "1.1.2000",
+      "1.1.3001",
+      "1.2.999",
+      "1.3.999"
+    ],
+    "geeklearningio.gl-vsts-tasks-files.zip-task.2bd10ecc-0b4d-4c9d-8833-9e55f436cb83": [
+      "1.1.0",
+      "1.1.1000",
+      "1.1.2000",
+      "1.1.3001",
+      "1.2.999",
+      "1.3.999"
+    ],
+    "geeklearningio.gl-vsts-tasks-files.zip-task.zip": [
+      "1.1.0",
+      "1.1.1000",
+      "1.1.2000",
+      "1.1.3001",
+      "1.2.999",
+      "1.3.999"
+    ],
+    "zip": [
+      "1.1.0",
+      "1.1.1000",
+      "1.1.2000",
+      "1.1.3001",
+      "1.2.999",
+      "1.3.999"
+    ]
+  },
+  "warnings": []
+}

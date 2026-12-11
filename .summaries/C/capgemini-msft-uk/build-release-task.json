@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "capgemini-msft-uk",
+  "extension": "build-release-task",
+  "sourceTree": "9d397a8cf011baf95f72af74670fb2af72a122a8",
+  "tasks": {
+    "0711aa42-914f-4f69-a8ec-057b40b61ef1": [
+      "1.0.13",
+      "1.0.15"
+    ],
+    "876e59a9-d076-4af8-89bd-630da4c62e6c": [
+      "1.0.13",
+      "1.0.15"
+    ],
+    "aef91bee-4793-41aa-b8e8-96a3b2de4ce4": [
+      "1.0.13",
+      "1.0.15"
+    ],
+    "c44e1234-ce0c-42cd-8e38-8c2615571a52": [
+      "1.0.13",
+      "1.0.15"
+    ],
+    "capgemini-msft-uk.build-release-task.azuresearchaccesslevel.876e59a9-d076-4af8-89bd-630da4c62e6c": [
+      "1.0.13",
+      "1.0.15"
+    ],
+    "capgemini-msft-uk.build-release-task.azuresearchaccesslevel.capgemini-uk-msft-release-extensions": [
+      "1.0.13",
+      "1.0.15"
+    ],
+    "capgemini-msft-uk.build-release-task.azuresearchconfigure.0711aa42-914f-4f69-a8ec-057b40b61ef1": [
+      "1.0.13",
+      "1.0.15"
+    ],
+    "capgemini-msft-uk.build-release-task.azuresearchconfigure.capgemini-uk-msft-release-extensions": [
+      "1.0.13",
+      "1.0.15"
+    ],
+    "capgemini-msft-uk.build-release-task.owaspapiscan.c44e1234-ce0c-42cd-8e38-8c2615571a52": [
+      "1.0.13",
+      "1.0.15"
+    ],
+    "capgemini-msft-uk.build-release-task.owaspapiscan.capgemini-uk-msft-owaspscan-extensions": [
+      "1.0.13",
+      "1.0.15"
+    ],
+    "capgemini-msft-uk.build-release-task.releasenotes.capgemini-uk-msft-release-extensions": [
+      "1.0.0",
+      "1.0.1",
+      "1.0.2",
+      "1.0.13",
+      "1.0.15"
+    ],
+    "capgemini-msft-uk.build-release-task.releasenotes.cd39f607-4f0d-40d8-b180-1dffa1ac64b0": [
+      "1.0.0",
+      "1.0.1",
+      "1.0.2",
+      "1.0.13",
+      "1.0.15"
+    ],
+    "capgemini-msft-uk.build-release-task.synapsepackages.aef91bee-4793-41aa-b8e8-96a3b2de4ce4": [
+      "1.0.13",
+      "1.0.15"
+    ],
+    "capgemini-msft-uk.build-release-task.synapsepackages.capgemini-uk-msft-release-extensions": [
+      "1.0.13",
+      "1.0.15"
+    ],
+    "capgemini-msft-uk.build-release-task.synapsepipelinetriggers.capgemini-uk-msft-release-extensions": [
+      "1.0.13",
+      "1.0.15"
+    ],
+    "capgemini-msft-uk.build-release-task.synapsepipelinetriggers.e3564de0-7a20-4099-b175-98cd994dc013": [
+      "1.0.13",
+      "1.0.15"
+    ],
+    "capgemini-uk-msft-owaspscan-extensions": [
+      "1.0.13",
+      "1.0.15"
+    ],
+    "capgemini-uk-msft-release-extensions": [
+      "1.0.0",
+      "1.0.1",
+      "1.0.2",
+      "1.0.13",
+      "1.0.15"
+    ],
+    "cd39f607-4f0d-40d8-b180-1dffa1ac64b0": [
+      "1.0.0",
+      "1.0.1",
+      "1.0.2",
+      "1.0.13",
+      "1.0.15"
+    ],
+    "e3564de0-7a20-4099-b175-98cd994dc013": [
+      "1.0.13",
+      "1.0.15"
+    ]
+  },
+  "warnings": []
+}

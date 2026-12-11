@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "VladyslavHorbachov",
+  "extension": "DynamicLoadingData",
+  "sourceTree": "7d9d7ad0ef73d261d7d8a6fd377a3cfe340b780f",
+  "tasks": {
+    "4d895f7b-e52a-4c22-a950-c7a04558e94e": [
+      "1.0.0"
+    ],
+    "736b0787-6c29-4666-bc57-039e70efd0be": [
+      "1.0.0",
+      "2.0.0",
+      "2.0.1"
+    ],
+    "createandquerychangerequest": [
+      "1.0.0"
+    ],
+    "taskwithdynamicallyloadeddata": [
+      "1.0.0"
+    ],
+    "testcreateandquerychangerequest": [
+      "2.0.0",
+      "2.0.1"
+    ],
+    "vladyslavhorbachov.dynamicloadingdata.taskwithdynamicallyloadeddata.4d895f7b-e52a-4c22-a950-c7a04558e94e": [
+      "1.0.0"
+    ],
+    "vladyslavhorbachov.dynamicloadingdata.taskwithdynamicallyloadeddata.taskwithdynamicallyloadeddata": [
+      "1.0.0"
+    ],
+    "vladyslavhorbachov.dynamicloadingdata.test-servicenowchangerequests-query-task.736b0787-6c29-4666-bc57-039e70efd0be": [
+      "1.0.0",
+      "2.0.0",
+      "2.0.1"
+    ],
+    "vladyslavhorbachov.dynamicloadingdata.test-servicenowchangerequests-query-task.createandquerychangerequest": [
+      "1.0.0"
+    ],
+    "vladyslavhorbachov.dynamicloadingdata.test-servicenowchangerequests-query-task.testcreateandquerychangerequest": [
+      "2.0.0",
+      "2.0.1"
+    ]
+  },
+  "warnings": []
+}

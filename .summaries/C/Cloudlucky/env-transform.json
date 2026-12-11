@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "Cloudlucky",
+  "extension": "env-transform",
+  "sourceTree": "3a446d7af374d2860ea3b97157cd0f6aa1150e3f",
+  "tasks": {
+    "057845f0-8352-446f-a666-cb0e1f1055e6": [
+      "0.4.0"
+    ],
+    "cloudlucky.env-transform.057845f0-8352-446f-a666-cb0e1f1055e6.057845f0-8352-446f-a666-cb0e1f1055e6": [
+      "0.4.0"
+    ],
+    "cloudlucky.env-transform.057845f0-8352-446f-a666-cb0e1f1055e6.envtransform": [
+      "0.4.0"
+    ],
+    "envtransform": [
+      "0.4.0"
+    ]
+  },
+  "warnings": []
+}

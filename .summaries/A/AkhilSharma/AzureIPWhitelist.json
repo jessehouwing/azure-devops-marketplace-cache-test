@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "AkhilSharma",
+  "extension": "AzureIPWhitelist",
+  "sourceTree": "c4d01f67038b43fddb73c206888d18e7c1ba9b0f",
+  "tasks": {
+    "a8e9c751-1c84-4a69-b45d-271fb68b3f06": [
+      "1.0.0",
+      "1.0.1",
+      "1.0.2"
+    ],
+    "akhilsharma.azureipwhitelist.azure-ip-whitelist-task.a8e9c751-1c84-4a69-b45d-271fb68b3f06": [
+      "1.0.0",
+      "1.0.1",
+      "1.0.2"
+    ],
+    "akhilsharma.azureipwhitelist.azure-ip-whitelist-task.azureipwhitelist": [
+      "1.0.0",
+      "1.0.1",
+      "1.0.2"
+    ],
+    "azureipwhitelist": [
+      "1.0.0",
+      "1.0.1",
+      "1.0.2"
+    ]
+  },
+  "warnings": []
+}

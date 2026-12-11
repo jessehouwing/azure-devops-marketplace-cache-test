@@ -1,0 +1,70 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "synker",
+  "extension": "synker-tools",
+  "sourceTree": "26be3ed5d0ccd4b09e1a5cf7a3052296637871bf",
+  "tasks": {
+    "3559929c-c1a4-4e9b-bfb5-116593eb21f9": [
+      "1.0.0",
+      "1.0.1",
+      "1.0.2"
+    ],
+    "355a929c-c1a4-4e8b-bfb4-116583ec20f9": [
+      "1.0.0",
+      "1.0.1",
+      "1.0.2"
+    ],
+    "355a929c-c1a4-4e8b-bfb5-116593eb20f9": [
+      "1.0.0",
+      "1.0.1",
+      "1.0.2"
+    ],
+    "az-sonar-project-mgt": [
+      "1.0.0",
+      "1.0.1",
+      "1.0.2"
+    ],
+    "prom-art": [
+      "1.0.0",
+      "1.0.1",
+      "1.0.2"
+    ],
+    "release-vars-updater": [
+      "1.0.0",
+      "1.0.1",
+      "1.0.2"
+    ],
+    "synker.synker-tools.3559929c-c1a4-4e9b-bfb5-116593eb21f9.3559929c-c1a4-4e9b-bfb5-116593eb21f9": [
+      "1.0.0",
+      "1.0.1",
+      "1.0.2"
+    ],
+    "synker.synker-tools.3559929c-c1a4-4e9b-bfb5-116593eb21f9.release-vars-updater": [
+      "1.0.0",
+      "1.0.1",
+      "1.0.2"
+    ],
+    "synker.synker-tools.355a929c-c1a4-4e8b-bfb4-116583ec20f9.355a929c-c1a4-4e8b-bfb4-116583ec20f9": [
+      "1.0.0",
+      "1.0.1",
+      "1.0.2"
+    ],
+    "synker.synker-tools.355a929c-c1a4-4e8b-bfb4-116583ec20f9.az-sonar-project-mgt": [
+      "1.0.0",
+      "1.0.1",
+      "1.0.2"
+    ],
+    "synker.synker-tools.355a929c-c1a4-4e8b-bfb5-116593eb20f9.355a929c-c1a4-4e8b-bfb5-116593eb20f9": [
+      "1.0.0",
+      "1.0.1",
+      "1.0.2"
+    ],
+    "synker.synker-tools.355a929c-c1a4-4e8b-bfb5-116593eb20f9.prom-art": [
+      "1.0.0",
+      "1.0.1",
+      "1.0.2"
+    ]
+  },
+  "warnings": []
+}

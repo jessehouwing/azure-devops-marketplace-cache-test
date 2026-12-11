@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "DiegoMancassola",
+  "extension": "d365fo-copilot-code-review",
+  "sourceTree": "f88a9ccb025f84e2f8cfeae1d2c3c832f61368d8",
+  "tasks": {
+    "bdbcc783-152a-4c58-a4a4-4e3dff3a19be": [
+      "1.2.32"
+    ],
+    "d356focodereview": [
+      "1.2.32"
+    ],
+    "diegomancassola.d365fo-copilot-code-review.d365fo-copilot-code-review-task.bdbcc783-152a-4c58-a4a4-4e3dff3a19be": [
+      "1.2.32"
+    ],
+    "diegomancassola.d365fo-copilot-code-review.d365fo-copilot-code-review-task.d356focodereview": [
+      "1.2.32"
+    ]
+  },
+  "warnings": []
+}

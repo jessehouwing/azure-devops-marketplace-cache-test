@@ -1,0 +1,34 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "immuniweb",
+  "extension": "immuniweb-neuron-task",
+  "sourceTree": "9ec7f5d29c3a98d8008f6d229eb285b5d4cd2653",
+  "tasks": {
+    "768a5ceb-23d4-446a-9a3a-04db3c4984cc": [
+      "0.0.9",
+      "0.0.10",
+      "0.0.11",
+      "0.1.0"
+    ],
+    "immuniweb.immuniweb-neuron-task.custom-build-release-task.768a5ceb-23d4-446a-9a3a-04db3c4984cc": [
+      "0.0.9",
+      "0.0.10",
+      "0.0.11",
+      "0.1.0"
+    ],
+    "immuniweb.immuniweb-neuron-task.custom-build-release-task.runneuron": [
+      "0.0.9",
+      "0.0.10",
+      "0.0.11",
+      "0.1.0"
+    ],
+    "runneuron": [
+      "0.0.9",
+      "0.0.10",
+      "0.0.11",
+      "0.1.0"
+    ]
+  },
+  "warnings": []
+}

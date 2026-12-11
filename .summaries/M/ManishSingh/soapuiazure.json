@@ -1,0 +1,62 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "ManishSingh",
+  "extension": "soapuiazure",
+  "sourceTree": "9e56110d1adf206876ccf087325450d8c958e2cb",
+  "tasks": {
+    "5ad1e1bc-7ee6-49c8-b12f-7b7606c5b0e4": [
+      "1.0.1",
+      "1.0.4",
+      "2.0.5",
+      "2.0.6",
+      "3.0.7",
+      "3.0.8"
+    ],
+    "698a2131-5476-4705-ac09-0975b9d3f638": [
+      "1.0.1",
+      "1.0.4"
+    ],
+    "manishsingh.soapuiazure.5ad1e1bc-7ee6-49c8-b12f-7b7606c5b0e4.5ad1e1bc-7ee6-49c8-b12f-7b7606c5b0e4": [
+      "1.0.1",
+      "1.0.4",
+      "2.0.5",
+      "2.0.6",
+      "3.0.7",
+      "3.0.8"
+    ],
+    "manishsingh.soapuiazure.5ad1e1bc-7ee6-49c8-b12f-7b7606c5b0e4.soapui": [
+      "1.0.1",
+      "1.0.4"
+    ],
+    "manishsingh.soapuiazure.5ad1e1bc-7ee6-49c8-b12f-7b7606c5b0e4.soapui on azure": [
+      "2.0.5",
+      "2.0.6",
+      "3.0.7",
+      "3.0.8"
+    ],
+    "manishsingh.soapuiazure.698a2131-5476-4705-ac09-0975b9d3f638.698a2131-5476-4705-ac09-0975b9d3f638": [
+      "1.0.1",
+      "1.0.4"
+    ],
+    "manishsingh.soapuiazure.698a2131-5476-4705-ac09-0975b9d3f638.soapui-include": [
+      "1.0.1",
+      "1.0.4"
+    ],
+    "soapui": [
+      "1.0.1",
+      "1.0.4"
+    ],
+    "soapui on azure": [
+      "2.0.5",
+      "2.0.6",
+      "3.0.7",
+      "3.0.8"
+    ],
+    "soapui-include": [
+      "1.0.1",
+      "1.0.4"
+    ]
+  },
+  "warnings": []
+}

@@ -1,0 +1,170 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "VelocityCubed",
+  "extension": "apim",
+  "sourceTree": "8fd71a2215096d1ba6ea0b89063163246b0ca52f",
+  "tasks": {
+    "05630693-61b0-4749-9524-c8f71b75b8b9": [
+      "4.0.1"
+    ],
+    "1f5df493-c68c-4847-be79-b56b84300e43": [
+      "1.1.1"
+    ],
+    "2f6ffeeb-ac1a-4047-84ec-f6326c657e29": [
+      "2.0.1"
+    ],
+    "5c3be03a-ae52-458d-ae02-b57676d29cbb": [
+      "3.0.1"
+    ],
+    "67174b9a-6f33-42a9-9af9-a263a0a010a1": [
+      "4.0.1"
+    ],
+    "7b1dabf4-7557-4459-a0e8-a530936a7cea": [
+      "4.0.2"
+    ],
+    "95ee7f2e-6dab-4b30-bd6a-8ecd59340719": [
+      "3.0.1"
+    ],
+    "96767f9b-b268-4c9b-901d-7c1f704b9866": [
+      "3.0.1"
+    ],
+    "a7458d5c-82d7-4e50-951b-75d88561d825": [
+      "4.0.1"
+    ],
+    "apim": [
+      "5.0.2",
+      "5.0.3",
+      "5.0.4",
+      "5.0.5",
+      "5.0.6"
+    ],
+    "apimcreateorupdateproduct": [
+      "4.0.1"
+    ],
+    "apimfunction": [
+      "4.0.1"
+    ],
+    "apimfunctionversioned": [
+      "4.0.1"
+    ],
+    "apimglobalpolicy": [
+      "2.0.1"
+    ],
+    "apimoperationpolicies": [
+      "5.0.2"
+    ],
+    "apimreleaserevision": [
+      "4.0.2"
+    ],
+    "apimrestorefromrepository": [
+      "3.0.1"
+    ],
+    "apimsavetorepository": [
+      "3.0.1"
+    ],
+    "apimversioned": [
+      "5.0.1"
+    ],
+    "apimwsdl": [
+      "3.0.1"
+    ],
+    "apisecuritychecker": [
+      "1.1.1"
+    ],
+    "b623ab8d-8aad-4d7e-8ac6-0fb55658fb04": [
+      "5.0.2"
+    ],
+    "c0a03850-c22a-4692-aaed-03dc4b9f5b92": [
+      "5.0.2",
+      "5.0.3",
+      "5.0.4",
+      "5.0.5",
+      "5.0.6"
+    ],
+    "dac5b134-cf38-4cf5-8d08-86c668cc1b29": [
+      "5.0.1"
+    ],
+    "velocitycubed.apim.apim.apim": [
+      "5.0.2",
+      "5.0.3",
+      "5.0.4",
+      "5.0.5",
+      "5.0.6"
+    ],
+    "velocitycubed.apim.apim.c0a03850-c22a-4692-aaed-03dc4b9f5b92": [
+      "5.0.2",
+      "5.0.3",
+      "5.0.4",
+      "5.0.5",
+      "5.0.6"
+    ],
+    "velocitycubed.apim.apimcreateorupdateproduct.67174b9a-6f33-42a9-9af9-a263a0a010a1": [
+      "4.0.1"
+    ],
+    "velocitycubed.apim.apimcreateorupdateproduct.apimcreateorupdateproduct": [
+      "4.0.1"
+    ],
+    "velocitycubed.apim.apimfunction.05630693-61b0-4749-9524-c8f71b75b8b9": [
+      "4.0.1"
+    ],
+    "velocitycubed.apim.apimfunction.apimfunction": [
+      "4.0.1"
+    ],
+    "velocitycubed.apim.apimfunctionversioned.a7458d5c-82d7-4e50-951b-75d88561d825": [
+      "4.0.1"
+    ],
+    "velocitycubed.apim.apimfunctionversioned.apimfunctionversioned": [
+      "4.0.1"
+    ],
+    "velocitycubed.apim.apimglobalpolicy.2f6ffeeb-ac1a-4047-84ec-f6326c657e29": [
+      "2.0.1"
+    ],
+    "velocitycubed.apim.apimglobalpolicy.apimglobalpolicy": [
+      "2.0.1"
+    ],
+    "velocitycubed.apim.apimoperationpolicies.apimoperationpolicies": [
+      "5.0.2"
+    ],
+    "velocitycubed.apim.apimoperationpolicies.b623ab8d-8aad-4d7e-8ac6-0fb55658fb04": [
+      "5.0.2"
+    ],
+    "velocitycubed.apim.apimreleaserevision.7b1dabf4-7557-4459-a0e8-a530936a7cea": [
+      "4.0.2"
+    ],
+    "velocitycubed.apim.apimreleaserevision.apimreleaserevision": [
+      "4.0.2"
+    ],
+    "velocitycubed.apim.apimrestorefromrepository.5c3be03a-ae52-458d-ae02-b57676d29cbb": [
+      "3.0.1"
+    ],
+    "velocitycubed.apim.apimrestorefromrepository.apimrestorefromrepository": [
+      "3.0.1"
+    ],
+    "velocitycubed.apim.apimsavetorepository.95ee7f2e-6dab-4b30-bd6a-8ecd59340719": [
+      "3.0.1"
+    ],
+    "velocitycubed.apim.apimsavetorepository.apimsavetorepository": [
+      "3.0.1"
+    ],
+    "velocitycubed.apim.apimversioned.apimversioned": [
+      "5.0.1"
+    ],
+    "velocitycubed.apim.apimversioned.dac5b134-cf38-4cf5-8d08-86c668cc1b29": [
+      "5.0.1"
+    ],
+    "velocitycubed.apim.apimwsdl.96767f9b-b268-4c9b-901d-7c1f704b9866": [
+      "3.0.1"
+    ],
+    "velocitycubed.apim.apimwsdl.apimwsdl": [
+      "3.0.1"
+    ],
+    "velocitycubed.apim.apisecuritychecker.1f5df493-c68c-4847-be79-b56b84300e43": [
+      "1.1.1"
+    ],
+    "velocitycubed.apim.apisecuritychecker.apisecuritychecker": [
+      "1.1.1"
+    ]
+  },
+  "warnings": []
+}

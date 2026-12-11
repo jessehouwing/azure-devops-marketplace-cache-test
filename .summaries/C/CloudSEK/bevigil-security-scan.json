@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "CloudSEK",
+  "extension": "bevigil-security-scan",
+  "sourceTree": "6f81215600d126e62e463e57fe85985b6319792a",
+  "tasks": {
+    "a73b9c4a-1333-45a8-9133-996a5d3e5a56": [
+      "1.1.1"
+    ],
+    "bevigilsecurityscan": [
+      "1.1.1"
+    ],
+    "cloudsek.bevigil-security-scan.bevigil-security-scan-task.a73b9c4a-1333-45a8-9133-996a5d3e5a56": [
+      "1.1.1"
+    ],
+    "cloudsek.bevigil-security-scan.bevigil-security-scan-task.bevigilsecurityscan": [
+      "1.1.1"
+    ]
+  },
+  "warnings": []
+}

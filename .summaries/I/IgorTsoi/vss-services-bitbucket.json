@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "IgorTsoi",
+  "extension": "vss-services-bitbucket",
+  "sourceTree": "81fa8780f9a9b70739ad6e64b6d7826dc307cd90",
+  "tasks": {
+    "a4cd16be-6028-4077-8015-34f008f55478": [
+      "15.263.1",
+      "15.263.2",
+      "15.263.3",
+      "15.263.4",
+      "15.263.5",
+      "15.263.6",
+      "15.263.7"
+    ],
+    "downloadartifactsbitbuckettest": [
+      "15.263.1",
+      "15.263.2",
+      "15.263.3",
+      "15.263.4",
+      "15.263.5",
+      "15.263.6",
+      "15.263.7"
+    ],
+    "igortsoi.vss-services-bitbucket.bitbucket-task.a4cd16be-6028-4077-8015-34f008f55478": [
+      "15.263.1",
+      "15.263.2",
+      "15.263.3",
+      "15.263.4",
+      "15.263.5",
+      "15.263.6",
+      "15.263.7"
+    ],
+    "igortsoi.vss-services-bitbucket.bitbucket-task.downloadartifactsbitbuckettest": [
+      "15.263.1",
+      "15.263.2",
+      "15.263.3",
+      "15.263.4",
+      "15.263.5",
+      "15.263.6",
+      "15.263.7"
+    ]
+  },
+  "warnings": []
+}

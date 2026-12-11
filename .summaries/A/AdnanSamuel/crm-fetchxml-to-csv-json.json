@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "AdnanSamuel",
+  "extension": "crm-fetchxml-to-csv-json",
+  "sourceTree": "521a3bb3b03aa3b791d0a082724c412cbc7edce4",
+  "tasks": {
+    "adnansamuel.crm-fetchxml-to-csv-json.fetchxmltojson.crmfetchxmltocsvorjson": [
+      "1.0.2"
+    ],
+    "adnansamuel.crm-fetchxml-to-csv-json.fetchxmltojson.dc9235f5-affc-421b-954d-956dcd41d874": [
+      "1.0.2"
+    ],
+    "crmfetchxmltocsvorjson": [
+      "1.0.2"
+    ],
+    "dc9235f5-affc-421b-954d-956dcd41d874": [
+      "1.0.2"
+    ]
+  },
+  "warnings": []
+}

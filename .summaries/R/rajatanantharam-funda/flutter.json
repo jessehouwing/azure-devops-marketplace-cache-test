@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "rajatanantharam-funda",
+  "extension": "flutter",
+  "sourceTree": "f7d5c7e11d17d513e87fcb4590f14fb5e323193f",
+  "tasks": {
+    "23e3a98d-7964-4db5-af14-6422ed8e16ab": [
+      "0.2.33",
+      "0.2.34"
+    ],
+    "44d7756a-165c-4b11-bced-37a905a31c9a": [
+      "0.2.35",
+      "0.2.36"
+    ],
+    "6f43479d-5b2a-4aae-a464-2be406aaa068": [
+      "0.2.31"
+    ],
+    "d9fda4d2-8501-4f87-992f-2dbf30db4a6a": [
+      "0.2.32"
+    ],
+    "flutterbuild": [
+      "0.2.33",
+      "0.2.34"
+    ],
+    "fluttercommand": [
+      "0.2.32"
+    ],
+    "flutterinstall": [
+      "0.2.35",
+      "0.2.36"
+    ],
+    "fluttertest": [
+      "0.2.31"
+    ],
+    "rajatanantharam-funda.flutter.flutter-build.23e3a98d-7964-4db5-af14-6422ed8e16ab": [
+      "0.2.33",
+      "0.2.34"
+    ],
+    "rajatanantharam-funda.flutter.flutter-build.flutterbuild": [
+      "0.2.33",
+      "0.2.34"
+    ],
+    "rajatanantharam-funda.flutter.flutter-command.d9fda4d2-8501-4f87-992f-2dbf30db4a6a": [
+      "0.2.32"
+    ],
+    "rajatanantharam-funda.flutter.flutter-command.fluttercommand": [
+      "0.2.32"
+    ],
+    "rajatanantharam-funda.flutter.flutter-install.44d7756a-165c-4b11-bced-37a905a31c9a": [
+      "0.2.35",
+      "0.2.36"
+    ],
+    "rajatanantharam-funda.flutter.flutter-install.flutterinstall": [
+      "0.2.35",
+      "0.2.36"
+    ],
+    "rajatanantharam-funda.flutter.flutter-test.6f43479d-5b2a-4aae-a464-2be406aaa068": [
+      "0.2.31"
+    ],
+    "rajatanantharam-funda.flutter.flutter-test.fluttertest": [
+      "0.2.31"
+    ]
+  },
+  "warnings": []
+}

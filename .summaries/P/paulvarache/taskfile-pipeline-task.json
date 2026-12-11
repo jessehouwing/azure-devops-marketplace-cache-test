@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "paulvarache",
+  "extension": "taskfile-pipeline-task",
+  "sourceTree": "8d2d8329870f7ac0b1910ad503f6c0f5fe38efea",
+  "tasks": {
+    "31cd0453-55d2-4547-b0a3-c882cc6b6c4d": [
+      "0.1.0",
+      "0.1.1"
+    ],
+    "paulvarache.taskfile-pipeline-task.taskfile-pipeline-task.31cd0453-55d2-4547-b0a3-c882cc6b6c4d": [
+      "0.1.0"
+    ],
+    "paulvarache.taskfile-pipeline-task.taskfile-pipeline-task.taskfile-pipeline-task": [
+      "0.1.0"
+    ],
+    "paulvarache.taskfile-pipeline-task.usetaskfile.31cd0453-55d2-4547-b0a3-c882cc6b6c4d": [
+      "0.1.0",
+      "0.1.1"
+    ],
+    "paulvarache.taskfile-pipeline-task.usetaskfile.usetaskfile": [
+      "0.1.0",
+      "0.1.1"
+    ],
+    "taskfile-pipeline-task": [
+      "0.1.0"
+    ],
+    "usetaskfile": [
+      "0.1.0",
+      "0.1.1"
+    ]
+  },
+  "warnings": []
+}

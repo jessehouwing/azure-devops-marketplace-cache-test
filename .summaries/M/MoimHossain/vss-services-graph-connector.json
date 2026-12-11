@@ -1,0 +1,126 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "MoimHossain",
+  "extension": "vss-services-graph-connector",
+  "sourceTree": "b4a293bbecca68fc2c4edd085fa3ba2c345c1311",
+  "tasks": {
+    "77506bc1-1162-4f10-b90e-5cb748c535e9": [
+      "0.125.0",
+      "0.126.0",
+      "1.0.0",
+      "1.1.0"
+    ],
+    "d362ff4c-b5bf-4125-b16f-247c50924073": [
+      "2.183.0",
+      "3.0.0",
+      "3.1.0",
+      "3.4.0"
+    ],
+    "e61350a0-21f9-4945-8826-cdafe64567a5": [
+      "0.1.0",
+      "0.2.0",
+      "0.3.0",
+      "0.4.0",
+      "0.5.0",
+      "0.7.0",
+      "0.8.0",
+      "0.9.0",
+      "0.10.0",
+      "1.0.0"
+    ],
+    "f3039a2d-78ff-4204-8e71-58f55ed036bb": [
+      "0.1.0",
+      "1.0.0"
+    ],
+    "graphdemotask": [
+      "0.1.0",
+      "0.2.0",
+      "0.3.0",
+      "0.4.0",
+      "0.5.0",
+      "0.7.0",
+      "0.8.0",
+      "0.9.0",
+      "0.10.0"
+    ],
+    "graphme": [
+      "2.183.0",
+      "3.0.0",
+      "3.1.0",
+      "3.4.0"
+    ],
+    "moimhossain.vss-services-graph-connector.mh.graph-connector-me.d362ff4c-b5bf-4125-b16f-247c50924073": [
+      "2.183.0",
+      "3.0.0",
+      "3.1.0",
+      "3.4.0"
+    ],
+    "moimhossain.vss-services-graph-connector.mh.graph-connector-me.graphme": [
+      "2.183.0",
+      "3.0.0",
+      "3.1.0",
+      "3.4.0"
+    ],
+    "moimhossain.vss-services-graph-connector.mh.graph-demo-task.e61350a0-21f9-4945-8826-cdafe64567a5": [
+      "0.1.0",
+      "0.2.0",
+      "0.3.0",
+      "0.4.0",
+      "0.5.0",
+      "0.7.0",
+      "0.8.0",
+      "0.9.0",
+      "0.10.0",
+      "1.0.0"
+    ],
+    "moimhossain.vss-services-graph-connector.mh.graph-demo-task.graphdemotask": [
+      "0.1.0",
+      "0.2.0",
+      "0.3.0",
+      "0.4.0",
+      "0.5.0",
+      "0.7.0",
+      "0.8.0",
+      "0.9.0",
+      "0.10.0"
+    ],
+    "moimhossain.vss-services-graph-connector.mh.graph-demo-task.postteamsmessageviagraph": [
+      "1.0.0"
+    ],
+    "moimhossain.vss-services-graph-connector.mh.graph-message-task.77506bc1-1162-4f10-b90e-5cb748c535e9": [
+      "0.125.0",
+      "0.126.0",
+      "1.0.0",
+      "1.1.0"
+    ],
+    "moimhossain.vss-services-graph-connector.mh.graph-message-task.postteamsmessage": [
+      "0.125.0",
+      "0.126.0",
+      "1.0.0",
+      "1.1.0"
+    ],
+    "moimhossain.vss-services-graph-connector.mh.send-message-teams-channel-task.f3039a2d-78ff-4204-8e71-58f55ed036bb": [
+      "0.1.0",
+      "1.0.0"
+    ],
+    "moimhossain.vss-services-graph-connector.mh.send-message-teams-channel-task.sendmessagetoteamschannel": [
+      "0.1.0",
+      "1.0.0"
+    ],
+    "postteamsmessage": [
+      "0.125.0",
+      "0.126.0",
+      "1.0.0",
+      "1.1.0"
+    ],
+    "postteamsmessageviagraph": [
+      "1.0.0"
+    ],
+    "sendmessagetoteamschannel": [
+      "0.1.0",
+      "1.0.0"
+    ]
+  },
+  "warnings": []
+}

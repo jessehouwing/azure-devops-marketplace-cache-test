@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "jeremyh-splunk",
+  "extension": "splunk-events",
+  "sourceTree": "eb169bd92940ab2947e91571d9838c3a6b2d0cd4",
+  "tasks": {
+    "5c1058b2-bc81-4fcb-afed-868d7ffde4a5": [
+      "0.0.7",
+      "0.0.11",
+      "0.0.12",
+      "0.0.13",
+      "0.0.17",
+      "0.0.18",
+      "0.0.19",
+      "0.0.20",
+      "0.0.21",
+      "0.0.22",
+      "0.10.0"
+    ],
+    "jeremyh-splunk.splunk-events.splunk-events.5c1058b2-bc81-4fcb-afed-868d7ffde4a5": [
+      "0.0.7",
+      "0.0.11",
+      "0.0.12",
+      "0.0.13",
+      "0.0.17",
+      "0.0.18",
+      "0.0.19",
+      "0.0.20",
+      "0.0.21",
+      "0.0.22",
+      "0.10.0"
+    ],
+    "jeremyh-splunk.splunk-events.splunk-events.splunk observability cloud": [
+      "0.0.7",
+      "0.0.11",
+      "0.10.0"
+    ],
+    "jeremyh-splunk.splunk-events.splunk-events.splunk observability cloud events": [
+      "0.0.12",
+      "0.0.13",
+      "0.0.17",
+      "0.0.18",
+      "0.0.19",
+      "0.0.20",
+      "0.0.21",
+      "0.0.22"
+    ],
+    "splunk observability cloud": [
+      "0.0.7",
+      "0.0.11",
+      "0.10.0"
+    ],
+    "splunk observability cloud events": [
+      "0.0.12",
+      "0.0.13",
+      "0.0.17",
+      "0.0.18",
+      "0.0.19",
+      "0.0.20",
+      "0.0.21",
+      "0.0.22"
+    ]
+  },
+  "warnings": []
+}

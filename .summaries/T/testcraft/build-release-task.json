@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "testcraft",
+  "extension": "build-release-task",
+  "sourceTree": "48789f8a31e8b74027dd7325010652e3154e34ee",
+  "tasks": {
+    "1fd114fb-f623-4c40-a8e8-2095b911a175": [
+      "0.2.0",
+      "0.3.0"
+    ],
+    "executetestsuite": [
+      "0.2.0",
+      "0.3.0"
+    ],
+    "testcraft.build-release-task.custom-build-release-task.1fd114fb-f623-4c40-a8e8-2095b911a175": [
+      "0.2.0",
+      "0.3.0"
+    ],
+    "testcraft.build-release-task.custom-build-release-task.executetestsuite": [
+      "0.2.0",
+      "0.3.0"
+    ]
+  },
+  "warnings": []
+}

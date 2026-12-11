@@ -1,0 +1,94 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "KurtLourens",
+  "extension": "aloisdenielfluttercopy",
+  "sourceTree": "ae2022c78d740c241cc5a48669f95c7c05674961",
+  "tasks": {
+    "10a2efb1-b922-4849-81de-bccd2537ccc1": [
+      "0.2.16"
+    ],
+    "10a2efb1-b922-4849-81de-bccd2537ccc3": [
+      "0.2.17",
+      "0.2.18",
+      "0.2.19"
+    ],
+    "6bee7ef4-7576-42da-b464-c654d0ef0cb2": [
+      "0.2.17",
+      "0.2.18",
+      "0.2.19"
+    ],
+    "6bee7ef4-7576-42da-b464-c654d0ef0cb9": [
+      "0.2.16"
+    ],
+    "fca8d27d-85f4-4d5d-a519-8d7a7edf15d5": [
+      "0.2.17",
+      "0.2.18",
+      "0.2.19"
+    ],
+    "fca8d27d-85f4-4d5d-a519-8d7a7edf15d7": [
+      "0.2.15"
+    ],
+    "flutterbuild": [
+      "0.2.16",
+      "0.2.17",
+      "0.2.18",
+      "0.2.19"
+    ],
+    "flutterinstall": [
+      "0.2.15",
+      "0.2.17",
+      "0.2.18",
+      "0.2.19"
+    ],
+    "fluttertest": [
+      "0.2.16",
+      "0.2.17",
+      "0.2.18",
+      "0.2.19"
+    ],
+    "kurtlourens.aloisdenielfluttercopy.flutter-build.10a2efb1-b922-4849-81de-bccd2537ccc1": [
+      "0.2.16"
+    ],
+    "kurtlourens.aloisdenielfluttercopy.flutter-build.10a2efb1-b922-4849-81de-bccd2537ccc3": [
+      "0.2.17",
+      "0.2.18",
+      "0.2.19"
+    ],
+    "kurtlourens.aloisdenielfluttercopy.flutter-build.flutterbuild": [
+      "0.2.16",
+      "0.2.17",
+      "0.2.18",
+      "0.2.19"
+    ],
+    "kurtlourens.aloisdenielfluttercopy.flutter-install.fca8d27d-85f4-4d5d-a519-8d7a7edf15d5": [
+      "0.2.17",
+      "0.2.18",
+      "0.2.19"
+    ],
+    "kurtlourens.aloisdenielfluttercopy.flutter-install.fca8d27d-85f4-4d5d-a519-8d7a7edf15d7": [
+      "0.2.15"
+    ],
+    "kurtlourens.aloisdenielfluttercopy.flutter-install.flutterinstall": [
+      "0.2.15",
+      "0.2.17",
+      "0.2.18",
+      "0.2.19"
+    ],
+    "kurtlourens.aloisdenielfluttercopy.flutter-test.6bee7ef4-7576-42da-b464-c654d0ef0cb2": [
+      "0.2.17",
+      "0.2.18",
+      "0.2.19"
+    ],
+    "kurtlourens.aloisdenielfluttercopy.flutter-test.6bee7ef4-7576-42da-b464-c654d0ef0cb9": [
+      "0.2.16"
+    ],
+    "kurtlourens.aloisdenielfluttercopy.flutter-test.fluttertest": [
+      "0.2.16",
+      "0.2.17",
+      "0.2.18",
+      "0.2.19"
+    ]
+  },
+  "warnings": []
+}

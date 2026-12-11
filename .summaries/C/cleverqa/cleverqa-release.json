@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "cleverqa",
+  "extension": "cleverqa-release",
+  "sourceTree": "56c149aba51eba05af8087209ff3d78a1b432424",
+  "tasks": {
+    "9fc5aac7-b588-4bf5-b7b2-bb05f614761c": [
+      "1.0.0",
+      "1.0.1",
+      "1.0.2"
+    ],
+    "cleverqa.cleverqa-release.declare-release-task.9fc5aac7-b588-4bf5-b7b2-bb05f614761c": [
+      "1.0.0",
+      "1.0.1",
+      "1.0.2"
+    ],
+    "cleverqa.cleverqa-release.declare-release-task.cleverqadeclarerelease": [
+      "1.0.0",
+      "1.0.1",
+      "1.0.2"
+    ],
+    "cleverqadeclarerelease": [
+      "1.0.0",
+      "1.0.1",
+      "1.0.2"
+    ]
+  },
+  "warnings": []
+}

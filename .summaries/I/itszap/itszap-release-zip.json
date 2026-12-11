@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "itszap",
+  "extension": "itszap-release-zip",
+  "sourceTree": "ab196afd5a0a92d8d79c1ddaecebd2be29288a00",
+  "tasks": {
+    "af2736a0-e189-11e5-8909-474652c774cb": [
+      "0.1.4"
+    ],
+    "itszap.itszap-release-zip.itszap-build-releasezip.af2736a0-e189-11e5-8909-474652c774cb": [
+      "0.1.4"
+    ],
+    "itszap.itszap-release-zip.itszap-build-releasezip.releasezip": [
+      "0.1.4"
+    ],
+    "releasezip": [
+      "0.1.4"
+    ]
+  },
+  "warnings": []
+}

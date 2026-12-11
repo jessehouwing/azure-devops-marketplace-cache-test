@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "TechFreak",
+  "extension": "TFADOScheduledWorkItemQuery",
+  "sourceTree": "2ad1df5c1fa9c39edaa858d6d451813c36f5c0b2",
+  "tasks": {
+    "6c8b8647-7ac2-41e2-aa10-68924eaa46c1": [
+      "0.91.0",
+      "0.92.0"
+    ],
+    "techfreak.tfadoscheduledworkitemquery.tfadoscheduledworkitemquery.6c8b8647-7ac2-41e2-aa10-68924eaa46c1": [
+      "0.91.0",
+      "0.92.0"
+    ],
+    "techfreak.tfadoscheduledworkitemquery.tfadoscheduledworkitemquery.tfadoscheduledworkitemquery": [
+      "0.91.0",
+      "0.92.0"
+    ],
+    "tfadoscheduledworkitemquery": [
+      "0.91.0",
+      "0.92.0"
+    ]
+  },
+  "warnings": []
+}

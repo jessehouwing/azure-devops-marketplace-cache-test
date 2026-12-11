@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "spontoreau",
+  "extension": "rust-vsts",
+  "sourceTree": "1a3eaba48ab3566bd1b2f28563ef5d410d0bb284",
+  "tasks": {
+    "186585e2-87f4-43af-9224-6aa5298a1c5a": [
+      "1.0.0"
+    ],
+    "591c95b8-517f-41bd-807e-4de6a95cee24": [
+      "1.0.0"
+    ],
+    "9a42f43b-1191-4139-a980-32915814b378": [
+      "1.0.0"
+    ],
+    "cargo": [
+      "1.0.0"
+    ],
+    "e9db5036-d9c9-4a13-bef0-9cf5cff5f6e3": [
+      "1.0.0"
+    ],
+    "rust": [
+      "1.0.0"
+    ],
+    "rustc": [
+      "1.0.0"
+    ],
+    "rustup": [
+      "1.0.0"
+    ],
+    "spontoreau.rust-vsts.rust-cargo.591c95b8-517f-41bd-807e-4de6a95cee24": [
+      "1.0.0"
+    ],
+    "spontoreau.rust-vsts.rust-cargo.cargo": [
+      "1.0.0"
+    ],
+    "spontoreau.rust-vsts.rust-install.186585e2-87f4-43af-9224-6aa5298a1c5a": [
+      "1.0.0"
+    ],
+    "spontoreau.rust-vsts.rust-install.rust": [
+      "1.0.0"
+    ],
+    "spontoreau.rust-vsts.rust-rustc.9a42f43b-1191-4139-a980-32915814b378": [
+      "1.0.0"
+    ],
+    "spontoreau.rust-vsts.rust-rustc.rustc": [
+      "1.0.0"
+    ],
+    "spontoreau.rust-vsts.rust-rustup.e9db5036-d9c9-4a13-bef0-9cf5cff5f6e3": [
+      "1.0.0"
+    ],
+    "spontoreau.rust-vsts.rust-rustup.rustup": [
+      "1.0.0"
+    ]
+  },
+  "warnings": []
+}

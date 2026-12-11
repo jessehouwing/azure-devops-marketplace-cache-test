@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "ZeenyxTechSupport",
+  "extension": "ascentialtest-run-task",
+  "sourceTree": "051c8752441d04da3a5cc1b1fb88b3da8ecc4de5",
+  "tasks": {
+    "61921f48-c477-43f5-ae7d-26130ab69276": [
+      "1.0.0"
+    ],
+    "ascentialtestrun": [
+      "1.0.0"
+    ],
+    "zeenyxtechsupport.ascentialtest-run-task.custom-ascentialtest-run-task.61921f48-c477-43f5-ae7d-26130ab69276": [
+      "1.0.0"
+    ],
+    "zeenyxtechsupport.ascentialtest-run-task.custom-ascentialtest-run-task.ascentialtestrun": [
+      "1.0.0"
+    ]
+  },
+  "warnings": []
+}

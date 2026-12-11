@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "KriefMikael",
+  "extension": "githubtools",
+  "sourceTree": "67737840693243a09cf2aa7917badfa1ce3adb4e",
+  "tasks": {
+    "1c3396d6-5af6-4ccc-8169-199ec6541d23": [
+      "0.0.36",
+      "1.0.0",
+      "1.3.0"
+    ],
+    "ee9bfef8-23d5-460f-8147-9f2ed18828f4": [
+      "0.2.7",
+      "1.0.0",
+      "1.1.0",
+      "1.4.0"
+    ],
+    "githubrelease": [
+      "0.0.36",
+      "1.0.0",
+      "1.3.0"
+    ],
+    "githubtag": [
+      "0.2.7",
+      "1.0.0",
+      "1.1.0",
+      "1.4.0"
+    ],
+    "kriefmikael.githubtools.githubrelease.1c3396d6-5af6-4ccc-8169-199ec6541d23": [
+      "0.0.36",
+      "1.0.0",
+      "1.3.0"
+    ],
+    "kriefmikael.githubtools.githubrelease.githubrelease": [
+      "0.0.36",
+      "1.0.0",
+      "1.3.0"
+    ],
+    "kriefmikael.githubtools.githubtag.ee9bfef8-23d5-460f-8147-9f2ed18828f4": [
+      "0.2.7",
+      "1.0.0",
+      "1.1.0",
+      "1.4.0"
+    ],
+    "kriefmikael.githubtools.githubtag.githubtag": [
+      "0.2.7",
+      "1.0.0",
+      "1.1.0",
+      "1.4.0"
+    ]
+  },
+  "warnings": []
+}

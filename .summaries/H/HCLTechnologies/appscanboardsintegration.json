@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "HCLTechnologies",
+  "extension": "appscanboardsintegration",
+  "sourceTree": "c0d6d08eb8a3d2c268e67865680973b7ad4ea7f6",
+  "tasks": {
+    "appscanboardsintegrationtask": [
+      "1.0.0",
+      "1.1.0"
+    ],
+    "bb250447-08c7-4368-a5a9-18f1c2f908e0": [
+      "1.0.0",
+      "1.1.0"
+    ],
+    "hcltechnologies.appscanboardsintegration.appscanboardsintegrationtask.appscanboardsintegrationtask": [
+      "1.0.0",
+      "1.1.0"
+    ],
+    "hcltechnologies.appscanboardsintegration.appscanboardsintegrationtask.bb250447-08c7-4368-a5a9-18f1c2f908e0": [
+      "1.0.0",
+      "1.1.0"
+    ]
+  },
+  "warnings": []
+}

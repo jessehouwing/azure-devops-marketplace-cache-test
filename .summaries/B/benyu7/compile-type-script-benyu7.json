@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "benyu7",
+  "extension": "compile-type-script-benyu7",
+  "sourceTree": "3b2300772fdb72ea95551912059d35497cc433df",
+  "tasks": {
+    "3814bc81-9bbd-4930-b305-c377a6d6fee6": [
+      "0.0.2"
+    ],
+    "benyu7.compile-type-script-benyu7.compile-type-script-benyu7-task.compile-type-script-benyu7": [
+      "0.0.1",
+      "0.0.4",
+      "0.0.10",
+      "1.0.0",
+      "1.0.1",
+      "1.0.2"
+    ],
+    "benyu7.compile-type-script-benyu7.compile-type-script-benyu7-task.ed6c83d8-4120-4d2b-94b1-3fcc054bcabe": [
+      "0.0.1",
+      "0.0.4",
+      "0.0.10",
+      "1.0.0",
+      "1.0.1",
+      "1.0.2"
+    ],
+    "benyu7.compile-type-script-benyu7.compile-type-script-task.3814bc81-9bbd-4930-b305-c377a6d6fee6": [
+      "0.0.2"
+    ],
+    "benyu7.compile-type-script-benyu7.compile-type-script-task.compile-type-script": [
+      "0.0.2"
+    ],
+    "compile-type-script": [
+      "0.0.2"
+    ],
+    "compile-type-script-benyu7": [
+      "0.0.1",
+      "0.0.4",
+      "0.0.10",
+      "1.0.0",
+      "1.0.1",
+      "1.0.2"
+    ],
+    "ed6c83d8-4120-4d2b-94b1-3fcc054bcabe": [
+      "0.0.1",
+      "0.0.4",
+      "0.0.10",
+      "1.0.0",
+      "1.0.1",
+      "1.0.2"
+    ]
+  },
+  "warnings": []
+}

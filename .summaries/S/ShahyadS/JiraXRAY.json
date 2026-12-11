@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "ShahyadS",
+  "extension": "JiraXRAY",
+  "sourceTree": "19c8aa4d6dc9705a72505148131e2d0631bba641",
+  "tasks": {
+    "e3b4134f-8d45-4c85-bdc8-109cafe578f5": [
+      "0.0.5"
+    ],
+    "publishjiraxray": [
+      "0.0.5"
+    ],
+    "shahyads.jiraxray.publishjiraxray.e3b4134f-8d45-4c85-bdc8-109cafe578f5": [
+      "0.0.5"
+    ],
+    "shahyads.jiraxray.publishjiraxray.publishjiraxray": [
+      "0.0.5"
+    ]
+  },
+  "warnings": []
+}

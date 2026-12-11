@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "Stackify",
+  "extension": "build-release-task",
+  "sourceTree": "2efff4755352881e1c9480ab86516b7688645134",
+  "tasks": {
+    "574f4e45-56f1-4b37-bf2e-d32f59389970": [
+      "1.0.0"
+    ],
+    "stackify.build-release-task.stackify-deployment-task.574f4e45-56f1-4b37-bf2e-d32f59389970": [
+      "1.0.0"
+    ],
+    "stackify.build-release-task.stackify-deployment-task.stackifydeployment": [
+      "1.0.0"
+    ],
+    "stackifydeployment": [
+      "1.0.0"
+    ]
+  },
+  "warnings": []
+}

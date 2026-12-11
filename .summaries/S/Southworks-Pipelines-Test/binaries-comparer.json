@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "Southworks-Pipelines-Test",
+  "extension": "binaries-comparer",
+  "sourceTree": "05d716575f387550388a18a137f5062c2f0e120a",
+  "tasks": {
+    "4aa721b6-bcc8-4cb1-8112-68fe462d2383": [
+      "0.2.2"
+    ],
+    "binaries-comparer": [
+      "0.2.2"
+    ],
+    "southworks-pipelines-test.binaries-comparer.custom-build-release-task.4aa721b6-bcc8-4cb1-8112-68fe462d2383": [
+      "0.2.2"
+    ],
+    "southworks-pipelines-test.binaries-comparer.custom-build-release-task.binaries-comparer": [
+      "0.2.2"
+    ]
+  },
+  "warnings": []
+}

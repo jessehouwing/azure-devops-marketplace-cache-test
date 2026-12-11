@@ -1,0 +1,186 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "ZohoCorporationPrivateLimited",
+  "extension": "ZohoSprints",
+  "sourceTree": "313fe74ecbe815a43b10181b058cf8e4ff99d706",
+  "tasks": {
+    "011b3046-0816-45da-b3f3-473a0fcda720": [
+      "1.0.0",
+      "1.188.0"
+    ],
+    "052ed06f-7010-46f8-a0cc-64190333e93a": [
+      "1.0.0",
+      "1.188.0"
+    ],
+    "1eaa2ac9-945f-4da1-9897-eb2b74f14c00": [
+      "1.0.0",
+      "1.188.0"
+    ],
+    "32e36aab-2270-4aa0-a09b-566f21403e91": [
+      "1.0.0",
+      "1.188.0"
+    ],
+    "6b4991b5-d0b1-4e2a-a6de-0d92d7cc5812": [
+      "1.1.0",
+      "1.188.0"
+    ],
+    "9503bec6-b4f2-4d8b-a60a-bee137bb190f": [
+      "1.0.0",
+      "1.188.0"
+    ],
+    "a0cea86d-5dc4-4df4-bbf7-1940642467c2": [
+      "1.0.0",
+      "1.188.0"
+    ],
+    "b1c93e62-5cbd-4d4d-9cba-3b1185f26fb2": [
+      "1.0.0",
+      "1.188.0"
+    ],
+    "f4e98b01-a1a2-45c5-a210-4cc164d972bf": [
+      "1.0.0",
+      "1.188.0"
+    ],
+    "f5c1f3e8-45a3-4c62-8c78-a73fbdf65ef3": [
+      "1.1.0",
+      "1.188.0"
+    ],
+    "fe23a1da-48da-418d-a547-baf81f9d7f70": [
+      "1.0.0",
+      "1.188.0"
+    ],
+    "zohocorporationprivatelimited.zohosprints.zohosprints-additemcomment-task.b1c93e62-5cbd-4d4d-9cba-3b1185f26fb2": [
+      "1.0.0",
+      "1.188.0"
+    ],
+    "zohocorporationprivatelimited.zohosprints.zohosprints-additemcomment-task.zohosprintsadditemcommentv0": [
+      "1.0.0",
+      "1.188.0"
+    ],
+    "zohocorporationprivatelimited.zohosprints.zs-addfeedstatus-task.a0cea86d-5dc4-4df4-bbf7-1940642467c2": [
+      "1.0.0",
+      "1.188.0"
+    ],
+    "zohocorporationprivatelimited.zohosprints.zs-addfeedstatus-task.zohosprintsaddfeedstatusv0": [
+      "1.0.0",
+      "1.188.0"
+    ],
+    "zohocorporationprivatelimited.zohosprints.zs-additem-task.011b3046-0816-45da-b3f3-473a0fcda720": [
+      "1.0.0",
+      "1.188.0"
+    ],
+    "zohocorporationprivatelimited.zohosprints.zs-additem-task.zohosprintscreateitemv0": [
+      "1.0.0",
+      "1.188.0"
+    ],
+    "zohocorporationprivatelimited.zohosprints.zs-addsprint-task.f5c1f3e8-45a3-4c62-8c78-a73fbdf65ef3": [
+      "1.1.0",
+      "1.188.0"
+    ],
+    "zohocorporationprivatelimited.zohosprints.zs-addsprint-task.zohosprintscreatesprintv0": [
+      "1.1.0",
+      "1.188.0"
+    ],
+    "zohocorporationprivatelimited.zohosprints.zs-addsprintscomment-task.9503bec6-b4f2-4d8b-a60a-bee137bb190f": [
+      "1.0.0",
+      "1.188.0"
+    ],
+    "zohocorporationprivatelimited.zohosprints.zs-addsprintscomment-task.zohosprintsaddsprintcommentv0": [
+      "1.0.0",
+      "1.188.0"
+    ],
+    "zohocorporationprivatelimited.zohosprints.zs-completesprint-task.f4e98b01-a1a2-45c5-a210-4cc164d972bf": [
+      "1.0.0",
+      "1.188.0"
+    ],
+    "zohocorporationprivatelimited.zohosprints.zs-completesprint-task.zohosprintscompletesprintv0": [
+      "1.0.0",
+      "1.188.0"
+    ],
+    "zohocorporationprivatelimited.zohosprints.zs-createrelease-task.052ed06f-7010-46f8-a0cc-64190333e93a": [
+      "1.0.0",
+      "1.188.0"
+    ],
+    "zohocorporationprivatelimited.zohosprints.zs-createrelease-task.zohosprintscreatereleasev0": [
+      "1.0.0",
+      "1.188.0"
+    ],
+    "zohocorporationprivatelimited.zohosprints.zs-startsprint-task.fe23a1da-48da-418d-a547-baf81f9d7f70": [
+      "1.0.0",
+      "1.188.0"
+    ],
+    "zohocorporationprivatelimited.zohosprints.zs-startsprint-task.zohosprintsstartsprintv0": [
+      "1.0.0",
+      "1.188.0"
+    ],
+    "zohocorporationprivatelimited.zohosprints.zs-updateitem-task.32e36aab-2270-4aa0-a09b-566f21403e91": [
+      "1.0.0",
+      "1.188.0"
+    ],
+    "zohocorporationprivatelimited.zohosprints.zs-updateitem-task.zohosprintsupdateitemfieldsv0": [
+      "1.0.0",
+      "1.188.0"
+    ],
+    "zohocorporationprivatelimited.zohosprints.zs-updaterelease-task.1eaa2ac9-945f-4da1-9897-eb2b74f14c00": [
+      "1.0.0",
+      "1.188.0"
+    ],
+    "zohocorporationprivatelimited.zohosprints.zs-updaterelease-task.zohosprintsupdatereleasev0": [
+      "1.0.0",
+      "1.188.0"
+    ],
+    "zohocorporationprivatelimited.zohosprints.zs-updatesprint-task.6b4991b5-d0b1-4e2a-a6de-0d92d7cc5812": [
+      "1.1.0",
+      "1.188.0"
+    ],
+    "zohocorporationprivatelimited.zohosprints.zs-updatesprint-task.zohosprintsupdatesprintv0": [
+      "1.1.0",
+      "1.188.0"
+    ],
+    "zohosprintsaddfeedstatusv0": [
+      "1.0.0",
+      "1.188.0"
+    ],
+    "zohosprintsadditemcommentv0": [
+      "1.0.0",
+      "1.188.0"
+    ],
+    "zohosprintsaddsprintcommentv0": [
+      "1.0.0",
+      "1.188.0"
+    ],
+    "zohosprintscompletesprintv0": [
+      "1.0.0",
+      "1.188.0"
+    ],
+    "zohosprintscreateitemv0": [
+      "1.0.0",
+      "1.188.0"
+    ],
+    "zohosprintscreatereleasev0": [
+      "1.0.0",
+      "1.188.0"
+    ],
+    "zohosprintscreatesprintv0": [
+      "1.1.0",
+      "1.188.0"
+    ],
+    "zohosprintsstartsprintv0": [
+      "1.0.0",
+      "1.188.0"
+    ],
+    "zohosprintsupdateitemfieldsv0": [
+      "1.0.0",
+      "1.188.0"
+    ],
+    "zohosprintsupdatereleasev0": [
+      "1.0.0",
+      "1.188.0"
+    ],
+    "zohosprintsupdatesprintv0": [
+      "1.1.0",
+      "1.188.0"
+    ]
+  },
+  "warnings": []
+}

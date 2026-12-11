@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "BalaMuraliKrishna",
+  "extension": "SecureFileTask",
+  "sourceTree": "b531c3e42c7692815d7d03f88d6e4c38c512ae50",
+  "tasks": {
+    "53ae5081-c40d-434c-9c22-82842c499065": [
+      "0.0.16"
+    ],
+    "balamuralikrishna.securefiletask.securefiletask.53ae5081-c40d-434c-9c22-82842c499065": [
+      "0.0.16"
+    ],
+    "balamuralikrishna.securefiletask.securefiletask.securefiletask": [
+      "0.0.16"
+    ],
+    "securefiletask": [
+      "0.0.16"
+    ]
+  },
+  "warnings": []
+}

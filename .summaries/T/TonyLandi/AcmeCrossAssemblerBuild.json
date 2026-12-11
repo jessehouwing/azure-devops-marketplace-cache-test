@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "TonyLandi",
+  "extension": "AcmeCrossAssemblerBuild",
+  "sourceTree": "fc09928e47d9f08deee02487f46dd2d80de35bbd",
+  "tasks": {
+    "acmecrossassemblerbuild": [
+      "0.1.0",
+      "0.2.0",
+      "0.3.2"
+    ],
+    "d44d30a8-0a8c-4b9b-a8b7-78e12a9f7cc6": [
+      "0.1.0",
+      "0.2.0",
+      "0.3.2"
+    ],
+    "tonylandi.acmecrossassemblerbuild.custom-build-release-task.acmecrossassemblerbuild": [
+      "0.1.0",
+      "0.2.0",
+      "0.3.2"
+    ],
+    "tonylandi.acmecrossassemblerbuild.custom-build-release-task.d44d30a8-0a8c-4b9b-a8b7-78e12a9f7cc6": [
+      "0.1.0",
+      "0.2.0",
+      "0.3.2"
+    ]
+  },
+  "warnings": []
+}

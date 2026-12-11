@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "cse-nyc",
+  "extension": "install-r-packages",
+  "sourceTree": "d4df7ba1d6f206331aa57436aaf8340a2c4ee5d1",
+  "tasks": {
+    "cse-nyc.install-r-packages.install-r-packages-task.f0a8bf98-7761-4789-96b1-a59f1812d61a": [
+      "1.0.0",
+      "1.0.1"
+    ],
+    "cse-nyc.install-r-packages.install-r-packages-task.installrpackages": [
+      "1.0.0",
+      "1.0.1"
+    ],
+    "f0a8bf98-7761-4789-96b1-a59f1812d61a": [
+      "1.0.0",
+      "1.0.1"
+    ],
+    "installrpackages": [
+      "1.0.0",
+      "1.0.1"
+    ]
+  },
+  "warnings": []
+}

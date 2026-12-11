@@ -1,0 +1,94 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "DurgaprasadKatari",
+  "extension": "DataMover",
+  "sourceTree": "a6bd6009bf9ccb394b199966bd25cf233f4b51e5",
+  "tasks": {
+    "07fc07dd-a320-48a6-94a8-5b427a891f99": [
+      "1.1.0",
+      "1.2.0",
+      "1.3.0"
+    ],
+    "62c7427a-86cc-4f72-b02e-8056c6c8ea29": [
+      "1.2.0",
+      "1.3.0",
+      "1.5.0",
+      "1.6.0",
+      "1.7.0",
+      "1.8.0",
+      "1.8.1",
+      "1.8.2"
+    ],
+    "ae938343-9067-4562-83e8-8313eb802536": [
+      "1.1.0",
+      "1.1.1",
+      "1.1.2",
+      "1.1.3"
+    ],
+    "datamover": [
+      "1.2.0",
+      "1.3.0",
+      "1.5.0",
+      "1.6.0",
+      "1.7.0",
+      "1.8.0",
+      "1.8.1",
+      "1.8.2"
+    ],
+    "deleteoptionsetvalue": [
+      "1.1.0",
+      "1.1.1",
+      "1.1.2",
+      "1.1.3"
+    ],
+    "durgaprasadkatari.datamover.datamover.62c7427a-86cc-4f72-b02e-8056c6c8ea29": [
+      "1.2.0",
+      "1.3.0",
+      "1.5.0",
+      "1.6.0",
+      "1.7.0",
+      "1.8.0",
+      "1.8.1",
+      "1.8.2"
+    ],
+    "durgaprasadkatari.datamover.datamover.datamover": [
+      "1.2.0",
+      "1.3.0",
+      "1.5.0",
+      "1.6.0",
+      "1.7.0",
+      "1.8.0",
+      "1.8.1",
+      "1.8.2"
+    ],
+    "durgaprasadkatari.datamover.deleteoptionsetvalue.ae938343-9067-4562-83e8-8313eb802536": [
+      "1.1.0",
+      "1.1.1",
+      "1.1.2",
+      "1.1.3"
+    ],
+    "durgaprasadkatari.datamover.deleteoptionsetvalue.deleteoptionsetvalue": [
+      "1.1.0",
+      "1.1.1",
+      "1.1.2",
+      "1.1.3"
+    ],
+    "durgaprasadkatari.datamover.syncteamroles.07fc07dd-a320-48a6-94a8-5b427a891f99": [
+      "1.1.0",
+      "1.2.0",
+      "1.3.0"
+    ],
+    "durgaprasadkatari.datamover.syncteamroles.syncteamroles": [
+      "1.1.0",
+      "1.2.0",
+      "1.3.0"
+    ],
+    "syncteamroles": [
+      "1.1.0",
+      "1.2.0",
+      "1.3.0"
+    ]
+  },
+  "warnings": []
+}

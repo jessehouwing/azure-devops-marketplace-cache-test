@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "llima",
+  "extension": "stack-board",
+  "sourceTree": "1f72f404d392ab52104a66f45566d510e12c0a02",
+  "tasks": {
+    "3d60564b-919d-40f0-aef7-b1703706b8ef": [
+      "0.0.23",
+      "0.0.24"
+    ],
+    "e73624b0-a7b6-4f80-a237-12c585741992": [
+      "0.0.1",
+      "0.0.2"
+    ],
+    "llima.stack-board.stack-board-replaces.e73624b0-a7b6-4f80-a237-12c585741992": [
+      "0.0.1",
+      "0.0.2"
+    ],
+    "llima.stack-board.stack-board-replaces.stack-board-replaces": [
+      "0.0.1",
+      "0.0.2"
+    ],
+    "llima.stack-board.stack-board-repos.3d60564b-919d-40f0-aef7-b1703706b8ef": [
+      "0.0.23",
+      "0.0.24"
+    ],
+    "llima.stack-board.stack-board-repos.stack-board-repos": [
+      "0.0.23",
+      "0.0.24"
+    ],
+    "stack-board-replaces": [
+      "0.0.1",
+      "0.0.2"
+    ],
+    "stack-board-repos": [
+      "0.0.23",
+      "0.0.24"
+    ]
+  },
+  "warnings": []
+}

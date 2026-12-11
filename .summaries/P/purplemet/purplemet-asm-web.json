@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "purplemet",
+  "extension": "purplemet-asm-web",
+  "sourceTree": "69bccbc627ae4695b0fadde908f4204e25568ed9",
+  "tasks": {
+    "06fac377-a897-4e34-b32b-a4e46cb3d865": [
+      "1.0.0"
+    ],
+    "purplemet.purplemet-asm-web.purplemet-analyze-task.06fac377-a897-4e34-b32b-a4e46cb3d865": [
+      "1.0.0"
+    ],
+    "purplemet.purplemet-asm-web.purplemet-analyze-task.purplemetanalyze": [
+      "1.0.0"
+    ],
+    "purplemetanalyze": [
+      "1.0.0"
+    ]
+  },
+  "warnings": []
+}

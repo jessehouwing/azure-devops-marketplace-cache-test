@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "chrismason",
+  "extension": "vsts-docfxtasks",
+  "sourceTree": "8e3b3e70d48ae6f5eac535214883f44b0d60045f",
+  "tasks": {
+    "chrismason.vsts-docfxtasks.docfx-extension-build-task.docfxtask": [
+      "0.1.18",
+      "0.1.19"
+    ],
+    "chrismason.vsts-docfxtasks.docfx-extension-build-task.e0923c33-09f9-43a0-a8af-86b7d0d76b03": [
+      "0.1.18",
+      "0.1.19"
+    ],
+    "docfxtask": [
+      "0.1.18",
+      "0.1.19"
+    ],
+    "e0923c33-09f9-43a0-a8af-86b7d0d76b03": [
+      "0.1.18",
+      "0.1.19"
+    ]
+  },
+  "warnings": []
+}

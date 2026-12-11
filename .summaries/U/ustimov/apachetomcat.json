@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "ustimov",
+  "extension": "apachetomcat",
+  "sourceTree": "3519c122ef64c18a4d2a6a361fc3b6943e860bac",
+  "tasks": {
+    "5d93dbe2-e57f-4b7c-a872-1e6b80a01905": [
+      "1.1.0",
+      "2.0.0",
+      "2.1.0",
+      "2.2.0",
+      "2.3.0"
+    ],
+    "tomcatdeployment": [
+      "1.1.0"
+    ],
+    "tomcatparalleldeployment": [
+      "2.0.0",
+      "2.1.0",
+      "2.2.0",
+      "2.3.0"
+    ],
+    "ustimov.apachetomcat.tomcatdeployment-task.5d93dbe2-e57f-4b7c-a872-1e6b80a01905": [
+      "1.1.0",
+      "2.0.0",
+      "2.1.0",
+      "2.2.0",
+      "2.3.0"
+    ],
+    "ustimov.apachetomcat.tomcatdeployment-task.tomcatdeployment": [
+      "1.1.0"
+    ],
+    "ustimov.apachetomcat.tomcatdeployment-task.tomcatparalleldeployment": [
+      "2.0.0",
+      "2.1.0",
+      "2.2.0",
+      "2.3.0"
+    ]
+  },
+  "warnings": []
+}

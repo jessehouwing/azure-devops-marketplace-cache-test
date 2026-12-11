@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "DrewLewis",
+  "extension": "Accessibility",
+  "sourceTree": "bd8e43ed678c5bfc67bf2b5dec864d80612c33b5",
+  "tasks": {
+    "771c4141-8267-4c23-8297-b4fa9d214859": [
+      "0.36.0",
+      "1.5.0",
+      "1.7.0",
+      "1.8.0"
+    ],
+    "accessibilitychecker": [
+      "0.32.0",
+      "0.33.0",
+      "0.36.0",
+      "1.5.0",
+      "1.7.0",
+      "1.8.0"
+    ],
+    "c363ac97-bccf-4d9b-a193-cbe01c4a33f1": [
+      "0.32.0",
+      "0.33.0",
+      "0.36.0"
+    ],
+    "drewlewis.accessibility.accessibilitychecker.771c4141-8267-4c23-8297-b4fa9d214859": [
+      "0.36.0",
+      "1.5.0",
+      "1.7.0",
+      "1.8.0"
+    ],
+    "drewlewis.accessibility.accessibilitychecker.accessibilitychecker": [
+      "0.36.0",
+      "1.5.0",
+      "1.7.0",
+      "1.8.0"
+    ],
+    "drewlewis.accessibility.hellobuildtask.accessibilitychecker": [
+      "0.32.0",
+      "0.33.0",
+      "0.36.0"
+    ],
+    "drewlewis.accessibility.hellobuildtask.c363ac97-bccf-4d9b-a193-cbe01c4a33f1": [
+      "0.32.0",
+      "0.33.0",
+      "0.36.0"
+    ]
+  },
+  "warnings": []
+}

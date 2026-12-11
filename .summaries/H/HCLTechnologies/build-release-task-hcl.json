@@ -1,0 +1,154 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "HCLTechnologies",
+  "extension": "build-release-task-hcl",
+  "sourceTree": "ee2e33aafbd826083e4d338a88ad573ab4b1419e",
+  "tasks": {
+    "024aa468-2b5f-47a9-8de2-68487e01ade1": [
+      "0.1.0",
+      "0.3.0",
+      "0.6.0",
+      "0.7.0",
+      "0.8.0",
+      "1.9.2",
+      "2.10.2"
+    ],
+    "46f0ed50-30cc-45e7-9826-b5d57a385c8e": [
+      "0.1.1",
+      "0.4.1",
+      "0.5.1",
+      "0.7.1",
+      "0.9.1",
+      "1.11.3",
+      "2.13.4"
+    ],
+    "5ea8b444-ad35-477d-b4f6-f5665b02900f": [
+      "0.1.1",
+      "0.3.1",
+      "0.4.1",
+      "0.5.1",
+      "0.6.1",
+      "1.7.2",
+      "2.8.2"
+    ],
+    "a62bab45-9480-40ef-b52b-cb7c60a030de": [
+      "0.17.1",
+      "0.18.1",
+      "0.20.1",
+      "0.21.1",
+      "1.2.1",
+      "1.4.3",
+      "2.5.3"
+    ],
+    "hclonetestapitask": [
+      "0.1.1",
+      "0.3.1",
+      "0.4.1",
+      "0.5.1",
+      "0.6.1",
+      "1.7.2",
+      "2.8.2"
+    ],
+    "hclonetestperformancetask": [
+      "0.1.0",
+      "0.3.0",
+      "0.6.0",
+      "0.7.0",
+      "0.8.0",
+      "1.9.2",
+      "2.10.2"
+    ],
+    "hclonetestuitask": [
+      "0.1.1",
+      "0.4.1",
+      "0.5.1",
+      "0.7.1",
+      "0.9.1",
+      "1.11.3",
+      "2.13.4"
+    ],
+    "hcltechnologies.build-release-task-hcl.onetestapi.5ea8b444-ad35-477d-b4f6-f5665b02900f": [
+      "0.1.1",
+      "0.3.1",
+      "0.4.1",
+      "0.5.1",
+      "0.6.1",
+      "1.7.2",
+      "2.8.2"
+    ],
+    "hcltechnologies.build-release-task-hcl.onetestapi.hclonetestapitask": [
+      "0.1.1",
+      "0.3.1",
+      "0.4.1",
+      "0.5.1",
+      "0.6.1",
+      "1.7.2",
+      "2.8.2"
+    ],
+    "hcltechnologies.build-release-task-hcl.onetestperformance.024aa468-2b5f-47a9-8de2-68487e01ade1": [
+      "0.1.0",
+      "0.3.0",
+      "0.6.0",
+      "0.7.0",
+      "0.8.0",
+      "1.9.2",
+      "2.10.2"
+    ],
+    "hcltechnologies.build-release-task-hcl.onetestperformance.hclonetestperformancetask": [
+      "0.1.0",
+      "0.3.0",
+      "0.6.0",
+      "0.7.0",
+      "0.8.0",
+      "1.9.2",
+      "2.10.2"
+    ],
+    "hcltechnologies.build-release-task-hcl.onetestserver.a62bab45-9480-40ef-b52b-cb7c60a030de": [
+      "0.17.1",
+      "0.18.1",
+      "0.20.1",
+      "0.21.1",
+      "1.2.1",
+      "1.4.3",
+      "2.5.3"
+    ],
+    "hcltechnologies.build-release-task-hcl.onetestserver.otstask": [
+      "0.17.1",
+      "0.18.1",
+      "0.20.1",
+      "0.21.1",
+      "1.2.1",
+      "1.4.3",
+      "2.5.3"
+    ],
+    "hcltechnologies.build-release-task-hcl.onetestui.46f0ed50-30cc-45e7-9826-b5d57a385c8e": [
+      "0.1.1",
+      "0.4.1",
+      "0.5.1",
+      "0.7.1",
+      "0.9.1",
+      "1.11.3",
+      "2.13.4"
+    ],
+    "hcltechnologies.build-release-task-hcl.onetestui.hclonetestuitask": [
+      "0.1.1",
+      "0.4.1",
+      "0.5.1",
+      "0.7.1",
+      "0.9.1",
+      "1.11.3",
+      "2.13.4"
+    ],
+    "otstask": [
+      "0.17.1",
+      "0.18.1",
+      "0.20.1",
+      "0.21.1",
+      "1.2.1",
+      "1.4.3",
+      "2.5.3"
+    ]
+  },
+  "warnings": []
+}

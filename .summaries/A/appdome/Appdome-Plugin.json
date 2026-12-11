@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "appdome",
+  "extension": "Appdome-Plugin",
+  "sourceTree": "049df98fb08dde45ddcee37a2f7f9d4184df503d",
+  "tasks": {
+    "0921a031-f037-4ad2-97bd-7d4abde94efa": [
+      "0.1.2",
+      "0.2.0",
+      "0.2.1",
+      "0.3.0",
+      "0.4.0",
+      "0.5.0",
+      "0.6.0",
+      "0.7.0",
+      "0.7.1",
+      "0.7.2"
+    ],
+    "appdome.appdome-plugin.build2secure.0921a031-f037-4ad2-97bd-7d4abde94efa": [
+      "0.1.2",
+      "0.2.0",
+      "0.2.1",
+      "0.3.0",
+      "0.4.0",
+      "0.5.0",
+      "0.6.0",
+      "0.7.0",
+      "0.7.1",
+      "0.7.2"
+    ],
+    "appdome.appdome-plugin.build2secure.build-2secure": [
+      "0.1.2",
+      "0.2.0",
+      "0.2.1",
+      "0.3.0",
+      "0.4.0",
+      "0.5.0",
+      "0.6.0",
+      "0.7.0",
+      "0.7.1",
+      "0.7.2"
+    ],
+    "appdome.appdome-plugin.build2secure.build2secure": [
+      "0.1.2"
+    ],
+    "build-2secure": [
+      "0.1.2",
+      "0.2.0",
+      "0.2.1",
+      "0.3.0",
+      "0.4.0",
+      "0.5.0",
+      "0.6.0",
+      "0.7.0",
+      "0.7.1",
+      "0.7.2"
+    ],
+    "build2secure": [
+      "0.1.2"
+    ]
+  },
+  "warnings": []
+}

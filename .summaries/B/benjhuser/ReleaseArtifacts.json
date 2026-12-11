@@ -1,0 +1,98 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "benjhuser",
+  "extension": "ReleaseArtifacts",
+  "sourceTree": "061742d86cdbbd2fb18e27d9a09ed7e3acbf029e",
+  "tasks": {
+    "15842bb5-6315-4dfe-bf93-c876be6ccb08": [
+      "1.0.0",
+      "1.0.1",
+      "1.0.2",
+      "1.0.3",
+      "1.0.5",
+      "1.0.6",
+      "1.0.7",
+      "1.1.0"
+    ],
+    "6dcbfeae-7739-47ad-9509-daad4171f83b": [
+      "1.0.0",
+      "1.0.1",
+      "1.0.2",
+      "1.0.3",
+      "1.0.5",
+      "1.1.2",
+      "1.1.6",
+      "1.1.7",
+      "1.2.0",
+      "1.3.0"
+    ],
+    "benjhuser.releaseartifacts.downloadreleaseartifact.6dcbfeae-7739-47ad-9509-daad4171f83b": [
+      "1.0.0",
+      "1.0.1",
+      "1.0.2",
+      "1.0.3",
+      "1.0.5",
+      "1.1.2",
+      "1.1.6",
+      "1.1.7",
+      "1.2.0",
+      "1.3.0"
+    ],
+    "benjhuser.releaseartifacts.downloadreleaseartifact.downloadreleaseartifact": [
+      "1.0.0",
+      "1.0.1",
+      "1.0.2",
+      "1.0.3",
+      "1.0.5",
+      "1.1.2",
+      "1.1.6",
+      "1.1.7",
+      "1.2.0",
+      "1.3.0"
+    ],
+    "benjhuser.releaseartifacts.publishreleaseartifact.15842bb5-6315-4dfe-bf93-c876be6ccb08": [
+      "1.0.0",
+      "1.0.1",
+      "1.0.2",
+      "1.0.3",
+      "1.0.5",
+      "1.0.6",
+      "1.0.7",
+      "1.1.0"
+    ],
+    "benjhuser.releaseartifacts.publishreleaseartifact.publishreleaseartifact": [
+      "1.0.0",
+      "1.0.1",
+      "1.0.2",
+      "1.0.3",
+      "1.0.5",
+      "1.0.6",
+      "1.0.7",
+      "1.1.0"
+    ],
+    "downloadreleaseartifact": [
+      "1.0.0",
+      "1.0.1",
+      "1.0.2",
+      "1.0.3",
+      "1.0.5",
+      "1.1.2",
+      "1.1.6",
+      "1.1.7",
+      "1.2.0",
+      "1.3.0"
+    ],
+    "publishreleaseartifact": [
+      "1.0.0",
+      "1.0.1",
+      "1.0.2",
+      "1.0.3",
+      "1.0.5",
+      "1.0.6",
+      "1.0.7",
+      "1.1.0"
+    ]
+  },
+  "warnings": []
+}

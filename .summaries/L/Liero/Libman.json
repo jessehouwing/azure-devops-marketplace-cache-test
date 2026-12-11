@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "Liero",
+  "extension": "Libman",
+  "sourceTree": "813301f4bc881d6fb7a830e1c8bd52abc070c1c6",
+  "tasks": {
+    "64a1c5f9-d097-462a-be69-f5035b1c5c9e": [
+      "0.1.5",
+      "0.1.6"
+    ],
+    "libmantask": [
+      "0.1.5",
+      "0.1.6"
+    ],
+    "liero.libman.libmantask.64a1c5f9-d097-462a-be69-f5035b1c5c9e": [
+      "0.1.5",
+      "0.1.6"
+    ],
+    "liero.libman.libmantask.libmantask": [
+      "0.1.5",
+      "0.1.6"
+    ]
+  },
+  "warnings": []
+}

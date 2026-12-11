@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "MatthewdeBeer",
+  "extension": "net-core-version-extractor",
+  "sourceTree": "8537f44a86044259bf2151e1870c41ddb013375c",
+  "tasks": {
+    "0f7d2a9d-4d0c-4293-a6e8-414b4f37a4e2": [
+      "0.0.1",
+      "0.0.2",
+      "0.0.3",
+      "0.1.0",
+      "0.1.1",
+      "0.2.0",
+      "0.3.1",
+      "0.3.2",
+      "1.0.0",
+      "1.0.1"
+    ],
+    "matthewdebeer.net-core-version-extractor.version-extractor-build-task.0f7d2a9d-4d0c-4293-a6e8-414b4f37a4e2": [
+      "0.0.1",
+      "0.0.2",
+      "0.0.3",
+      "0.1.0",
+      "0.1.1",
+      "0.2.0",
+      "0.3.1",
+      "0.3.2",
+      "1.0.0",
+      "1.0.1"
+    ],
+    "matthewdebeer.net-core-version-extractor.version-extractor-build-task.netcoreversionextractor": [
+      "0.0.1",
+      "0.0.2",
+      "0.0.3",
+      "0.1.0",
+      "0.1.1",
+      "0.2.0",
+      "0.3.1",
+      "0.3.2",
+      "1.0.0",
+      "1.0.1"
+    ],
+    "netcoreversionextractor": [
+      "0.0.1",
+      "0.0.2",
+      "0.0.3",
+      "0.1.0",
+      "0.1.1",
+      "0.2.0",
+      "0.3.1",
+      "0.3.2",
+      "1.0.0",
+      "1.0.1"
+    ]
+  },
+  "warnings": []
+}

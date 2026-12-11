@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "pappgergo",
+  "extension": "flexible-approvals",
+  "sourceTree": "cfd0135a8979e784f1f60b636cd151c4bc636678",
+  "tasks": {
+    "4d0ee2b4-5ed8-4d6b-95f1-2b471e406468": [
+      "1.0.0"
+    ],
+    "542802e7-6297-45c4-91bd-3fcde9b91d28": [
+      "1.0.0"
+    ],
+    "96a2d6f0-8d1e-4756-98c6-6263e5d0739b": [
+      "1.0.0"
+    ],
+    "createapprovalonagent": [
+      "1.0.0"
+    ],
+    "createapprovalonserver": [
+      "1.0.0"
+    ],
+    "fb82b766-b269-437c-8ee8-47c58ab08c9c": [
+      "1.0.0"
+    ],
+    "pappgergo.flexible-approvals.create-approval-on-agent-task.542802e7-6297-45c4-91bd-3fcde9b91d28": [
+      "1.0.0"
+    ],
+    "pappgergo.flexible-approvals.create-approval-on-agent-task.createapprovalonagent": [
+      "1.0.0"
+    ],
+    "pappgergo.flexible-approvals.create-approval-on-server-task.96a2d6f0-8d1e-4756-98c6-6263e5d0739b": [
+      "1.0.0"
+    ],
+    "pappgergo.flexible-approvals.create-approval-on-server-task.createapprovalonserver": [
+      "1.0.0"
+    ],
+    "pappgergo.flexible-approvals.wait-for-approval-on-agent-task.4d0ee2b4-5ed8-4d6b-95f1-2b471e406468": [
+      "1.0.0"
+    ],
+    "pappgergo.flexible-approvals.wait-for-approval-on-agent-task.waitforapprovalonagent": [
+      "1.0.0"
+    ],
+    "pappgergo.flexible-approvals.wait-for-approval-on-server-task.fb82b766-b269-437c-8ee8-47c58ab08c9c": [
+      "1.0.0"
+    ],
+    "pappgergo.flexible-approvals.wait-for-approval-on-server-task.waitforapprovalonserver": [
+      "1.0.0"
+    ],
+    "waitforapprovalonagent": [
+      "1.0.0"
+    ],
+    "waitforapprovalonserver": [
+      "1.0.0"
+    ]
+  },
+  "warnings": []
+}

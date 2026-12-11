@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "liquorichris",
+  "extension": "iis-tools",
+  "sourceTree": "4d8ea0264ab0f2f61007738951a7031980e0befa",
+  "tasks": {
+    "61b7c2a7-092d-4b61-8b25-2e09f04e21b6": [
+      "1.2.0"
+    ],
+    "69e2be49-2b8c-4f88-9ad8-c2221376e6ed": [
+      "1.2.1"
+    ],
+    "897b9f88-ea98-4aab-9743-251d38a263f7": [
+      "1.2.1"
+    ],
+    "b11415fa-42bf-4443-a1f8-00152d183041": [
+      "1.2.0"
+    ],
+    "disableiisapplication": [
+      "1.2.0"
+    ],
+    "enableiisapplication": [
+      "1.2.0"
+    ],
+    "liquorichris.iis-tools.disable-iis-application.61b7c2a7-092d-4b61-8b25-2e09f04e21b6": [
+      "1.2.0"
+    ],
+    "liquorichris.iis-tools.disable-iis-application.disableiisapplication": [
+      "1.2.0"
+    ],
+    "liquorichris.iis-tools.enable-iis-application.b11415fa-42bf-4443-a1f8-00152d183041": [
+      "1.2.0"
+    ],
+    "liquorichris.iis-tools.enable-iis-application.enableiisapplication": [
+      "1.2.0"
+    ],
+    "liquorichris.iis-tools.start-iis-apppool.897b9f88-ea98-4aab-9743-251d38a263f7": [
+      "1.2.1"
+    ],
+    "liquorichris.iis-tools.start-iis-apppool.startiisapplicationpool": [
+      "1.2.1"
+    ],
+    "liquorichris.iis-tools.stop-iis-apppool.69e2be49-2b8c-4f88-9ad8-c2221376e6ed": [
+      "1.2.1"
+    ],
+    "liquorichris.iis-tools.stop-iis-apppool.stopiisapplicationpool": [
+      "1.2.1"
+    ],
+    "startiisapplicationpool": [
+      "1.2.1"
+    ],
+    "stopiisapplicationpool": [
+      "1.2.1"
+    ]
+  },
+  "warnings": []
+}

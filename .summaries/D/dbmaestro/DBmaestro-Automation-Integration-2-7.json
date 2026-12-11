@@ -1,0 +1,454 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "dbmaestro",
+  "extension": "DBmaestro-Automation-Integration-2-7",
+  "sourceTree": "3951311a8a1e31eb112c513136254632e4cca4a6",
+  "tasks": {
+    "008b9863-6ad5-4c39-9324-0b8edd7abeb7": [
+      "7.5.0"
+    ],
+    "05e53629-d9e8-4bc0-8066-e53c718ae58c": [
+      "7.5.6"
+    ],
+    "0e51d5a0-cb22-4159-96d2-84e2da7b09c7": [
+      "7.5.0"
+    ],
+    "1e7f110f-8b7c-45a0-83b1-432b184fba61": [
+      "7.5.6"
+    ],
+    "2a5cfe42-e702-4218-828c-2f4dcbcf1322": [
+      "7.5.0"
+    ],
+    "390286fc-a357-4d1d-b50c-4bd4ebcb09eb": [
+      "7.5.0"
+    ],
+    "39cc1e28-1c51-4ad3-80ba-d07764fc4762": [
+      "7.5.0"
+    ],
+    "3ec9a1e7-d244-4cf3-87b3-e1f2dfd0b889": [
+      "7.5.0"
+    ],
+    "52693ce7-d5a2-4f76-903f-2289c98c3acf": [
+      "7.5.0"
+    ],
+    "57ed5af9-b048-457d-844d-cd46e7edcf49": [
+      "7.5.0"
+    ],
+    "60d38d27-fa0f-4b64-8838-9cd69f09de58": [
+      "7.5.0"
+    ],
+    "697fc604-a995-454d-9bca-61f3fef4888f": [
+      "7.5.6"
+    ],
+    "6a64a121-4682-4b2d-950a-7a675ab636cc": [
+      "7.5.0"
+    ],
+    "6b25e590-344c-4dff-bd69-c20fe0b8cd8a": [
+      "7.5.0"
+    ],
+    "70c393f5-ee3f-4c2f-a090-7cfa713e7d51": [
+      "7.5.0"
+    ],
+    "7974e1d4-c1cf-450b-9055-27ebfefbebb0": [
+      "7.5.0"
+    ],
+    "7d08316d-1250-4cd7-927f-6c3ec5ecec9e": [
+      "7.5.6"
+    ],
+    "7d3dfa40-650a-491b-9f17-5860fefdf726": [
+      "7.5.0"
+    ],
+    "7e3dbac3-ed7b-4b1b-922b-5f3d5a1b523b": [
+      "7.5.0"
+    ],
+    "893fd8d0-f3eb-4e7d-a628-f1150e5543c9": [
+      "7.5.0"
+    ],
+    "8e7fca11-4dab-401c-8dca-51d2f2b10b90": [
+      "7.5.0"
+    ],
+    "8f86dc99-c2fd-4fa5-87da-f6aa23d93c62": [
+      "7.5.6"
+    ],
+    "9bd91c38-823a-41bf-a2d9-98ab0556c4b4": [
+      "7.5.0"
+    ],
+    "a4f59e5d-32e1-44ca-b351-754c29063a9b": [
+      "7.5.6"
+    ],
+    "aa736a46-b348-4fd8-8a42-5261c5162b9a": [
+      "7.5.0"
+    ],
+    "b425e960-6292-4836-9015-b84f1c7aa15f": [
+      "7.5.0"
+    ],
+    "b4a525e2-f07d-4594-a71a-5b205c585f8a": [
+      "7.5.0"
+    ],
+    "b77aa9ab-340a-4cf7-8aed-1c375d7b9c03": [
+      "7.5.6"
+    ],
+    "bf3abc1f-7d0b-41a3-bbb8-c1bd178b4fa8": [
+      "7.5.0"
+    ],
+    "cf234ecc-192f-42bf-a181-d3f360bea604": [
+      "7.5.0"
+    ],
+    "cfed8e5e-c912-4257-a75d-17f646d4d4c6": [
+      "7.5.0"
+    ],
+    "dbmaestro-add-objects": [
+      "7.5.0"
+    ],
+    "dbmaestro-add-schema": [
+      "7.5.0"
+    ],
+    "dbmaestro-add-tag": [
+      "7.5.0"
+    ],
+    "dbmaestro-add-tag-type": [
+      "7.5.0"
+    ],
+    "dbmaestro-apply-label": [
+      "7.5.0"
+    ],
+    "dbmaestro-build": [
+      "7.5.6"
+    ],
+    "dbmaestro-build-by-task-ids": [
+      "7.5.0"
+    ],
+    "dbmaestro-build-env-to-version": [
+      "7.5.0"
+    ],
+    "dbmaestro-cancel-job": [
+      "7.5.0"
+    ],
+    "dbmaestro-change-schema-password": [
+      "7.5.6"
+    ],
+    "dbmaestro-check-in": [
+      "7.5.0"
+    ],
+    "dbmaestro-check-out": [
+      "7.5.0"
+    ],
+    "dbmaestro-create-manifest-file": [
+      "7.5.9"
+    ],
+    "dbmaestro-custom-build": [
+      "7.5.6"
+    ],
+    "dbmaestro-custom-build-by-task-ids": [
+      "7.5.0"
+    ],
+    "dbmaestro-delete-project-mapping": [
+      "7.5.0"
+    ],
+    "dbmaestro-delete-tag": [
+      "7.5.0"
+    ],
+    "dbmaestro-delete-tag-type": [
+      "7.5.0"
+    ],
+    "dbmaestro-demote-package": [
+      "7.5.0"
+    ],
+    "dbmaestro-display-match-schemas": [
+      "7.5.6"
+    ],
+    "dbmaestro-display-project-mapping": [
+      "7.5.0"
+    ],
+    "dbmaestro-get-env-packages": [
+      "7.5.0"
+    ],
+    "dbmaestro-get-latest": [
+      "7.5.6"
+    ],
+    "dbmaestro-get-specific": [
+      "7.5.6"
+    ],
+    "dbmaestro-package": [
+      "7.5.0"
+    ],
+    "dbmaestro-pre-check": [
+      "7.5.0"
+    ],
+    "dbmaestro-project-mapping": [
+      "7.5.0"
+    ],
+    "dbmaestro-promote-package": [
+      "7.5.0"
+    ],
+    "dbmaestro-run-package-dev": [
+      "7.5.6"
+    ],
+    "dbmaestro-set-integration-state": [
+      "7.5.6"
+    ],
+    "dbmaestro-set-version": [
+      "7.5.0"
+    ],
+    "dbmaestro-task-rollback": [
+      "7.5.0"
+    ],
+    "dbmaestro-transfer-package": [
+      "7.5.0"
+    ],
+    "dbmaestro-update-tag-type-name": [
+      "7.5.0"
+    ],
+    "dbmaestro-upgrade": [
+      "7.5.0"
+    ],
+    "dbmaestro-validate": [
+      "7.5.0"
+    ],
+    "dbmaestro-view-labels": [
+      "7.5.0"
+    ],
+    "dbmaestro.dbmaestro-automation-integration-2-7.dbmaestro-add-objects-utililty-task.8e7fca11-4dab-401c-8dca-51d2f2b10b90": [
+      "7.5.0"
+    ],
+    "dbmaestro.dbmaestro-automation-integration-2-7.dbmaestro-add-objects-utililty-task.dbmaestro-add-schema": [
+      "7.5.0"
+    ],
+    "dbmaestro.dbmaestro-automation-integration-2-7.dbmaestro-add-schema-utililty-task.cfed8e5e-c912-4257-a75d-17f646d4d4c6": [
+      "7.5.0"
+    ],
+    "dbmaestro.dbmaestro-automation-integration-2-7.dbmaestro-add-schema-utililty-task.dbmaestro-add-objects": [
+      "7.5.0"
+    ],
+    "dbmaestro.dbmaestro-automation-integration-2-7.dbmaestro-add-tag-type-utililty-task.70c393f5-ee3f-4c2f-a090-7cfa713e7d51": [
+      "7.5.0"
+    ],
+    "dbmaestro.dbmaestro-automation-integration-2-7.dbmaestro-add-tag-type-utililty-task.dbmaestro-add-tag-type": [
+      "7.5.0"
+    ],
+    "dbmaestro.dbmaestro-automation-integration-2-7.dbmaestro-add-tag-utililty-task.b4a525e2-f07d-4594-a71a-5b205c585f8a": [
+      "7.5.0"
+    ],
+    "dbmaestro.dbmaestro-automation-integration-2-7.dbmaestro-add-tag-utililty-task.dbmaestro-add-tag": [
+      "7.5.0"
+    ],
+    "dbmaestro.dbmaestro-automation-integration-2-7.dbmaestro-apply-label-utility-task.60d38d27-fa0f-4b64-8838-9cd69f09de58": [
+      "7.5.0"
+    ],
+    "dbmaestro.dbmaestro-automation-integration-2-7.dbmaestro-apply-label-utility-task.dbmaestro-apply-label": [
+      "7.5.0"
+    ],
+    "dbmaestro.dbmaestro-automation-integration-2-7.dbmaestro-build-build-task.b77aa9ab-340a-4cf7-8aed-1c375d7b9c03": [
+      "7.5.6"
+    ],
+    "dbmaestro.dbmaestro-automation-integration-2-7.dbmaestro-build-build-task.dbmaestro-build": [
+      "7.5.6"
+    ],
+    "dbmaestro.dbmaestro-automation-integration-2-7.dbmaestro-build-by-task-ids-build-task.39cc1e28-1c51-4ad3-80ba-d07764fc4762": [
+      "7.5.0"
+    ],
+    "dbmaestro.dbmaestro-automation-integration-2-7.dbmaestro-build-by-task-ids-build-task.dbmaestro-build-by-task-ids": [
+      "7.5.0"
+    ],
+    "dbmaestro.dbmaestro-automation-integration-2-7.dbmaestro-build-env-to-version-build-task.2a5cfe42-e702-4218-828c-2f4dcbcf1322": [
+      "7.5.0"
+    ],
+    "dbmaestro.dbmaestro-automation-integration-2-7.dbmaestro-build-env-to-version-build-task.dbmaestro-build-env-to-version": [
+      "7.5.0"
+    ],
+    "dbmaestro.dbmaestro-automation-integration-2-7.dbmaestro-cancel-job-utility-task.390286fc-a357-4d1d-b50c-4bd4ebcb09eb": [
+      "7.5.0"
+    ],
+    "dbmaestro.dbmaestro-automation-integration-2-7.dbmaestro-cancel-job-utility-task.dbmaestro-cancel-job": [
+      "7.5.0"
+    ],
+    "dbmaestro.dbmaestro-automation-integration-2-7.dbmaestro-change-schema-password-utility-task.dbmaestro-change-schema-password": [
+      "7.5.6"
+    ],
+    "dbmaestro.dbmaestro-automation-integration-2-7.dbmaestro-change-schema-password-utility-task.ee2da360-8a90-41b3-b508-39fcee400000": [
+      "7.5.6"
+    ],
+    "dbmaestro.dbmaestro-automation-integration-2-7.dbmaestro-check-in-utility-task.52693ce7-d5a2-4f76-903f-2289c98c3acf": [
+      "7.5.0"
+    ],
+    "dbmaestro.dbmaestro-automation-integration-2-7.dbmaestro-check-in-utility-task.dbmaestro-check-in": [
+      "7.5.0"
+    ],
+    "dbmaestro.dbmaestro-automation-integration-2-7.dbmaestro-check-out-utility-task.7d3dfa40-650a-491b-9f17-5860fefdf726": [
+      "7.5.0"
+    ],
+    "dbmaestro.dbmaestro-automation-integration-2-7.dbmaestro-check-out-utility-task.dbmaestro-check-out": [
+      "7.5.0"
+    ],
+    "dbmaestro.dbmaestro-automation-integration-2-7.dbmaestro-create-manifest-file.dbmaestro-create-manifest-file": [
+      "7.5.9"
+    ],
+    "dbmaestro.dbmaestro-automation-integration-2-7.dbmaestro-create-manifest-file.efad3a82-a12c-40c9-9120-8ef7a8a87663": [
+      "7.5.9"
+    ],
+    "dbmaestro.dbmaestro-automation-integration-2-7.dbmaestro-custom-build-build-task.697fc604-a995-454d-9bca-61f3fef4888f": [
+      "7.5.6"
+    ],
+    "dbmaestro.dbmaestro-automation-integration-2-7.dbmaestro-custom-build-build-task.dbmaestro-custom-build": [
+      "7.5.6"
+    ],
+    "dbmaestro.dbmaestro-automation-integration-2-7.dbmaestro-custom-build-by-task-ids-build-task.7e3dbac3-ed7b-4b1b-922b-5f3d5a1b523b": [
+      "7.5.0"
+    ],
+    "dbmaestro.dbmaestro-automation-integration-2-7.dbmaestro-custom-build-by-task-ids-build-task.dbmaestro-custom-build-by-task-ids": [
+      "7.5.0"
+    ],
+    "dbmaestro.dbmaestro-automation-integration-2-7.dbmaestro-delete-project-mapping-utility-task.893fd8d0-f3eb-4e7d-a628-f1150e5543c9": [
+      "7.5.0"
+    ],
+    "dbmaestro.dbmaestro-automation-integration-2-7.dbmaestro-delete-project-mapping-utility-task.dbmaestro-delete-project-mapping": [
+      "7.5.0"
+    ],
+    "dbmaestro.dbmaestro-automation-integration-2-7.dbmaestro-delete-tag-type-utility-task.0e51d5a0-cb22-4159-96d2-84e2da7b09c7": [
+      "7.5.0"
+    ],
+    "dbmaestro.dbmaestro-automation-integration-2-7.dbmaestro-delete-tag-type-utility-task.dbmaestro-delete-tag-type": [
+      "7.5.0"
+    ],
+    "dbmaestro.dbmaestro-automation-integration-2-7.dbmaestro-delete-tag-utility-task.3ec9a1e7-d244-4cf3-87b3-e1f2dfd0b889": [
+      "7.5.0"
+    ],
+    "dbmaestro.dbmaestro-automation-integration-2-7.dbmaestro-delete-tag-utility-task.dbmaestro-delete-tag": [
+      "7.5.0"
+    ],
+    "dbmaestro.dbmaestro-automation-integration-2-7.dbmaestro-demote-package-release-task.bf3abc1f-7d0b-41a3-bbb8-c1bd178b4fa8": [
+      "7.5.0"
+    ],
+    "dbmaestro.dbmaestro-automation-integration-2-7.dbmaestro-demote-package-release-task.dbmaestro-demote-package": [
+      "7.5.0"
+    ],
+    "dbmaestro.dbmaestro-automation-integration-2-7.dbmaestro-display-match-schemas-utility-task.1e7f110f-8b7c-45a0-83b1-432b184fba61": [
+      "7.5.6"
+    ],
+    "dbmaestro.dbmaestro-automation-integration-2-7.dbmaestro-display-match-schemas-utility-task.dbmaestro-display-match-schemas": [
+      "7.5.6"
+    ],
+    "dbmaestro.dbmaestro-automation-integration-2-7.dbmaestro-display-project-mapping-utility-task.7974e1d4-c1cf-450b-9055-27ebfefbebb0": [
+      "7.5.0"
+    ],
+    "dbmaestro.dbmaestro-automation-integration-2-7.dbmaestro-display-project-mapping-utility-task.dbmaestro-display-project-mapping": [
+      "7.5.0"
+    ],
+    "dbmaestro.dbmaestro-automation-integration-2-7.dbmaestro-get-env-packages-utility-task.b425e960-6292-4836-9015-b84f1c7aa15f": [
+      "7.5.0"
+    ],
+    "dbmaestro.dbmaestro-automation-integration-2-7.dbmaestro-get-env-packages-utility-task.dbmaestro-get-env-packages": [
+      "7.5.0"
+    ],
+    "dbmaestro.dbmaestro-automation-integration-2-7.dbmaestro-get-latest-release-task.8f86dc99-c2fd-4fa5-87da-f6aa23d93c62": [
+      "7.5.6"
+    ],
+    "dbmaestro.dbmaestro-automation-integration-2-7.dbmaestro-get-latest-release-task.dbmaestro-get-latest": [
+      "7.5.6"
+    ],
+    "dbmaestro.dbmaestro-automation-integration-2-7.dbmaestro-get-specific-release-task.05e53629-d9e8-4bc0-8066-e53c718ae58c": [
+      "7.5.6"
+    ],
+    "dbmaestro.dbmaestro-automation-integration-2-7.dbmaestro-get-specific-release-task.dbmaestro-get-specific": [
+      "7.5.6"
+    ],
+    "dbmaestro.dbmaestro-automation-integration-2-7.dbmaestro-package-release-task.dbmaestro-package": [
+      "7.5.0"
+    ],
+    "dbmaestro.dbmaestro-automation-integration-2-7.dbmaestro-package-release-task.e1a49e01-6d26-4230-9e29-af1d7fbc21b0": [
+      "7.5.0"
+    ],
+    "dbmaestro.dbmaestro-automation-integration-2-7.dbmaestro-pre-check-release-task.9bd91c38-823a-41bf-a2d9-98ab0556c4b4": [
+      "7.5.0"
+    ],
+    "dbmaestro.dbmaestro-automation-integration-2-7.dbmaestro-pre-check-release-task.dbmaestro-pre-check": [
+      "7.5.0"
+    ],
+    "dbmaestro.dbmaestro-automation-integration-2-7.dbmaestro-project-mapping-utility-task.dbmaestro-project-mapping": [
+      "7.5.0"
+    ],
+    "dbmaestro.dbmaestro-automation-integration-2-7.dbmaestro-project-mapping-utility-task.f8f2d686-e195-4664-a014-9f240cbec1bf": [
+      "7.5.0"
+    ],
+    "dbmaestro.dbmaestro-automation-integration-2-7.dbmaestro-promote-package-release-task.dbmaestro-promote-package": [
+      "7.5.0"
+    ],
+    "dbmaestro.dbmaestro-automation-integration-2-7.dbmaestro-promote-package-release-task.f30df736-285d-4493-aa03-5acfd560694d": [
+      "7.5.0"
+    ],
+    "dbmaestro.dbmaestro-automation-integration-2-7.dbmaestro-run-package-dev-release-task.a4f59e5d-32e1-44ca-b351-754c29063a9b": [
+      "7.5.6"
+    ],
+    "dbmaestro.dbmaestro-automation-integration-2-7.dbmaestro-run-package-dev-release-task.dbmaestro-run-package-dev": [
+      "7.5.6"
+    ],
+    "dbmaestro.dbmaestro-automation-integration-2-7.dbmaestro-set-integration-state-release-task.7d08316d-1250-4cd7-927f-6c3ec5ecec9e": [
+      "7.5.6"
+    ],
+    "dbmaestro.dbmaestro-automation-integration-2-7.dbmaestro-set-integration-state-release-task.dbmaestro-set-integration-state": [
+      "7.5.6"
+    ],
+    "dbmaestro.dbmaestro-automation-integration-2-7.dbmaestro-set-version-utility-task.6a64a121-4682-4b2d-950a-7a675ab636cc": [
+      "7.5.0"
+    ],
+    "dbmaestro.dbmaestro-automation-integration-2-7.dbmaestro-set-version-utility-task.dbmaestro-set-version": [
+      "7.5.0"
+    ],
+    "dbmaestro.dbmaestro-automation-integration-2-7.dbmaestro-task-rollback-release-task.cf234ecc-192f-42bf-a181-d3f360bea604": [
+      "7.5.0"
+    ],
+    "dbmaestro.dbmaestro-automation-integration-2-7.dbmaestro-task-rollback-release-task.dbmaestro-task-rollback": [
+      "7.5.0"
+    ],
+    "dbmaestro.dbmaestro-automation-integration-2-7.dbmaestro-transfer-package-release-task.6b25e590-344c-4dff-bd69-c20fe0b8cd8a": [
+      "7.5.0"
+    ],
+    "dbmaestro.dbmaestro-automation-integration-2-7.dbmaestro-transfer-package-release-task.dbmaestro-transfer-package": [
+      "7.5.0"
+    ],
+    "dbmaestro.dbmaestro-automation-integration-2-7.dbmaestro-update-tag-type-name-utility-task.008b9863-6ad5-4c39-9324-0b8edd7abeb7": [
+      "7.5.0"
+    ],
+    "dbmaestro.dbmaestro-automation-integration-2-7.dbmaestro-update-tag-type-name-utility-task.dbmaestro-update-tag-type-name": [
+      "7.5.0"
+    ],
+    "dbmaestro.dbmaestro-automation-integration-2-7.dbmaestro-upgrade-release-task.57ed5af9-b048-457d-844d-cd46e7edcf49": [
+      "7.5.0"
+    ],
+    "dbmaestro.dbmaestro-automation-integration-2-7.dbmaestro-upgrade-release-task.dbmaestro-upgrade": [
+      "7.5.0"
+    ],
+    "dbmaestro.dbmaestro-automation-integration-2-7.dbmaestro-validate-release-task.dbmaestro-validate": [
+      "7.5.0"
+    ],
+    "dbmaestro.dbmaestro-automation-integration-2-7.dbmaestro-validate-release-task.ebad5cf6-c11a-45de-9708-3ee50978d350": [
+      "7.5.0"
+    ],
+    "dbmaestro.dbmaestro-automation-integration-2-7.dbmaestro-view-labels-utility-task.aa736a46-b348-4fd8-8a42-5261c5162b9a": [
+      "7.5.0"
+    ],
+    "dbmaestro.dbmaestro-automation-integration-2-7.dbmaestro-view-labels-utility-task.dbmaestro-view-labels": [
+      "7.5.0"
+    ],
+    "e1a49e01-6d26-4230-9e29-af1d7fbc21b0": [
+      "7.5.0"
+    ],
+    "ebad5cf6-c11a-45de-9708-3ee50978d350": [
+      "7.5.0"
+    ],
+    "ee2da360-8a90-41b3-b508-39fcee400000": [
+      "7.5.6"
+    ],
+    "efad3a82-a12c-40c9-9120-8ef7a8a87663": [
+      "7.5.9"
+    ],
+    "f30df736-285d-4493-aa03-5acfd560694d": [
+      "7.5.0"
+    ],
+    "f8f2d686-e195-4664-a014-9f240cbec1bf": [
+      "7.5.0"
+    ]
+  },
+  "warnings": []
+}

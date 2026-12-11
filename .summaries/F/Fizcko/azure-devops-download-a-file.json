@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "Fizcko",
+  "extension": "azure-devops-download-a-file",
+  "sourceTree": "df3544868f3efb833f40a58d250318bb9f42ee84",
+  "tasks": {
+    "86f18ec5-94a0-48f8-91d0-3d134f14d44e": [
+      "1.0.0",
+      "1.0.1",
+      "1.0.2",
+      "1.0.3",
+      "1.0.4",
+      "1.0.5",
+      "1.0.6",
+      "1.1.0",
+      "2.0.0",
+      "2.1.0"
+    ],
+    "downloadafile": [
+      "1.0.0",
+      "1.0.1",
+      "1.0.2",
+      "1.0.3",
+      "1.0.4",
+      "1.0.5",
+      "1.0.6",
+      "1.1.0",
+      "2.0.0",
+      "2.1.0"
+    ],
+    "fizcko.azure-devops-download-a-file.azure.devops.download.a.file.86f18ec5-94a0-48f8-91d0-3d134f14d44e": [
+      "1.0.0",
+      "1.0.1",
+      "1.0.2",
+      "1.0.3",
+      "1.0.4",
+      "1.0.5",
+      "1.0.6",
+      "1.1.0",
+      "2.0.0",
+      "2.1.0"
+    ],
+    "fizcko.azure-devops-download-a-file.azure.devops.download.a.file.downloadafile": [
+      "1.0.0",
+      "1.0.1",
+      "1.0.2",
+      "1.0.3",
+      "1.0.4",
+      "1.0.5",
+      "1.0.6",
+      "1.1.0",
+      "2.0.0",
+      "2.1.0"
+    ]
+  },
+  "warnings": []
+}

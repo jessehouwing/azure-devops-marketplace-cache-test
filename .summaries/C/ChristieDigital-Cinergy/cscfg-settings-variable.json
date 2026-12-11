@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "ChristieDigital-Cinergy",
+  "extension": "cscfg-settings-variable",
+  "sourceTree": "d88760738465247978a720723edbcd2b9b6c57bd",
+  "tasks": {
+    "5fd9827a-790e-4836-9b9f-c4ecccab52c7": [
+      "0.1.0",
+      "1.0.0"
+    ],
+    "christiedigital-cinergy.cscfg-settings-variable.cinergy-cscfg-settings-variable.5fd9827a-790e-4836-9b9f-c4ecccab52c7": [
+      "0.1.0",
+      "1.0.0"
+    ],
+    "christiedigital-cinergy.cscfg-settings-variable.cinergy-cscfg-settings-variable.cscfg-settings-variable": [
+      "0.1.0",
+      "1.0.0"
+    ],
+    "cscfg-settings-variable": [
+      "0.1.0",
+      "1.0.0"
+    ]
+  },
+  "warnings": []
+}

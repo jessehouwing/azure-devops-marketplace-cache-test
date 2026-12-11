@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "wera-kyaw-kyaw",
+  "extension": "sbom-tool-cyclonedx-interlynk",
+  "sourceTree": "0cea099749330317fe074cd7e07ce380813f7607",
+  "tasks": {
+    "d673396f-1e76-4d2d-aa90-b86b4c9a86c5": [
+      "1.0.0"
+    ],
+    "sbom-tool": [
+      "1.0.0"
+    ],
+    "wera-kyaw-kyaw.sbom-tool-cyclonedx-interlynk.sbom-tool.d673396f-1e76-4d2d-aa90-b86b4c9a86c5": [
+      "1.0.0"
+    ],
+    "wera-kyaw-kyaw.sbom-tool-cyclonedx-interlynk.sbom-tool.sbom-tool": [
+      "1.0.0"
+    ]
+  },
+  "warnings": []
+}

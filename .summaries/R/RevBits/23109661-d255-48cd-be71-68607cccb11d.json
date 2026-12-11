@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "RevBits",
+  "extension": "23109661-d255-48cd-be71-68607cccb11d",
+  "sourceTree": "7f9d32480b0cd0dbaad6196629cac2c7739c5624",
+  "tasks": {
+    "014c9bfe-c595-42b2-ba14-9f43c2a0e265": [
+      "0.1.0",
+      "0.2.0"
+    ],
+    "revbits-azure-devops": [
+      "0.1.0",
+      "0.2.0"
+    ],
+    "revbits.23109661-d255-48cd-be71-68607cccb11d.custom-build-release-task.014c9bfe-c595-42b2-ba14-9f43c2a0e265": [
+      "0.1.0",
+      "0.2.0"
+    ],
+    "revbits.23109661-d255-48cd-be71-68607cccb11d.custom-build-release-task.revbits-azure-devops": [
+      "0.1.0",
+      "0.2.0"
+    ]
+  },
+  "warnings": []
+}

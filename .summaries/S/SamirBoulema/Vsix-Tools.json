@@ -1,0 +1,220 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "SamirBoulema",
+  "extension": "Vsix-Tools",
+  "sourceTree": "de47586b674a3bd3aa5e41547c8a232047479fa6",
+  "tasks": {
+    "3edc451e-360c-40e5-a221-a42d5c987ab8": [
+      "1.0.0"
+    ],
+    "76c103d8-c5e8-4f03-acaf-e31fbb276c84": [
+      "1.0.0",
+      "2.0.0",
+      "2.4.40",
+      "2.4.42",
+      "2.4.43",
+      "2.4.44",
+      "2.4.45",
+      "2.4.46",
+      "2.4.47",
+      "2.4.48",
+      "2.4.51",
+      "2.5.640",
+      "2.6.687"
+    ],
+    "8aa837cb-7cd5-45f5-b7df-3ed54593621a": [
+      "1.0.0",
+      "2.4.40",
+      "2.4.42",
+      "2.4.43",
+      "2.4.44",
+      "2.4.45",
+      "2.4.46",
+      "2.4.47",
+      "2.4.48",
+      "2.4.51",
+      "2.5.640",
+      "2.6.687"
+    ],
+    "bd0e85de-453a-4572-bf29-042818e8cbb9": [
+      "1.0.0"
+    ],
+    "d680f739-ff8d-4882-a7cd-a1ea0c94f892": [
+      "1.0.0",
+      "2.4.40",
+      "2.4.42",
+      "2.4.43",
+      "2.4.44",
+      "2.4.45",
+      "2.4.46",
+      "2.4.47",
+      "2.4.48",
+      "2.4.51",
+      "2.5.640",
+      "2.6.687"
+    ],
+    "samirboulema.vsix-tools.vsix-tools-sign-vsix.d680f739-ff8d-4882-a7cd-a1ea0c94f892": [
+      "1.0.0",
+      "2.4.40",
+      "2.4.42",
+      "2.4.43",
+      "2.4.44",
+      "2.4.45",
+      "2.4.46",
+      "2.4.47",
+      "2.4.48",
+      "2.4.51",
+      "2.5.640",
+      "2.6.687"
+    ],
+    "samirboulema.vsix-tools.vsix-tools-sign-vsix.vsixtoolssignvsix": [
+      "1.0.0",
+      "2.4.40",
+      "2.4.42",
+      "2.4.43",
+      "2.4.44",
+      "2.4.45",
+      "2.4.46",
+      "2.4.47",
+      "2.4.48",
+      "2.4.51",
+      "2.5.640",
+      "2.6.687"
+    ],
+    "samirboulema.vsix-tools.vsix-tools-update-version.8aa837cb-7cd5-45f5-b7df-3ed54593621a": [
+      "1.0.0",
+      "2.4.40",
+      "2.4.42",
+      "2.4.43",
+      "2.4.44",
+      "2.4.45",
+      "2.4.46",
+      "2.4.47",
+      "2.4.48",
+      "2.4.51",
+      "2.5.640",
+      "2.6.687"
+    ],
+    "samirboulema.vsix-tools.vsix-tools-update-version.bd0e85de-453a-4572-bf29-042818e8cbb9": [
+      "1.0.0"
+    ],
+    "samirboulema.vsix-tools.vsix-tools-update-version.vsix-tools-update-version": [
+      "1.0.0"
+    ],
+    "samirboulema.vsix-tools.vsix-tools-update-version.vsixtoolsupdateversion": [
+      "1.0.0",
+      "2.4.40",
+      "2.4.42",
+      "2.4.43",
+      "2.4.44",
+      "2.4.45",
+      "2.4.46",
+      "2.4.47",
+      "2.4.48",
+      "2.4.51",
+      "2.5.640",
+      "2.6.687"
+    ],
+    "samirboulema.vsix-tools.vsix-tools-upload-vsix.76c103d8-c5e8-4f03-acaf-e31fbb276c84": [
+      "1.0.0",
+      "2.0.0",
+      "2.4.40",
+      "2.4.42",
+      "2.4.43",
+      "2.4.44",
+      "2.4.45",
+      "2.4.46",
+      "2.4.47",
+      "2.4.48",
+      "2.4.51",
+      "2.5.640",
+      "2.6.687"
+    ],
+    "samirboulema.vsix-tools.vsix-tools-upload-vsix.8aa837cb-7cd5-45f5-b7df-3ed54593621a": [
+      "1.0.0"
+    ],
+    "samirboulema.vsix-tools.vsix-tools-upload-vsix.vsix-tools-upload-vsix": [
+      "1.0.0",
+      "2.0.0"
+    ],
+    "samirboulema.vsix-tools.vsix-tools-upload-vsix.vsixtoolsuploadvsix": [
+      "1.0.0",
+      "2.0.0",
+      "2.4.40",
+      "2.4.42",
+      "2.4.43",
+      "2.4.44",
+      "2.4.45",
+      "2.4.46",
+      "2.4.47",
+      "2.4.48",
+      "2.4.51",
+      "2.5.640",
+      "2.6.687"
+    ],
+    "samirboulema.vsix-tools.vsix-tools.3edc451e-360c-40e5-a221-a42d5c987ab8": [
+      "1.0.0"
+    ],
+    "samirboulema.vsix-tools.vsix-tools.8aa837cb-7cd5-45f5-b7df-3ed54593621a": [
+      "1.0.0"
+    ],
+    "samirboulema.vsix-tools.vsix-tools.vsix-tools": [
+      "1.0.0"
+    ],
+    "vsix-tools": [
+      "1.0.0"
+    ],
+    "vsix-tools-update-version": [
+      "1.0.0"
+    ],
+    "vsix-tools-upload-vsix": [
+      "1.0.0",
+      "2.0.0"
+    ],
+    "vsixtoolssignvsix": [
+      "1.0.0",
+      "2.4.40",
+      "2.4.42",
+      "2.4.43",
+      "2.4.44",
+      "2.4.45",
+      "2.4.46",
+      "2.4.47",
+      "2.4.48",
+      "2.4.51",
+      "2.5.640",
+      "2.6.687"
+    ],
+    "vsixtoolsupdateversion": [
+      "1.0.0",
+      "2.4.40",
+      "2.4.42",
+      "2.4.43",
+      "2.4.44",
+      "2.4.45",
+      "2.4.46",
+      "2.4.47",
+      "2.4.48",
+      "2.4.51",
+      "2.5.640",
+      "2.6.687"
+    ],
+    "vsixtoolsuploadvsix": [
+      "1.0.0",
+      "2.0.0",
+      "2.4.40",
+      "2.4.42",
+      "2.4.43",
+      "2.4.44",
+      "2.4.45",
+      "2.4.46",
+      "2.4.47",
+      "2.4.48",
+      "2.4.51",
+      "2.5.640",
+      "2.6.687"
+    ]
+  },
+  "warnings": []
+}

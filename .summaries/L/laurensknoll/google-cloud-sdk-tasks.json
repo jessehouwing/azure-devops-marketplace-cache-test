@@ -1,0 +1,127 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "laurensknoll",
+  "extension": "google-cloud-sdk-tasks",
+  "sourceTree": "67c7e5effdf83890b296c156fc75d3b029c97053",
+  "tasks": {
+    "4de9a119-e4d8-4723-a7e7-8621554a0e2d": [
+      "0.2.0",
+      "0.3.0",
+      "0.4.0",
+      "0.5.0",
+      "0.6.0",
+      "0.8.0"
+    ],
+    "73b17ce6-3f7b-4549-88b2-7d89f395bf94": [
+      "0.1.0",
+      "0.3.0",
+      "0.4.0",
+      "0.5.0"
+    ],
+    "934e4f88-45b2-436a-849e-5be0afef70d8": [
+      "0.1.0",
+      "0.2.0",
+      "0.3.0",
+      "0.5.0"
+    ],
+    "b2d623e9-bbcc-4593-8042-7bbfdd38fd15": [
+      "0.2.0",
+      "0.2.1",
+      "0.3.0",
+      "0.4.0",
+      "0.6.0"
+    ],
+    "deprecatedgooglecloudsdkinstaller": [
+      "0.5.0"
+    ],
+    "gcloudrunner": [
+      "0.2.0",
+      "0.2.1",
+      "0.3.0",
+      "0.4.0",
+      "0.6.0"
+    ],
+    "googlecloudsdkinstaller": [
+      "0.1.0",
+      "0.2.0",
+      "0.3.0",
+      "0.4.0",
+      "0.5.0",
+      "0.6.0",
+      "0.8.0"
+    ],
+    "googlecloudsdkinstaller2": [
+      "0.3.0",
+      "0.4.0",
+      "0.5.0"
+    ],
+    "gsutilrunner": [
+      "0.1.0",
+      "0.2.0",
+      "0.3.0",
+      "0.5.0"
+    ],
+    "laurensknoll.google-cloud-sdk-tasks.custom-build-release-task.73b17ce6-3f7b-4549-88b2-7d89f395bf94": [
+      "0.1.0",
+      "0.3.0",
+      "0.4.0",
+      "0.5.0"
+    ],
+    "laurensknoll.google-cloud-sdk-tasks.custom-build-release-task.deprecatedgooglecloudsdkinstaller": [
+      "0.5.0"
+    ],
+    "laurensknoll.google-cloud-sdk-tasks.custom-build-release-task.googlecloudsdkinstaller": [
+      "0.1.0",
+      "0.3.0"
+    ],
+    "laurensknoll.google-cloud-sdk-tasks.custom-build-release-task.googlecloudsdkinstaller2": [
+      "0.3.0",
+      "0.4.0",
+      "0.5.0"
+    ],
+    "laurensknoll.google-cloud-sdk-tasks.gcloud-runner.b2d623e9-bbcc-4593-8042-7bbfdd38fd15": [
+      "0.2.0",
+      "0.2.1",
+      "0.3.0",
+      "0.4.0",
+      "0.6.0"
+    ],
+    "laurensknoll.google-cloud-sdk-tasks.gcloud-runner.gcloudrunner": [
+      "0.2.0",
+      "0.2.1",
+      "0.3.0",
+      "0.4.0",
+      "0.6.0"
+    ],
+    "laurensknoll.google-cloud-sdk-tasks.google-cloud-sdk-installer.4de9a119-e4d8-4723-a7e7-8621554a0e2d": [
+      "0.2.0",
+      "0.3.0",
+      "0.4.0",
+      "0.5.0",
+      "0.6.0",
+      "0.8.0"
+    ],
+    "laurensknoll.google-cloud-sdk-tasks.google-cloud-sdk-installer.googlecloudsdkinstaller": [
+      "0.2.0",
+      "0.3.0",
+      "0.4.0",
+      "0.5.0",
+      "0.6.0",
+      "0.8.0"
+    ],
+    "laurensknoll.google-cloud-sdk-tasks.gsutil-runner.934e4f88-45b2-436a-849e-5be0afef70d8": [
+      "0.1.0",
+      "0.2.0",
+      "0.3.0",
+      "0.5.0"
+    ],
+    "laurensknoll.google-cloud-sdk-tasks.gsutil-runner.gsutilrunner": [
+      "0.1.0",
+      "0.2.0",
+      "0.3.0",
+      "0.5.0"
+    ]
+  },
+  "warnings": []
+}

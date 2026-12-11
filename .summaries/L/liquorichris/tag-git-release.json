@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "liquorichris",
+  "extension": "tag-git-release",
+  "sourceTree": "44a321a0cf71f4e2af84b02344af015c3d6bcbaf",
+  "tasks": {
+    "ee6ff2cf-be8d-4651-8069-2f2f58d67736": [
+      "1.1.1",
+      "1.1.2",
+      "1.1.3",
+      "1.1.5",
+      "1.2.0",
+      "1.2.1",
+      "1.2.2",
+      "1.2.4",
+      "1.2.5",
+      "1.2.6"
+    ],
+    "liquorichris.tag-git-release.tag-git-release.ee6ff2cf-be8d-4651-8069-2f2f58d67736": [
+      "1.1.1",
+      "1.1.2",
+      "1.1.3",
+      "1.1.5",
+      "1.2.0",
+      "1.2.1",
+      "1.2.2",
+      "1.2.4",
+      "1.2.5",
+      "1.2.6"
+    ],
+    "liquorichris.tag-git-release.tag-git-release.taggitrelease": [
+      "1.1.1",
+      "1.1.2",
+      "1.1.3",
+      "1.1.5",
+      "1.2.0",
+      "1.2.1",
+      "1.2.2",
+      "1.2.4",
+      "1.2.5",
+      "1.2.6"
+    ],
+    "taggitrelease": [
+      "1.1.1",
+      "1.1.2",
+      "1.1.3",
+      "1.1.5",
+      "1.2.0",
+      "1.2.1",
+      "1.2.2",
+      "1.2.4",
+      "1.2.5",
+      "1.2.6"
+    ]
+  },
+  "warnings": []
+}

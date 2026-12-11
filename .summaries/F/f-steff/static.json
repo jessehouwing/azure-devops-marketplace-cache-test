@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "f-steff",
+  "extension": "static",
+  "sourceTree": "1649361fb7e5e967d771222c0c2692daa4ceebb5",
+  "tasks": {
+    "00f3f5c5-ea29-4031-bc1d-d4a4c3c70c72": [
+      "0.1.0"
+    ],
+    "7b3f3d2e-9c4a-4a6f-9d2b-1f0c5e6a7b8c": [
+      "0.1.6"
+    ],
+    "9c1d2e3f-4a5b-6c7d-8e9f-0a1b2c3d4e5f": [
+      "0.2.2"
+    ],
+    "f-steff.static.publishlink.9c1d2e3f-4a5b-6c7d-8e9f-0a1b2c3d4e5f": [
+      "0.2.2"
+    ],
+    "f-steff.static.publishlink.publishlink": [
+      "0.2.2"
+    ],
+    "f-steff.static.publishpage.7b3f3d2e-9c4a-4a6f-9d2b-1f0c5e6a7b8c": [
+      "0.1.6"
+    ],
+    "f-steff.static.publishpage.publishpage": [
+      "0.1.6"
+    ],
+    "f-steff.static.staticadmin.00f3f5c5-ea29-4031-bc1d-d4a4c3c70c72": [
+      "0.1.0"
+    ],
+    "f-steff.static.staticadmin.staticadmin": [
+      "0.1.0"
+    ],
+    "publishlink": [
+      "0.2.2"
+    ],
+    "publishpage": [
+      "0.1.6"
+    ],
+    "staticadmin": [
+      "0.1.0"
+    ]
+  },
+  "warnings": []
+}

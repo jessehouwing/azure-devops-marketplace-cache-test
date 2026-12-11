@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "worksoft",
+  "extension": "Worksoft-executionmanager-ps-task",
+  "sourceTree": "750912e3fe7463485d995e25e152237528e3600e",
+  "tasks": {
+    "472b73f0-49a0-4ff3-b4da-2951343494a6": [
+      "0.0.19",
+      "0.0.21",
+      "0.0.33",
+      "0.0.34",
+      "0.0.35",
+      "0.0.36",
+      "0.0.37",
+      "0.0.38"
+    ],
+    "worksoft.worksoft-executionmanager-ps-task.custom-build-release-task.472b73f0-49a0-4ff3-b4da-2951343494a6": [
+      "0.0.19",
+      "0.0.21",
+      "0.0.33",
+      "0.0.34",
+      "0.0.35",
+      "0.0.36",
+      "0.0.37",
+      "0.0.38"
+    ],
+    "worksoft.worksoft-executionmanager-ps-task.custom-build-release-task.worksoftexecutionmanager": [
+      "0.0.19",
+      "0.0.21",
+      "0.0.33",
+      "0.0.34",
+      "0.0.35",
+      "0.0.36",
+      "0.0.37",
+      "0.0.38"
+    ],
+    "worksoftexecutionmanager": [
+      "0.0.19",
+      "0.0.21",
+      "0.0.33",
+      "0.0.34",
+      "0.0.35",
+      "0.0.36",
+      "0.0.37",
+      "0.0.38"
+    ]
+  },
+  "warnings": []
+}

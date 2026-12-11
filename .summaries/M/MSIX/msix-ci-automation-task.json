@@ -1,0 +1,166 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "MSIX",
+  "extension": "msix-ci-automation-task",
+  "sourceTree": "766c31e8605d0de9cd6ae27c206ce8b82465e58a",
+  "tasks": {
+    "501a9528-7fa4-4cb5-b8da-79ded62b74eb": [
+      "1.0.0",
+      "1.0.4",
+      "1.0.5",
+      "1.0.6",
+      "1.0.7",
+      "1.1.1",
+      "1.2.13"
+    ],
+    "59de78ad-c5b7-4750-89dd-7bb24a1eb964": [
+      "1.2.13"
+    ],
+    "5acdf104-665e-4e06-a565-9f0a88e7de2b": [
+      "1.0.0",
+      "1.0.4",
+      "1.0.5",
+      "1.0.6",
+      "1.0.7",
+      "1.1.1",
+      "1.2.13"
+    ],
+    "appinstallerfile": [
+      "1.0.0",
+      "1.0.4",
+      "1.0.5",
+      "1.0.6",
+      "1.0.7",
+      "1.1.1",
+      "1.2.13"
+    ],
+    "avdappattachpublish": [
+      "1.2.13"
+    ],
+    "ced3bc79-ea98-4c51-8a83-ed4e3a0a77ed": [
+      "1.0.0",
+      "1.0.4",
+      "1.0.5",
+      "1.0.6",
+      "1.0.7",
+      "1.1.1",
+      "1.2.13"
+    ],
+    "e8789f65-a0e2-472b-98ca-8cfd83ccc3c3": [
+      "1.0.0",
+      "1.0.4",
+      "1.0.5",
+      "1.0.6",
+      "1.0.7",
+      "1.1.1",
+      "1.2.13"
+    ],
+    "msix.msix-ci-automation-task.app-installer-file.appinstallerfile": [
+      "1.0.0",
+      "1.0.4",
+      "1.0.5",
+      "1.0.6",
+      "1.0.7",
+      "1.1.1",
+      "1.2.13"
+    ],
+    "msix.msix-ci-automation-task.app-installer-file.ced3bc79-ea98-4c51-8a83-ed4e3a0a77ed": [
+      "1.0.0",
+      "1.0.4",
+      "1.0.5",
+      "1.0.6",
+      "1.0.7",
+      "1.1.1",
+      "1.2.13"
+    ],
+    "msix.msix-ci-automation-task.avd-app-attach-publish.59de78ad-c5b7-4750-89dd-7bb24a1eb964": [
+      "1.2.13"
+    ],
+    "msix.msix-ci-automation-task.avd-app-attach-publish.avdappattachpublish": [
+      "1.2.13"
+    ],
+    "msix.msix-ci-automation-task.msix-app-attach.5acdf104-665e-4e06-a565-9f0a88e7de2b": [
+      "1.0.0",
+      "1.0.4",
+      "1.0.5",
+      "1.0.6",
+      "1.0.7",
+      "1.1.1",
+      "1.2.13"
+    ],
+    "msix.msix-ci-automation-task.msix-app-attach.msixappattach": [
+      "1.0.0",
+      "1.0.4",
+      "1.0.5",
+      "1.0.6",
+      "1.0.7",
+      "1.1.1",
+      "1.2.13"
+    ],
+    "msix.msix-ci-automation-task.msix-packaging.e8789f65-a0e2-472b-98ca-8cfd83ccc3c3": [
+      "1.0.0",
+      "1.0.4",
+      "1.0.5",
+      "1.0.6",
+      "1.0.7",
+      "1.1.1",
+      "1.2.13"
+    ],
+    "msix.msix-ci-automation-task.msix-packaging.msixpackaging": [
+      "1.0.0",
+      "1.0.4",
+      "1.0.5",
+      "1.0.6",
+      "1.0.7",
+      "1.1.1",
+      "1.2.13"
+    ],
+    "msix.msix-ci-automation-task.msix-signing.501a9528-7fa4-4cb5-b8da-79ded62b74eb": [
+      "1.0.0",
+      "1.0.4",
+      "1.0.5",
+      "1.0.6",
+      "1.0.7",
+      "1.1.1",
+      "1.2.13"
+    ],
+    "msix.msix-ci-automation-task.msix-signing.msixsigning": [
+      "1.0.0",
+      "1.0.4",
+      "1.0.5",
+      "1.0.6",
+      "1.0.7",
+      "1.1.1",
+      "1.2.13"
+    ],
+    "msixappattach": [
+      "1.0.0",
+      "1.0.4",
+      "1.0.5",
+      "1.0.6",
+      "1.0.7",
+      "1.1.1",
+      "1.2.13"
+    ],
+    "msixpackaging": [
+      "1.0.0",
+      "1.0.4",
+      "1.0.5",
+      "1.0.6",
+      "1.0.7",
+      "1.1.1",
+      "1.2.13"
+    ],
+    "msixsigning": [
+      "1.0.0",
+      "1.0.4",
+      "1.0.5",
+      "1.0.6",
+      "1.0.7",
+      "1.1.1",
+      "1.2.13"
+    ]
+  },
+  "warnings": []
+}

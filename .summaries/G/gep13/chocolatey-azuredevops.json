@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "gep13",
+  "extension": "chocolatey-azuredevops",
+  "sourceTree": "3ab1122583b2327504643f0452d56eea8c95bce6",
+  "tasks": {
+    "3975e3a3-bf9a-4f83-bc7d-91b3a8da20cd": [
+      "0.3.0",
+      "0.3.1",
+      "0.3.2"
+    ],
+    "7360ca82-d88f-4188-be8f-88d60ca03f4f": [
+      "0.1.1",
+      "0.2.0",
+      "0.3.0",
+      "0.3.1",
+      "0.3.2"
+    ],
+    "chocolateycommand": [
+      "0.1.1",
+      "0.2.0",
+      "0.3.0",
+      "0.3.1",
+      "0.3.2"
+    ],
+    "chocolateytoolinstaller": [
+      "0.3.0",
+      "0.3.1",
+      "0.3.2"
+    ],
+    "gep13.chocolatey-azuredevops.chocolatey-azuredevops.7360ca82-d88f-4188-be8f-88d60ca03f4f": [
+      "0.1.1",
+      "0.2.0",
+      "0.3.0",
+      "0.3.1",
+      "0.3.2"
+    ],
+    "gep13.chocolatey-azuredevops.chocolatey-azuredevops.chocolateycommand": [
+      "0.1.1",
+      "0.2.0",
+      "0.3.0",
+      "0.3.1",
+      "0.3.2"
+    ],
+    "gep13.chocolatey-azuredevops.chocolatey-tool-installer-azuredevops.3975e3a3-bf9a-4f83-bc7d-91b3a8da20cd": [
+      "0.3.0",
+      "0.3.1",
+      "0.3.2"
+    ],
+    "gep13.chocolatey-azuredevops.chocolatey-tool-installer-azuredevops.chocolateytoolinstaller": [
+      "0.3.0",
+      "0.3.1",
+      "0.3.2"
+    ]
+  },
+  "warnings": []
+}

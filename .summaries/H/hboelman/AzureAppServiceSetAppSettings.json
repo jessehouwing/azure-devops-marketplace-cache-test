@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "hboelman",
+  "extension": "AzureAppServiceSetAppSettings",
+  "sourceTree": "e938b4bd27bd246f67265d5444c62a169cd02646",
+  "tasks": {
+    "1a320b90-81f9-49a0-9fc3-40a9f2469df6": [
+      "1.0.0",
+      "2.0.0"
+    ],
+    "9d2e4cf0-f3bb-11e6-978b-770d284f4f2d": [
+      "0.3.2",
+      "1.0.1",
+      "1.0.3",
+      "1.0.5",
+      "1.0.6",
+      "2.0.0"
+    ],
+    "azureappservicesetappsettings": [
+      "0.3.2",
+      "1.0.1",
+      "1.0.3",
+      "1.0.5",
+      "1.0.6",
+      "2.0.0"
+    ],
+    "azureappservicesetconnectionstrings": [
+      "1.0.0",
+      "2.0.0"
+    ],
+    "hboelman.azureappservicesetappsettings.hboelman-vsts-release-appsettings.9d2e4cf0-f3bb-11e6-978b-770d284f4f2d": [
+      "0.3.2",
+      "1.0.1",
+      "1.0.3",
+      "1.0.5",
+      "1.0.6",
+      "2.0.0"
+    ],
+    "hboelman.azureappservicesetappsettings.hboelman-vsts-release-appsettings.azureappservicesetappsettings": [
+      "0.3.2",
+      "1.0.1",
+      "1.0.3",
+      "1.0.5",
+      "1.0.6",
+      "2.0.0"
+    ],
+    "hboelman.azureappservicesetappsettings.hboelman-vsts-release-connectionstrings.1a320b90-81f9-49a0-9fc3-40a9f2469df6": [
+      "1.0.0",
+      "2.0.0"
+    ],
+    "hboelman.azureappservicesetappsettings.hboelman-vsts-release-connectionstrings.azureappservicesetconnectionstrings": [
+      "1.0.0",
+      "2.0.0"
+    ]
+  },
+  "warnings": []
+}

@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "v-nagarajku",
+  "extension": "vss-services-externaltfs",
+  "sourceTree": "932a92447580c30dbbb9e29a3dd5d00321c942ba",
+  "tasks": {
+    "4bc7e8e0-97c4-4ba2-af7e-ea12b1b06c5f": [
+      "15.188.1",
+      "15.188.2"
+    ],
+    "7c2dfd0e-1013-4551-82b1-2b379444dae2": [
+      "15.188.1",
+      "15.188.2"
+    ],
+    "a8fb3344-8d08-4127-851e-7090f1eb0b6b": [
+      "15.188.1",
+      "15.188.2"
+    ],
+    "downloadartifactstfsgit": [
+      "15.188.1",
+      "15.188.2"
+    ],
+    "downloadartifactstfsversioncontrol": [
+      "15.188.1",
+      "15.188.2"
+    ],
+    "downloadexternalbuildartifacts": [
+      "15.188.1",
+      "15.188.2"
+    ],
+    "v-nagarajku.vss-services-externaltfs.externaltfgit-task.7c2dfd0e-1013-4551-82b1-2b379444dae2": [
+      "15.188.1",
+      "15.188.2"
+    ],
+    "v-nagarajku.vss-services-externaltfs.externaltfgit-task.downloadartifactstfsgit": [
+      "15.188.1",
+      "15.188.2"
+    ],
+    "v-nagarajku.vss-services-externaltfs.externaltfsbuild-task.4bc7e8e0-97c4-4ba2-af7e-ea12b1b06c5f": [
+      "15.188.1",
+      "15.188.2"
+    ],
+    "v-nagarajku.vss-services-externaltfs.externaltfsbuild-task.downloadexternalbuildartifacts": [
+      "15.188.1",
+      "15.188.2"
+    ],
+    "v-nagarajku.vss-services-externaltfs.externaltfvc-task.a8fb3344-8d08-4127-851e-7090f1eb0b6b": [
+      "15.188.1",
+      "15.188.2"
+    ],
+    "v-nagarajku.vss-services-externaltfs.externaltfvc-task.downloadartifactstfsversioncontrol": [
+      "15.188.1",
+      "15.188.2"
+    ]
+  },
+  "warnings": []
+}

@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "sabinio",
+  "extension": "RunPsScriptAnalyzer",
+  "sourceTree": "d64d52dcc174993d526bb66711dd7e84d8bb78cd",
+  "tasks": {
+    "1bf78f8b-8e90-4715-abf4-daf7060d7a1e": [
+      "1.0.2434",
+      "1.0.2442",
+      "1.0.2443"
+    ],
+    "runpsscriptanalyzer": [
+      "1.0.2434",
+      "1.0.2442",
+      "1.0.2443"
+    ],
+    "sabinio.runpsscriptanalyzer.powershell-run-psscriptanalyzer-task.1bf78f8b-8e90-4715-abf4-daf7060d7a1e": [
+      "1.0.2434",
+      "1.0.2442",
+      "1.0.2443"
+    ],
+    "sabinio.runpsscriptanalyzer.powershell-run-psscriptanalyzer-task.runpsscriptanalyzer": [
+      "1.0.2434",
+      "1.0.2442",
+      "1.0.2443"
+    ]
+  },
+  "warnings": []
+}

@@ -1,0 +1,62 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "EshitaDuvvada",
+  "extension": "iiswebapp",
+  "sourceTree": "794228d5687fc0ef0c86c64caf42e153877bec5c",
+  "tasks": {
+    "328c2970-fb16-4244-bf98-cff7b31e46ad": [
+      "1.5.0",
+      "2.3.0",
+      "3.2.0"
+    ],
+    "771c34bd-0906-4aa5-9767-98b8f1a9fd2d": [
+      "1.5.0",
+      "2.2.0"
+    ],
+    "ccf20cbf-279c-4c1e-aa08-1e1413113ca7": [
+      "1.6.0",
+      "2.2.0"
+    ],
+    "eshitaduvvada.iiswebapp.iiswebappdeploy-task.ccf20cbf-279c-4c1e-aa08-1e1413113ca7": [
+      "1.6.0",
+      "2.2.0"
+    ],
+    "eshitaduvvada.iiswebapp.iiswebappdeploy-task.iiswebappdeploy": [
+      "1.6.0",
+      "2.2.0"
+    ],
+    "eshitaduvvada.iiswebapp.iiswebappmgmt-task.328c2970-fb16-4244-bf98-cff7b31e46ad": [
+      "1.5.0",
+      "2.3.0",
+      "3.2.0"
+    ],
+    "eshitaduvvada.iiswebapp.iiswebappmgmt-task.iiswebappmgmt": [
+      "1.5.0",
+      "2.3.0",
+      "3.2.0"
+    ],
+    "eshitaduvvada.iiswebapp.sqldacpacdeploy-task.771c34bd-0906-4aa5-9767-98b8f1a9fd2d": [
+      "1.5.0",
+      "2.2.0"
+    ],
+    "eshitaduvvada.iiswebapp.sqldacpacdeploy-task.sqldacpacdeploy": [
+      "1.5.0",
+      "2.2.0"
+    ],
+    "iiswebappdeploy": [
+      "1.6.0",
+      "2.2.0"
+    ],
+    "iiswebappmgmt": [
+      "1.5.0",
+      "2.3.0",
+      "3.2.0"
+    ],
+    "sqldacpacdeploy": [
+      "1.5.0",
+      "2.2.0"
+    ]
+  },
+  "warnings": []
+}

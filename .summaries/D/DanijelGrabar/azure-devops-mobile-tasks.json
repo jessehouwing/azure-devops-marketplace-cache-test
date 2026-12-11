@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "DanijelGrabar",
+  "extension": "azure-devops-mobile-tasks",
+  "sourceTree": "8580fa2216602a8bc8fd0c7f4afb474305ae2bc3",
+  "tasks": {
+    "8b01f2af-78e5-4828-81a1-b1c763fe7ca9": [
+      "1.0.0",
+      "1.0.2",
+      "1.0.3"
+    ],
+    "android-manifest-extract-version-name-code": [
+      "1.0.0",
+      "1.0.2",
+      "1.0.3"
+    ],
+    "android-manifest-version-name-code": [
+      "1.0.0"
+    ],
+    "danijelgrabar.azure-devops-mobile-tasks.android-manifest-package-name.8b01f2af-78e5-4828-81a1-b1c763fe7ca9": [
+      "1.0.0",
+      "1.0.2",
+      "1.0.3"
+    ],
+    "danijelgrabar.azure-devops-mobile-tasks.android-manifest-package-name.android-manifest-extract-version-name-code": [
+      "1.0.0",
+      "1.0.2",
+      "1.0.3"
+    ],
+    "danijelgrabar.azure-devops-mobile-tasks.android-manifest-package-name.android-manifest-version-name-code": [
+      "1.0.0"
+    ]
+  },
+  "warnings": []
+}

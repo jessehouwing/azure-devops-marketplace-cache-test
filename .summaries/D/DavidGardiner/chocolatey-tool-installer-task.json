@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "DavidGardiner",
+  "extension": "chocolatey-tool-installer-task",
+  "sourceTree": "a7551ec47e6c56d4512287e6db29e47005b10f90",
+  "tasks": {
+    "1dc7ea30-2588-4837-9c45-f731e537d175": [
+      "0.1.0",
+      "0.2.0",
+      "1.0.0",
+      "1.0.1",
+      "1.0.2",
+      "1.0.4",
+      "1.0.5",
+      "1.0.6"
+    ],
+    "chocolateytoolinstaller": [
+      "0.1.0",
+      "0.2.0",
+      "1.0.0",
+      "1.0.1",
+      "1.0.2",
+      "1.0.4",
+      "1.0.5",
+      "1.0.6"
+    ],
+    "davidgardiner.chocolatey-tool-installer-task.chocolatey-tool-installer-task.1dc7ea30-2588-4837-9c45-f731e537d175": [
+      "0.1.0",
+      "0.2.0",
+      "1.0.0",
+      "1.0.1",
+      "1.0.2",
+      "1.0.4",
+      "1.0.5",
+      "1.0.6"
+    ],
+    "davidgardiner.chocolatey-tool-installer-task.chocolatey-tool-installer-task.chocolateytoolinstaller": [
+      "0.1.0",
+      "0.2.0",
+      "1.0.0",
+      "1.0.1",
+      "1.0.2",
+      "1.0.4",
+      "1.0.5",
+      "1.0.6"
+    ]
+  },
+  "warnings": []
+}

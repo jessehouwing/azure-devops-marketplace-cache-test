@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "SaxoBankInternal",
+  "extension": "zepe-gitops-Universalimagesigningandpushing-dev",
+  "sourceTree": "d7db52429e5d615f0544bd0908c2f79ee9036b86",
+  "tasks": {
+    "f031bb2f-0000-4fc1-a82c-d8337c53ca63": [
+      "1.1.10",
+      "1.1.11"
+    ],
+    "saxobankinternal.zepe-gitops-universalimagesigningandpushing-dev.zepe-gitops-imagesigning-universaldev.f031bb2f-0000-4fc1-a82c-d8337c53ca63": [
+      "1.1.10",
+      "1.1.11"
+    ],
+    "saxobankinternal.zepe-gitops-universalimagesigningandpushing-dev.zepe-gitops-imagesigning-universaldev.zimagesigningandpushinguniversal-dev": [
+      "1.1.10",
+      "1.1.11"
+    ],
+    "zimagesigningandpushinguniversal-dev": [
+      "1.1.10",
+      "1.1.11"
+    ]
+  },
+  "warnings": []
+}

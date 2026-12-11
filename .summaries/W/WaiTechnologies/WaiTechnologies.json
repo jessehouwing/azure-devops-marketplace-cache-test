@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "WaiTechnologies",
+  "extension": "WaiTechnologies",
+  "sourceTree": "7077a02d66f07d3753baf7afaf30c61f59258f44",
+  "tasks": {
+    "0ba846ff-8112-43ce-8384-86908c76795b": [
+      "0.0.1"
+    ],
+    "1584bafc-f82d-4130-b979-7af230c5c296": [
+      "0.1.0"
+    ],
+    "2a991840-323d-4ec9-a6f3-74c1d428f7c4": [
+      "0.1.0"
+    ],
+    "870de752-38fa-40d9-8c98-a03133e74cda": [
+      "0.1.0"
+    ],
+    "anz-build-api": [
+      "0.1.0"
+    ],
+    "build-anz-ui": [
+      "0.1.0"
+    ],
+    "build-api-ui": [
+      "0.1.0"
+    ],
+    "migration-script-generator-anz": [
+      "0.0.1"
+    ],
+    "waitechnologies.waitechnologies.anz-build-api-task.870de752-38fa-40d9-8c98-a03133e74cda": [
+      "0.1.0"
+    ],
+    "waitechnologies.waitechnologies.anz-build-api-task.anz-build-api": [
+      "0.1.0"
+    ],
+    "waitechnologies.waitechnologies.anz-build-ui-task.2a991840-323d-4ec9-a6f3-74c1d428f7c4": [
+      "0.1.0"
+    ],
+    "waitechnologies.waitechnologies.anz-build-ui-task.build-anz-ui": [
+      "0.1.0"
+    ],
+    "waitechnologies.waitechnologies.anz-db-tool.0ba846ff-8112-43ce-8384-86908c76795b": [
+      "0.0.1"
+    ],
+    "waitechnologies.waitechnologies.anz-db-tool.migration-script-generator-anz": [
+      "0.0.1"
+    ],
+    "waitechnologies.waitechnologies.build-api-ui-task.1584bafc-f82d-4130-b979-7af230c5c296": [
+      "0.1.0"
+    ],
+    "waitechnologies.waitechnologies.build-api-ui-task.build-api-ui": [
+      "0.1.0"
+    ]
+  },
+  "warnings": []
+}

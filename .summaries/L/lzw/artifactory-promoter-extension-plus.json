@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "lzw",
+  "extension": "artifactory-promoter-extension-plus",
+  "sourceTree": "c65f9b16ca1ca5447dfe70c6e234ecb1427e9f95",
+  "tasks": {
+    "19eb68a1-d04e-4483-8fb0-479009be6c0c": [
+      "0.0.3",
+      "0.0.4",
+      "0.1.8"
+    ],
+    "artifactorypromoterplus": [
+      "0.0.3",
+      "0.0.4",
+      "0.1.8"
+    ],
+    "lzw.artifactory-promoter-extension-plus.artifactory-promoter-build-task.19eb68a1-d04e-4483-8fb0-479009be6c0c": [
+      "0.0.3",
+      "0.0.4",
+      "0.1.8"
+    ],
+    "lzw.artifactory-promoter-extension-plus.artifactory-promoter-build-task.artifactorypromoterplus": [
+      "0.0.3",
+      "0.0.4",
+      "0.1.8"
+    ]
+  },
+  "warnings": []
+}

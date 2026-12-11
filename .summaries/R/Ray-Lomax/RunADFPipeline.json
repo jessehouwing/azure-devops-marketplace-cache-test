@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "Ray-Lomax",
+  "extension": "RunADFPipeline",
+  "sourceTree": "c51c0561cae31ff631cdf31ea5066ebbeae916fb",
+  "tasks": {
+    "cdc303f4-3736-4b86-a33f-9dfbcb23e64e": [
+      "0.0.1",
+      "0.0.2",
+      "0.0.3"
+    ],
+    "ray-lomax.runadfpipeline.custom-build-task.cdc303f4-3736-4b86-a33f-9dfbcb23e64e": [
+      "0.0.1",
+      "0.0.2",
+      "0.0.3"
+    ],
+    "ray-lomax.runadfpipeline.custom-build-task.runadfpipeline": [
+      "0.0.1",
+      "0.0.2",
+      "0.0.3"
+    ],
+    "runadfpipeline": [
+      "0.0.1",
+      "0.0.2",
+      "0.0.3"
+    ]
+  },
+  "warnings": []
+}

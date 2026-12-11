@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "stephane-eyskens",
+  "extension": "aadv1appprovisioning",
+  "sourceTree": "3487c85af1de2fac3ed8c1c78285284061bb4dc6",
+  "tasks": {
+    "3942cb4e-6219-4596-9156-ab22a3217367": [
+      "1.0.0",
+      "1.0.1",
+      "1.0.2"
+    ],
+    "3b5e0d1e-63f1-4c5b-8744-2fb0459c65f1": [
+      "1.1.1",
+      "1.1.2"
+    ],
+    "aadv1appprovisioning": [
+      "1.0.0",
+      "1.0.1",
+      "1.0.2"
+    ],
+    "aadv1appprovisioninguserassignment": [
+      "1.1.1",
+      "1.1.2"
+    ],
+    "stephane-eyskens.aadv1appprovisioning.aadv1appprovisioning.3942cb4e-6219-4596-9156-ab22a3217367": [
+      "1.0.0",
+      "1.0.1",
+      "1.0.2"
+    ],
+    "stephane-eyskens.aadv1appprovisioning.aadv1appprovisioning.aadv1appprovisioning": [
+      "1.0.0",
+      "1.0.1",
+      "1.0.2"
+    ],
+    "stephane-eyskens.aadv1appprovisioning.aadv1appprovisioninguserassignment.3b5e0d1e-63f1-4c5b-8744-2fb0459c65f1": [
+      "1.1.1",
+      "1.1.2"
+    ],
+    "stephane-eyskens.aadv1appprovisioning.aadv1appprovisioninguserassignment.aadv1appprovisioninguserassignment": [
+      "1.1.1",
+      "1.1.2"
+    ]
+  },
+  "warnings": []
+}

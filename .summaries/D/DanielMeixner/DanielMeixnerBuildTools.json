@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "DanielMeixner",
+  "extension": "DanielMeixnerBuildTools",
+  "sourceTree": "d27068fd669e6cd502e10634d44f4ad981699e79",
+  "tasks": {
+    "933042a1-2954-422e-8c91-a0ab9686b007": [
+      "0.1.0"
+    ],
+    "danielmeixner.danielmeixnerbuildtools.custom-build-task.933042a1-2954-422e-8c91-a0ab9686b007": [
+      "0.1.0"
+    ],
+    "danielmeixner.danielmeixnerbuildtools.custom-build-task.iothubtask": [
+      "0.1.0"
+    ],
+    "iothubtask": [
+      "0.1.0"
+    ]
+  },
+  "warnings": []
+}

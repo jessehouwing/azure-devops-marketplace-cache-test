@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "LocallyBuild",
+  "extension": "locally",
+  "sourceTree": "65ee2b4809ac282de734c1ac34c55db75f936574",
+  "tasks": {
+    "173b056b-40d7-4288-86c7-13d18413e152": [
+      "1.0.0",
+      "1.0.1"
+    ],
+    "56f27e82-aedc-43fa-a5ea-5be5ddbdc14d": [
+      "1.0.0",
+      "1.0.1"
+    ],
+    "96f4c5e2-69e2-4585-b5b4-8d9808b35b4b": [
+      "1.0.0",
+      "1.0.1"
+    ],
+    "ba52685a-548b-4a28-bb7a-e87c42dfc9b3": [
+      "1.0.0",
+      "1.0.1"
+    ],
+    "d282b12d-0793-455a-b325-899b7905979a": [
+      "1.0.0",
+      "1.0.1"
+    ],
+    "installlocallyplugins": [
+      "1.0.0",
+      "1.0.1"
+    ],
+    "loadlocallysnapshot": [
+      "1.0.0",
+      "1.0.1"
+    ],
+    "locallybuild.locally.install-locally-plugins-task.ba52685a-548b-4a28-bb7a-e87c42dfc9b3": [
+      "1.0.0",
+      "1.0.1"
+    ],
+    "locallybuild.locally.install-locally-plugins-task.installlocallyplugins": [
+      "1.0.0",
+      "1.0.1"
+    ],
+    "locallybuild.locally.load-locally-snapshot-task.96f4c5e2-69e2-4585-b5b4-8d9808b35b4b": [
+      "1.0.0",
+      "1.0.1"
+    ],
+    "locallybuild.locally.load-locally-snapshot-task.loadlocallysnapshot": [
+      "1.0.0",
+      "1.0.1"
+    ],
+    "locallybuild.locally.save-locally-snapshot-task.173b056b-40d7-4288-86c7-13d18413e152": [
+      "1.0.0",
+      "1.0.1"
+    ],
+    "locallybuild.locally.save-locally-snapshot-task.savelocallysnapshot": [
+      "1.0.0",
+      "1.0.1"
+    ],
+    "locallybuild.locally.setup-locally-task.56f27e82-aedc-43fa-a5ea-5be5ddbdc14d": [
+      "1.0.0",
+      "1.0.1"
+    ],
+    "locallybuild.locally.setup-locally-task.setuplocally": [
+      "1.0.0",
+      "1.0.1"
+    ],
+    "locallybuild.locally.teardown-locally-task.d282b12d-0793-455a-b325-899b7905979a": [
+      "1.0.0",
+      "1.0.1"
+    ],
+    "locallybuild.locally.teardown-locally-task.teardownlocally": [
+      "1.0.0",
+      "1.0.1"
+    ],
+    "savelocallysnapshot": [
+      "1.0.0",
+      "1.0.1"
+    ],
+    "setuplocally": [
+      "1.0.0",
+      "1.0.1"
+    ],
+    "teardownlocally": [
+      "1.0.0",
+      "1.0.1"
+    ]
+  },
+  "warnings": []
+}

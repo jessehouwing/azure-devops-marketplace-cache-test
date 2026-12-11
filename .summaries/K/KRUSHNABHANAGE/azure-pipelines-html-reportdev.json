@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "KRUSHNABHANAGE",
+  "extension": "azure-pipelines-html-reportdev",
+  "sourceTree": "3567a6662b7941e210b7ec9e39d154d516360f4c",
+  "tasks": {
+    "bf52d8fd-c399-4acd-98c7-a03ceee2a888": [
+      "1.0.2870",
+      "1.0.2876",
+      "1.0.2877",
+      "1.0.2878",
+      "1.0.2879",
+      "1.0.2893",
+      "1.0.2894",
+      "1.0.2895"
+    ],
+    "krushnabhanage.azure-pipelines-html-reportdev.publishhtmlreport.bf52d8fd-c399-4acd-98c7-a03ceee2a888": [
+      "1.0.2870",
+      "1.0.2876",
+      "1.0.2877",
+      "1.0.2878",
+      "1.0.2879",
+      "1.0.2893",
+      "1.0.2894",
+      "1.0.2895"
+    ],
+    "krushnabhanage.azure-pipelines-html-reportdev.publishhtmlreport.publishhtmlreport": [
+      "1.0.2870",
+      "1.0.2876",
+      "1.0.2877",
+      "1.0.2878",
+      "1.0.2879",
+      "1.0.2893",
+      "1.0.2894",
+      "1.0.2895"
+    ],
+    "publishhtmlreport": [
+      "1.0.2870",
+      "1.0.2876",
+      "1.0.2877",
+      "1.0.2878",
+      "1.0.2879",
+      "1.0.2893",
+      "1.0.2894",
+      "1.0.2895"
+    ]
+  },
+  "warnings": []
+}

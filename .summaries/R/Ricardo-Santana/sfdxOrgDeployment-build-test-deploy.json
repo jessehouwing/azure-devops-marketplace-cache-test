@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "Ricardo-Santana",
+  "extension": "sfdxOrgDeployment-build-test-deploy",
+  "sourceTree": "bb34adfd0f706d296d2c57bf0b64a0f88e67f624",
+  "tasks": {
+    "2179ea1f-a2c3-494f-bfd1-ac1c6f5274fa": [
+      "2.0.0"
+    ],
+    "ricardo-santana.sfdxorgdeployment-build-test-deploy.custom-build-release-task.2179ea1f-a2c3-494f-bfd1-ac1c6f5274fa": [
+      "2.0.0"
+    ],
+    "ricardo-santana.sfdxorgdeployment-build-test-deploy.custom-build-release-task.sfdx-orgdev-build-deploy": [
+      "2.0.0"
+    ],
+    "sfdx-orgdev-build-deploy": [
+      "2.0.0"
+    ]
+  },
+  "warnings": []
+}

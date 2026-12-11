@@ -1,0 +1,170 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "Quali",
+  "extension": "build-release-task-torque",
+  "sourceTree": "632b13c320db3598a6ae183c05cdfe59b1a585b1",
+  "tasks": {
+    "06080acf-39fa-4208-8831-79d275b29061": [
+      "0.2.89",
+      "0.2.90",
+      "0.2.91",
+      "0.2.92",
+      "0.3.0",
+      "0.3.1"
+    ],
+    "6bc43555-2aa6-46a2-89d6-b4bc3b9a79d3": [
+      "0.2.89",
+      "0.2.90",
+      "0.2.91",
+      "0.2.92"
+    ],
+    "75a38608-6034-464d-b065-485dcee712d9": [
+      "0.2.89",
+      "0.2.90",
+      "0.2.91",
+      "0.2.92",
+      "0.3.0",
+      "0.3.1"
+    ],
+    "93968a93-adea-4555-81d7-98da712e5c9a": [
+      "0.2.89",
+      "0.2.90",
+      "0.2.91",
+      "0.2.92"
+    ],
+    "a3d50ea6-dd93-4f82-a021-7a7b8e1bf961": [
+      "0.2.89",
+      "0.2.90",
+      "0.2.91",
+      "0.2.92"
+    ],
+    "deletegreenproduction": [
+      "0.2.89",
+      "0.2.90",
+      "0.2.91",
+      "0.2.92"
+    ],
+    "deploygreenproduction": [
+      "0.2.89",
+      "0.2.90",
+      "0.2.91",
+      "0.2.92"
+    ],
+    "endsandbox": [
+      "0.2.89",
+      "0.2.90",
+      "0.2.91",
+      "0.2.92",
+      "0.3.0",
+      "0.3.1"
+    ],
+    "exposegreenproduction": [
+      "0.2.89",
+      "0.2.90",
+      "0.2.91",
+      "0.2.92"
+    ],
+    "faa1fe60-9b5a-441a-b486-9319de44e4c6": [
+      "0.2.89",
+      "0.2.90",
+      "0.2.91",
+      "0.2.92"
+    ],
+    "promoteproduction": [
+      "0.2.89",
+      "0.2.90",
+      "0.2.91",
+      "0.2.92"
+    ],
+    "quali.build-release-task-torque.deletegreenproduction-build-release-task-torque.a3d50ea6-dd93-4f82-a021-7a7b8e1bf961": [
+      "0.2.89",
+      "0.2.90",
+      "0.2.91",
+      "0.2.92"
+    ],
+    "quali.build-release-task-torque.deletegreenproduction-build-release-task-torque.deletegreenproduction": [
+      "0.2.89",
+      "0.2.90",
+      "0.2.91",
+      "0.2.92"
+    ],
+    "quali.build-release-task-torque.deployproductiongreen-build-release-task-torque.deploygreenproduction": [
+      "0.2.89",
+      "0.2.90",
+      "0.2.91",
+      "0.2.92"
+    ],
+    "quali.build-release-task-torque.deployproductiongreen-build-release-task-torque.faa1fe60-9b5a-441a-b486-9319de44e4c6": [
+      "0.2.89",
+      "0.2.90",
+      "0.2.91",
+      "0.2.92"
+    ],
+    "quali.build-release-task-torque.exposegreenproduction-build-release-task-torque.93968a93-adea-4555-81d7-98da712e5c9a": [
+      "0.2.89",
+      "0.2.90",
+      "0.2.91",
+      "0.2.92"
+    ],
+    "quali.build-release-task-torque.exposegreenproduction-build-release-task-torque.exposegreenproduction": [
+      "0.2.89",
+      "0.2.90",
+      "0.2.91",
+      "0.2.92"
+    ],
+    "quali.build-release-task-torque.promoteproduction-build-release-task-torque.6bc43555-2aa6-46a2-89d6-b4bc3b9a79d3": [
+      "0.2.89",
+      "0.2.90",
+      "0.2.91",
+      "0.2.92"
+    ],
+    "quali.build-release-task-torque.promoteproduction-build-release-task-torque.promoteproduction": [
+      "0.2.89",
+      "0.2.90",
+      "0.2.91",
+      "0.2.92"
+    ],
+    "quali.build-release-task-torque.torqueend-build-release-task-torque.75a38608-6034-464d-b065-485dcee712d9": [
+      "0.2.89",
+      "0.2.90",
+      "0.2.91",
+      "0.2.92",
+      "0.3.0",
+      "0.3.1"
+    ],
+    "quali.build-release-task-torque.torqueend-build-release-task-torque.endsandbox": [
+      "0.2.89",
+      "0.2.90",
+      "0.2.91",
+      "0.2.92",
+      "0.3.0",
+      "0.3.1"
+    ],
+    "quali.build-release-task-torque.torquestart-build-release-task-torque.06080acf-39fa-4208-8831-79d275b29061": [
+      "0.2.89",
+      "0.2.90",
+      "0.2.91",
+      "0.2.92",
+      "0.3.0",
+      "0.3.1"
+    ],
+    "quali.build-release-task-torque.torquestart-build-release-task-torque.startsandbox": [
+      "0.2.89",
+      "0.2.90",
+      "0.2.91",
+      "0.2.92",
+      "0.3.0",
+      "0.3.1"
+    ],
+    "startsandbox": [
+      "0.2.89",
+      "0.2.90",
+      "0.2.91",
+      "0.2.92",
+      "0.3.0",
+      "0.3.1"
+    ]
+  },
+  "warnings": []
+}

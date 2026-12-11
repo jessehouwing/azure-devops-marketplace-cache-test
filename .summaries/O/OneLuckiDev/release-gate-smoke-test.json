@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "OneLuckiDev",
+  "extension": "release-gate-smoke-test",
+  "sourceTree": "d9595e5d9965a2d432c4079a9e1c34fac33e8d27",
+  "tasks": {
+    "b139d512-ddfa-484b-ba17-9aefa3fe640e": [
+      "0.1.1",
+      "0.1.2",
+      "1.0.0"
+    ],
+    "oneluckidev.release-gate-smoke-test.vsts-smoke-test-gate.b139d512-ddfa-484b-ba17-9aefa3fe640e": [
+      "0.1.1",
+      "0.1.2",
+      "1.0.0"
+    ],
+    "oneluckidev.release-gate-smoke-test.vsts-smoke-test-gate.oneluckidevqgatesmoketest": [
+      "0.1.1",
+      "0.1.2",
+      "1.0.0"
+    ],
+    "oneluckidevqgatesmoketest": [
+      "0.1.1",
+      "0.1.2",
+      "1.0.0"
+    ]
+  },
+  "warnings": []
+}

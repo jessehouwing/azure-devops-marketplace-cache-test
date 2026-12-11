@@ -1,0 +1,154 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "HIOK",
+  "extension": "hiok-cloud",
+  "sourceTree": "0c0fc7e81ff67c8266ae44255221c61f37486c1b",
+  "tasks": {
+    "0b7d3c51-8f5e-4f4b-9a61-3c2a3a1d6e01": [
+      "1.0.0"
+    ],
+    "0b7d3c51-8f5e-4f4b-9a61-3c2a3a1d6e02": [
+      "1.0.0"
+    ],
+    "0b7d3c51-8f5e-4f4b-9a61-3c2a3a1d6e03": [
+      "1.0.0"
+    ],
+    "0b7d3c51-8f5e-4f4b-9a61-3c2a3a1d6e04": [
+      "1.0.0"
+    ],
+    "0b7d3c51-8f5e-4f4b-9a61-3c2a3a1d6e05": [
+      "1.0.0"
+    ],
+    "0b7d3c51-8f5e-4f4b-9a61-3c2a3a1d6e06": [
+      "1.0.0"
+    ],
+    "0b7d3c51-8f5e-4f4b-9a61-3c2a3a1d6e07": [
+      "1.0.0"
+    ],
+    "0b7d3c51-8f5e-4f4b-9a61-3c2a3a1d6e08": [
+      "1.0.0"
+    ],
+    "0b7d3c51-8f5e-4f4b-9a61-3c2a3a1d6e09": [
+      "1.0.0"
+    ],
+    "0b7d3c51-8f5e-4f4b-9a61-3c2a3a1d6e0a": [
+      "1.0.0"
+    ],
+    "1529071d-3f73-42d7-8e64-200b1d189518": [
+      "1.0.0"
+    ],
+    "9420d1fc-51b0-4484-a2dc-0a7ed2990efc": [
+      "1.0.0"
+    ],
+    "hiok.hiok-cloud.hiok-api-task.9420d1fc-51b0-4484-a2dc-0a7ed2990efc": [
+      "1.0.0"
+    ],
+    "hiok.hiok-cloud.hiok-api-task.hiokapi": [
+      "1.0.0"
+    ],
+    "hiok.hiok-cloud.hiok-cli-task.1529071d-3f73-42d7-8e64-200b1d189518": [
+      "1.0.0"
+    ],
+    "hiok.hiok-cloud.hiok-cli-task.hiokcli": [
+      "1.0.0"
+    ],
+    "hiok.hiok-cloud.hiok-container-app-deploy-task.0b7d3c51-8f5e-4f4b-9a61-3c2a3a1d6e02": [
+      "1.0.0"
+    ],
+    "hiok.hiok-cloud.hiok-container-app-deploy-task.hiokcontainerappdeploy": [
+      "1.0.0"
+    ],
+    "hiok.hiok-cloud.hiok-container-deploy-task.0b7d3c51-8f5e-4f4b-9a61-3c2a3a1d6e03": [
+      "1.0.0"
+    ],
+    "hiok.hiok-cloud.hiok-container-deploy-task.hiokcontainerdeploy": [
+      "1.0.0"
+    ],
+    "hiok.hiok-cloud.hiok-job-run-task.0b7d3c51-8f5e-4f4b-9a61-3c2a3a1d6e04": [
+      "1.0.0"
+    ],
+    "hiok.hiok-cloud.hiok-job-run-task.hiokjobrun": [
+      "1.0.0"
+    ],
+    "hiok.hiok-cloud.hiok-keyvault-secrets-task.0b7d3c51-8f5e-4f4b-9a61-3c2a3a1d6e09": [
+      "1.0.0"
+    ],
+    "hiok.hiok-cloud.hiok-keyvault-secrets-task.hiokkeyvaultsecrets": [
+      "1.0.0"
+    ],
+    "hiok.hiok-cloud.hiok-kubernetes-task.0b7d3c51-8f5e-4f4b-9a61-3c2a3a1d6e0a": [
+      "1.0.0"
+    ],
+    "hiok.hiok-cloud.hiok-kubernetes-task.hiokkubernetes": [
+      "1.0.0"
+    ],
+    "hiok.hiok-cloud.hiok-registry-push-task.0b7d3c51-8f5e-4f4b-9a61-3c2a3a1d6e01": [
+      "1.0.0"
+    ],
+    "hiok.hiok-cloud.hiok-registry-push-task.hiokregistrypush": [
+      "1.0.0"
+    ],
+    "hiok.hiok-cloud.hiok-storage-download-task.0b7d3c51-8f5e-4f4b-9a61-3c2a3a1d6e08": [
+      "1.0.0"
+    ],
+    "hiok.hiok-cloud.hiok-storage-download-task.hiokstoragedownload": [
+      "1.0.0"
+    ],
+    "hiok.hiok-cloud.hiok-storage-upload-task.0b7d3c51-8f5e-4f4b-9a61-3c2a3a1d6e07": [
+      "1.0.0"
+    ],
+    "hiok.hiok-cloud.hiok-storage-upload-task.hiokstorageupload": [
+      "1.0.0"
+    ],
+    "hiok.hiok-cloud.hiok-vm-power-task.0b7d3c51-8f5e-4f4b-9a61-3c2a3a1d6e06": [
+      "1.0.0"
+    ],
+    "hiok.hiok-cloud.hiok-vm-power-task.hiokvmpower": [
+      "1.0.0"
+    ],
+    "hiok.hiok-cloud.hiok-vm-run-task.0b7d3c51-8f5e-4f4b-9a61-3c2a3a1d6e05": [
+      "1.0.0"
+    ],
+    "hiok.hiok-cloud.hiok-vm-run-task.hiokvmrun": [
+      "1.0.0"
+    ],
+    "hiokapi": [
+      "1.0.0"
+    ],
+    "hiokcli": [
+      "1.0.0"
+    ],
+    "hiokcontainerappdeploy": [
+      "1.0.0"
+    ],
+    "hiokcontainerdeploy": [
+      "1.0.0"
+    ],
+    "hiokjobrun": [
+      "1.0.0"
+    ],
+    "hiokkeyvaultsecrets": [
+      "1.0.0"
+    ],
+    "hiokkubernetes": [
+      "1.0.0"
+    ],
+    "hiokregistrypush": [
+      "1.0.0"
+    ],
+    "hiokstoragedownload": [
+      "1.0.0"
+    ],
+    "hiokstorageupload": [
+      "1.0.0"
+    ],
+    "hiokvmpower": [
+      "1.0.0"
+    ],
+    "hiokvmrun": [
+      "1.0.0"
+    ]
+  },
+  "warnings": []
+}

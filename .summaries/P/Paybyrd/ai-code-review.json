@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "Paybyrd",
+  "extension": "ai-code-review",
+  "sourceTree": "9eb0aadf5afc18c27b2138959b8a4ad01bfca468",
+  "tasks": {
+    "a3f27b60-5f29-4e2a-b83d-cc8a7db3f112": [
+      "2.0.0",
+      "2.0.1",
+      "2.0.2",
+      "2.1.0",
+      "2.1.1",
+      "2.2.0",
+      "2.2.1",
+      "2.2.2"
+    ],
+    "aicodereview": [
+      "2.0.0",
+      "2.0.1",
+      "2.0.2",
+      "2.1.0",
+      "2.1.1",
+      "2.2.0",
+      "2.2.1",
+      "2.2.2"
+    ],
+    "paybyrd.ai-code-review.custom-build-release-task.a3f27b60-5f29-4e2a-b83d-cc8a7db3f112": [
+      "2.0.0",
+      "2.0.1",
+      "2.0.2",
+      "2.1.0",
+      "2.1.1",
+      "2.2.0",
+      "2.2.1",
+      "2.2.2"
+    ],
+    "paybyrd.ai-code-review.custom-build-release-task.aicodereview": [
+      "2.0.0",
+      "2.0.1",
+      "2.0.2",
+      "2.1.0",
+      "2.1.1",
+      "2.2.0",
+      "2.2.1",
+      "2.2.2"
+    ]
+  },
+  "warnings": []
+}

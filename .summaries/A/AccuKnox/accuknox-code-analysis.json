@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "AccuKnox",
+  "extension": "accuknox-code-analysis",
+  "sourceTree": "1c0487c0b8ab1d9a2ff52c77e158a9fe91f029e0",
+  "tasks": {
+    "accuknox-code-analysis": [
+      "1.0.0",
+      "2.0.0",
+      "2.2.0",
+      "2.3.0",
+      "3.0.0",
+      "3.1.0",
+      "3.2.0",
+      "3.3.0",
+      "3.4.0",
+      "3.5.0"
+    ],
+    "accuknox.accuknox-code-analysis.accuknox-code-analysis.accuknox-code-analysis": [
+      "1.0.0",
+      "2.0.0",
+      "2.2.0",
+      "2.3.0",
+      "3.0.0",
+      "3.1.0",
+      "3.2.0",
+      "3.3.0",
+      "3.4.0",
+      "3.5.0"
+    ],
+    "accuknox.accuknox-code-analysis.accuknox-code-analysis.d2b8b209-2770-409f-9f24-3cda44c6a541": [
+      "1.0.0",
+      "2.0.0",
+      "2.2.0",
+      "2.3.0",
+      "3.0.0",
+      "3.1.0",
+      "3.2.0",
+      "3.3.0",
+      "3.4.0",
+      "3.5.0"
+    ],
+    "d2b8b209-2770-409f-9f24-3cda44c6a541": [
+      "1.0.0",
+      "2.0.0",
+      "2.2.0",
+      "2.3.0",
+      "3.0.0",
+      "3.1.0",
+      "3.2.0",
+      "3.3.0",
+      "3.4.0",
+      "3.5.0"
+    ]
+  },
+  "warnings": []
+}

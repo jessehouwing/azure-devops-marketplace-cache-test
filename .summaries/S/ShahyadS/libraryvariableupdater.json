@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "ShahyadS",
+  "extension": "libraryvariableupdater",
+  "sourceTree": "b56ebebd69841ca4d86684bb5de312c2ad03992e",
+  "tasks": {
+    "e6eadbcf-e6bf-498a-93d7-d2bae3bcb6c6": [
+      "1.0.8",
+      "1.0.9",
+      "1.0.25",
+      "1.0.26",
+      "1.0.27"
+    ],
+    "shahyads.libraryvariableupdater.variableupdater.e6eadbcf-e6bf-498a-93d7-d2bae3bcb6c6": [
+      "1.0.8",
+      "1.0.9",
+      "1.0.25",
+      "1.0.26",
+      "1.0.27"
+    ],
+    "shahyads.libraryvariableupdater.variableupdater.variableupdater": [
+      "1.0.8",
+      "1.0.9",
+      "1.0.25",
+      "1.0.26",
+      "1.0.27"
+    ],
+    "variableupdater": [
+      "1.0.8",
+      "1.0.9",
+      "1.0.25",
+      "1.0.26",
+      "1.0.27"
+    ]
+  },
+  "warnings": []
+}

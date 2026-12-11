@@ -1,0 +1,234 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "vikas-rajan",
+  "extension": "d365-buildreleasetask",
+  "sourceTree": "006309b5df4f9861af1940c44a8645833f084039",
+  "tasks": {
+    "351807b6-c27d-4165-b82f-94a4cc304d64": [
+      "1.1.11",
+      "1.1.12",
+      "1.1.13",
+      "1.1.14",
+      "1.1.19"
+    ],
+    "36864cd0-d1eb-48d4-adf0-df2a867185ce": [
+      "1.1.11",
+      "1.1.12",
+      "1.1.13",
+      "1.1.14",
+      "1.1.18"
+    ],
+    "4502b3f3-f794-4d9d-8b3f-c5b813fad8bc": [
+      "1.1.11",
+      "1.1.12",
+      "1.1.13",
+      "1.1.14",
+      "1.1.18"
+    ],
+    "633def46-148b-4100-9d5f-bc74881de42f": [
+      "0.1.2",
+      "0.1.6"
+    ],
+    "64ab01c8-c0b3-410d-8387-7aa6ba8fe406": [
+      "1.1.11",
+      "1.1.12",
+      "1.1.13",
+      "1.1.14",
+      "1.1.18"
+    ],
+    "a709d5ab-8356-4228-9172-58d362fc4aa7": [
+      "0.1.18"
+    ],
+    "c99afc94-05a2-4841-a45d-9eede9de0b83": [
+      "1.1.11",
+      "1.1.12",
+      "1.1.13",
+      "1.1.14",
+      "1.1.18"
+    ],
+    "d365_accessteamtemplates": [
+      "1.1.11",
+      "1.1.12",
+      "1.1.13",
+      "1.1.14",
+      "1.1.19"
+    ],
+    "d365_enableaccessteam": [
+      "1.1.11",
+      "1.1.12",
+      "1.1.13",
+      "1.1.14",
+      "1.1.18"
+    ],
+    "d365_exportdocumenttemplates": [
+      "0.1.2",
+      "0.1.6"
+    ],
+    "d365_importdatabycm": [
+      "1.1.11",
+      "1.1.12",
+      "1.1.13",
+      "1.1.14",
+      "1.1.18"
+    ],
+    "d365_importdocumenttemplates": [
+      "0.1.18"
+    ],
+    "d365_importsolutionbyconfig": [
+      "1.1.11",
+      "1.1.12",
+      "1.1.13",
+      "1.1.14",
+      "1.1.18"
+    ],
+    "d365_retrieveaccessteamtemplates": [
+      "1.1.11",
+      "1.1.12",
+      "1.1.13",
+      "1.1.14",
+      "1.1.18"
+    ],
+    "d365_updatepluginconfiguration": [
+      "1.1.11",
+      "1.1.12",
+      "1.1.13",
+      "1.1.14",
+      "1.1.18"
+    ],
+    "d365_upsertentityrecord": [
+      "1.1.11",
+      "1.1.12",
+      "1.1.13",
+      "1.1.14",
+      "1.1.18"
+    ],
+    "dee89d92-4c00-4ea0-bb70-ab24b3f6c469": [
+      "1.1.11",
+      "1.1.12",
+      "1.1.13",
+      "1.1.14",
+      "1.1.18"
+    ],
+    "e5fabfb7-0bda-484c-b0eb-e821ec7bb8b0": [
+      "1.1.11",
+      "1.1.12",
+      "1.1.13",
+      "1.1.14",
+      "1.1.18"
+    ],
+    "vikas-rajan.d365-buildreleasetask.d365_accessteamtemplates.351807b6-c27d-4165-b82f-94a4cc304d64": [
+      "1.1.11",
+      "1.1.12",
+      "1.1.13",
+      "1.1.14",
+      "1.1.19"
+    ],
+    "vikas-rajan.d365-buildreleasetask.d365_accessteamtemplates.d365_accessteamtemplates": [
+      "1.1.11",
+      "1.1.12",
+      "1.1.13",
+      "1.1.14",
+      "1.1.19"
+    ],
+    "vikas-rajan.d365-buildreleasetask.d365_enableaccessteam.36864cd0-d1eb-48d4-adf0-df2a867185ce": [
+      "1.1.11",
+      "1.1.12",
+      "1.1.13",
+      "1.1.14",
+      "1.1.18"
+    ],
+    "vikas-rajan.d365-buildreleasetask.d365_enableaccessteam.d365_enableaccessteam": [
+      "1.1.11",
+      "1.1.12",
+      "1.1.13",
+      "1.1.14",
+      "1.1.18"
+    ],
+    "vikas-rajan.d365-buildreleasetask.d365_exportdocumenttemplates.633def46-148b-4100-9d5f-bc74881de42f": [
+      "0.1.2",
+      "0.1.6"
+    ],
+    "vikas-rajan.d365-buildreleasetask.d365_exportdocumenttemplates.d365_exportdocumenttemplates": [
+      "0.1.2",
+      "0.1.6"
+    ],
+    "vikas-rajan.d365-buildreleasetask.d365_importdatabycm.4502b3f3-f794-4d9d-8b3f-c5b813fad8bc": [
+      "1.1.11",
+      "1.1.12",
+      "1.1.13",
+      "1.1.14",
+      "1.1.18"
+    ],
+    "vikas-rajan.d365-buildreleasetask.d365_importdatabycm.d365_importdatabycm": [
+      "1.1.11",
+      "1.1.12",
+      "1.1.13",
+      "1.1.14",
+      "1.1.18"
+    ],
+    "vikas-rajan.d365-buildreleasetask.d365_importdocumenttemplates.a709d5ab-8356-4228-9172-58d362fc4aa7": [
+      "0.1.18"
+    ],
+    "vikas-rajan.d365-buildreleasetask.d365_importdocumenttemplates.d365_importdocumenttemplates": [
+      "0.1.18"
+    ],
+    "vikas-rajan.d365-buildreleasetask.d365_importsolutionbyconfig.64ab01c8-c0b3-410d-8387-7aa6ba8fe406": [
+      "1.1.11",
+      "1.1.12",
+      "1.1.13",
+      "1.1.14",
+      "1.1.18"
+    ],
+    "vikas-rajan.d365-buildreleasetask.d365_importsolutionbyconfig.d365_importsolutionbyconfig": [
+      "1.1.11",
+      "1.1.12",
+      "1.1.13",
+      "1.1.14",
+      "1.1.18"
+    ],
+    "vikas-rajan.d365-buildreleasetask.d365_retrieveaccessteamtemplates.d365_retrieveaccessteamtemplates": [
+      "1.1.11",
+      "1.1.12",
+      "1.1.13",
+      "1.1.14",
+      "1.1.18"
+    ],
+    "vikas-rajan.d365-buildreleasetask.d365_retrieveaccessteamtemplates.e5fabfb7-0bda-484c-b0eb-e821ec7bb8b0": [
+      "1.1.11",
+      "1.1.12",
+      "1.1.13",
+      "1.1.14",
+      "1.1.18"
+    ],
+    "vikas-rajan.d365-buildreleasetask.d365_updatepluginconfiguration.d365_updatepluginconfiguration": [
+      "1.1.11",
+      "1.1.12",
+      "1.1.13",
+      "1.1.14",
+      "1.1.18"
+    ],
+    "vikas-rajan.d365-buildreleasetask.d365_updatepluginconfiguration.dee89d92-4c00-4ea0-bb70-ab24b3f6c469": [
+      "1.1.11",
+      "1.1.12",
+      "1.1.13",
+      "1.1.14",
+      "1.1.18"
+    ],
+    "vikas-rajan.d365-buildreleasetask.d365_upsertentityrecord.c99afc94-05a2-4841-a45d-9eede9de0b83": [
+      "1.1.11",
+      "1.1.12",
+      "1.1.13",
+      "1.1.14",
+      "1.1.18"
+    ],
+    "vikas-rajan.d365-buildreleasetask.d365_upsertentityrecord.d365_upsertentityrecord": [
+      "1.1.11",
+      "1.1.12",
+      "1.1.13",
+      "1.1.14",
+      "1.1.18"
+    ]
+  },
+  "warnings": []
+}

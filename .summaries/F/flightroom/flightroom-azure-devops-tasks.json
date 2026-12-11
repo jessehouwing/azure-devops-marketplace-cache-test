@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "flightroom",
+  "extension": "flightroom-azure-devops-tasks",
+  "sourceTree": "d5db61f03cfc11013c59c4df3d144c3abf73f504",
+  "tasks": {
+    "21dd8a5b-0dd1-43af-8f72-c8ec10a7e126": [
+      "1.0.3",
+      "1.0.4",
+      "1.0.5",
+      "1.0.6"
+    ],
+    "35e353e1-4d65-4122-a9b7-02099d2e5f20": [
+      "1.0.3",
+      "1.0.4",
+      "1.0.5",
+      "1.0.6"
+    ],
+    "flightroom-register-docker-image": [
+      "1.0.3",
+      "1.0.4",
+      "1.0.5",
+      "1.0.6"
+    ],
+    "flightroom-upload": [
+      "1.0.3",
+      "1.0.4",
+      "1.0.5",
+      "1.0.6"
+    ],
+    "flightroom.flightroom-azure-devops-tasks.flightroom-register-docker-image.21dd8a5b-0dd1-43af-8f72-c8ec10a7e126": [
+      "1.0.3",
+      "1.0.4",
+      "1.0.5",
+      "1.0.6"
+    ],
+    "flightroom.flightroom-azure-devops-tasks.flightroom-register-docker-image.flightroom-register-docker-image": [
+      "1.0.3",
+      "1.0.4",
+      "1.0.5",
+      "1.0.6"
+    ],
+    "flightroom.flightroom-azure-devops-tasks.microfrontend-upload.35e353e1-4d65-4122-a9b7-02099d2e5f20": [
+      "1.0.3",
+      "1.0.4",
+      "1.0.5",
+      "1.0.6"
+    ],
+    "flightroom.flightroom-azure-devops-tasks.microfrontend-upload.flightroom-upload": [
+      "1.0.3",
+      "1.0.4",
+      "1.0.5",
+      "1.0.6"
+    ]
+  },
+  "warnings": []
+}

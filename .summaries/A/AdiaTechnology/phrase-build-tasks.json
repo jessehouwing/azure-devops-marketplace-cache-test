@@ -1,0 +1,112 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "AdiaTechnology",
+  "extension": "phrase-build-tasks",
+  "sourceTree": "482bb2f9643cc793c47883c12d447e121c5670a3",
+  "tasks": {
+    "3f5956c8-dcb9-4469-bb3d-8f22f1265ebe": [
+      "0.4.0",
+      "0.5.0",
+      "0.6.0",
+      "0.7.0",
+      "0.8.0",
+      "0.9.0",
+      "0.10.0",
+      "0.11.0"
+    ],
+    "731afec8-1e8d-45e8-9a3f-5839afeb1de8": [
+      "0.2.0",
+      "0.4.0",
+      "0.5.0",
+      "0.6.0",
+      "0.7.0",
+      "0.8.0",
+      "0.9.0",
+      "0.10.0",
+      "0.11.0"
+    ],
+    "adiatechnology.phrase-build-tasks.phrase-task-download-resource.731afec8-1e8d-45e8-9a3f-5839afeb1de8": [
+      "0.2.0",
+      "0.4.0",
+      "0.5.0",
+      "0.6.0",
+      "0.7.0",
+      "0.8.0",
+      "0.9.0",
+      "0.10.0",
+      "0.11.0"
+    ],
+    "adiatechnology.phrase-build-tasks.phrase-task-download-resource.d3b8adfc-b8e8-4691-b071-4bce03bae749": [
+      "0.1.0"
+    ],
+    "adiatechnology.phrase-build-tasks.phrase-task-download-resource.phrase-build-task": [
+      "0.1.0"
+    ],
+    "adiatechnology.phrase-build-tasks.phrase-task-download-resource.phrase-download-task": [
+      "0.2.0",
+      "0.4.0",
+      "0.5.0",
+      "0.6.0",
+      "0.7.0",
+      "0.8.0",
+      "0.9.0",
+      "0.10.0",
+      "0.11.0"
+    ],
+    "adiatechnology.phrase-build-tasks.phrase-task-upload-resource.3f5956c8-dcb9-4469-bb3d-8f22f1265ebe": [
+      "0.4.0",
+      "0.5.0",
+      "0.6.0",
+      "0.7.0",
+      "0.8.0",
+      "0.9.0",
+      "0.10.0",
+      "0.11.0"
+    ],
+    "adiatechnology.phrase-build-tasks.phrase-task-upload-resource.d3b8adfc-b8e8-4691-b071-4bce03bae749": [
+      "0.1.0"
+    ],
+    "adiatechnology.phrase-build-tasks.phrase-task-upload-resource.phrase-build-task": [
+      "0.1.0"
+    ],
+    "adiatechnology.phrase-build-tasks.phrase-task-upload-resource.phrase-upload-task": [
+      "0.4.0",
+      "0.5.0",
+      "0.6.0",
+      "0.7.0",
+      "0.8.0",
+      "0.9.0",
+      "0.10.0",
+      "0.11.0"
+    ],
+    "d3b8adfc-b8e8-4691-b071-4bce03bae749": [
+      "0.1.0"
+    ],
+    "phrase-build-task": [
+      "0.1.0"
+    ],
+    "phrase-download-task": [
+      "0.2.0",
+      "0.4.0",
+      "0.5.0",
+      "0.6.0",
+      "0.7.0",
+      "0.8.0",
+      "0.9.0",
+      "0.10.0",
+      "0.11.0"
+    ],
+    "phrase-upload-task": [
+      "0.4.0",
+      "0.5.0",
+      "0.6.0",
+      "0.7.0",
+      "0.8.0",
+      "0.9.0",
+      "0.10.0",
+      "0.11.0"
+    ]
+  },
+  "warnings": []
+}

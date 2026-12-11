@@ -1,0 +1,118 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "andremarques023",
+  "extension": "DnxTools",
+  "sourceTree": "43fe802ebdb5ce3ed0cc9ded57bff8e04808bc6b",
+  "tasks": {
+    "0366bd90-118b-11e6-b29f-8574dc09c50a": [
+      "0.1.0"
+    ],
+    "2237fe00-118b-11e6-a984-6bae6e8fe306": [
+      "0.1.0"
+    ],
+    "619fcb00-118a-11e6-a843-71d3f4730e86": [
+      "0.1.0"
+    ],
+    "8458e640-2c60-11e6-b33c-151de70562a4": [
+      "0.1.0"
+    ],
+    "90e84900-118a-11e6-8919-41eac3c3d2e7": [
+      "0.1.0"
+    ],
+    "andremarques023.dnxtools.dnxtools.dnubuild.d6a38ae0-118a-11e6-bb27-61068b66cb7c": [
+      "0.1.0"
+    ],
+    "andremarques023.dnxtools.dnxtools.dnubuild.dnubuild": [
+      "0.1.0"
+    ],
+    "andremarques023.dnxtools.dnxtools.dnucmdinstall.8458e640-2c60-11e6-b33c-151de70562a4": [
+      "0.1.0"
+    ],
+    "andremarques023.dnxtools.dnxtools.dnucmdinstall.dnucmdinstall": [
+      "0.1.0"
+    ],
+    "andremarques023.dnxtools.dnxtools.dnucmduninstall.c051fce0-2c60-11e6-b89d-9176a5588bd7": [
+      "0.1.0"
+    ],
+    "andremarques023.dnxtools.dnxtools.dnucmduninstall.dnucmduninstall": [
+      "0.1.0"
+    ],
+    "andremarques023.dnxtools.dnxtools.dnupack.dnupack": [
+      "0.1.0"
+    ],
+    "andremarques023.dnxtools.dnxtools.dnupack.ea2633b0-118a-11e6-87a9-699530e978bd": [
+      "0.1.0"
+    ],
+    "andremarques023.dnxtools.dnxtools.dnupublish.0366bd90-118b-11e6-b29f-8574dc09c50a": [
+      "0.1.0"
+    ],
+    "andremarques023.dnxtools.dnxtools.dnupublish.dnupublish": [
+      "0.1.0"
+    ],
+    "andremarques023.dnxtools.dnxtools.dnurestore.2237fe00-118b-11e6-a984-6bae6e8fe306": [
+      "0.1.0"
+    ],
+    "andremarques023.dnxtools.dnxtools.dnurestore.dnurestore": [
+      "0.1.0"
+    ],
+    "andremarques023.dnxtools.dnxtools.dnvminstall.90e84900-118a-11e6-8919-41eac3c3d2e7": [
+      "0.1.0"
+    ],
+    "andremarques023.dnxtools.dnxtools.dnvminstall.dnvminstall": [
+      "0.1.0"
+    ],
+    "andremarques023.dnxtools.dnxtools.dnvmsetup.b3d15ba0-118a-11e6-ada8-e5081aaa834e": [
+      "0.1.0"
+    ],
+    "andremarques023.dnxtools.dnxtools.dnvmsetup.dnvmsetup": [
+      "0.1.0"
+    ],
+    "andremarques023.dnxtools.dnxtools.dnxrun.619fcb00-118a-11e6-a843-71d3f4730e86": [
+      "0.1.0"
+    ],
+    "andremarques023.dnxtools.dnxtools.dnxrun.dnxrun": [
+      "0.1.0"
+    ],
+    "b3d15ba0-118a-11e6-ada8-e5081aaa834e": [
+      "0.1.0"
+    ],
+    "c051fce0-2c60-11e6-b89d-9176a5588bd7": [
+      "0.1.0"
+    ],
+    "d6a38ae0-118a-11e6-bb27-61068b66cb7c": [
+      "0.1.0"
+    ],
+    "dnubuild": [
+      "0.1.0"
+    ],
+    "dnucmdinstall": [
+      "0.1.0"
+    ],
+    "dnucmduninstall": [
+      "0.1.0"
+    ],
+    "dnupack": [
+      "0.1.0"
+    ],
+    "dnupublish": [
+      "0.1.0"
+    ],
+    "dnurestore": [
+      "0.1.0"
+    ],
+    "dnvminstall": [
+      "0.1.0"
+    ],
+    "dnvmsetup": [
+      "0.1.0"
+    ],
+    "dnxrun": [
+      "0.1.0"
+    ],
+    "ea2633b0-118a-11e6-87a9-699530e978bd": [
+      "0.1.0"
+    ]
+  },
+  "warnings": []
+}

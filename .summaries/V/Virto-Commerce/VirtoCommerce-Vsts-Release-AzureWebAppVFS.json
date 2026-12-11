@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "Virto-Commerce",
+  "extension": "VirtoCommerce-Vsts-Release-AzureWebAppVFS",
+  "sourceTree": "1221bf68f74c8d214b79ef56a48ed42b1645dbe5",
+  "tasks": {
+    "54b8705d-5469-4bd9-8c5b-48d6fa739068": [
+      "2.0.0",
+      "3.0.0",
+      "3.0.1"
+    ],
+    "virto-commerce.virtocommerce-vsts-release-azurewebappvfs.vc-vsts-azurewebappvfs-delete.54b8705d-5469-4bd9-8c5b-48d6fa739068": [
+      "2.0.0",
+      "3.0.0",
+      "3.0.1"
+    ],
+    "virto-commerce.virtocommerce-vsts-release-azurewebappvfs.vc-vsts-azurewebappvfs-delete.webappvfsdelete": [
+      "2.0.0",
+      "3.0.0",
+      "3.0.1"
+    ],
+    "webappvfsdelete": [
+      "2.0.0",
+      "3.0.0",
+      "3.0.1"
+    ]
+  },
+  "warnings": []
+}

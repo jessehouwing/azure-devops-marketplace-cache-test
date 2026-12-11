@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "hlvtrinh",
+  "extension": "hlv-azure-devops-extension-pack",
+  "sourceTree": "08c770207f086e8519d8d0c5de97315ae488e9da",
+  "tasks": {
+    "1e654a42-4fcd-41f4-81cf-e31b5161190b": [
+      "1.0.0",
+      "1.0.8"
+    ],
+    "1e654a42-4fcd-41f4-81cf-e31b5161191a": [
+      "1.2.1",
+      "1.2.2"
+    ],
+    "abf4d4ad-92b1-468d-a730-f501a00150d4": [
+      "1.0.15"
+    ],
+    "hlv-download-ftp-artifact": [
+      "1.2.1",
+      "1.2.2"
+    ],
+    "hlv-git-commands": [
+      "1.0.0",
+      "1.0.8"
+    ],
+    "hlv-publish-testplan-results": [
+      "1.0.15"
+    ],
+    "hlvtrinh.hlv-azure-devops-extension-pack.hlv-download-ftp-artifact.1e654a42-4fcd-41f4-81cf-e31b5161191a": [
+      "1.2.1",
+      "1.2.2"
+    ],
+    "hlvtrinh.hlv-azure-devops-extension-pack.hlv-download-ftp-artifact.hlv-download-ftp-artifact": [
+      "1.2.1",
+      "1.2.2"
+    ],
+    "hlvtrinh.hlv-azure-devops-extension-pack.hlv-git-commands.1e654a42-4fcd-41f4-81cf-e31b5161190b": [
+      "1.0.0",
+      "1.0.8"
+    ],
+    "hlvtrinh.hlv-azure-devops-extension-pack.hlv-git-commands.hlv-git-commands": [
+      "1.0.0",
+      "1.0.8"
+    ],
+    "hlvtrinh.hlv-azure-devops-extension-pack.hlv-publish-testplan-results.abf4d4ad-92b1-468d-a730-f501a00150d4": [
+      "1.0.15"
+    ],
+    "hlvtrinh.hlv-azure-devops-extension-pack.hlv-publish-testplan-results.hlv-publish-testplan-results": [
+      "1.0.15"
+    ]
+  },
+  "warnings": []
+}

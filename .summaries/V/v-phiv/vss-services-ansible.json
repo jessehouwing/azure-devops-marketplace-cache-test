@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "v-phiv",
+  "extension": "vss-services-ansible",
+  "sourceTree": "46c31669667ca5700c628b299fd7294d05d6b8f9",
+  "tasks": {
+    "574a071e-ecf3-4a5b-9c2a-b2760bb00b18": [
+      "0.251.0",
+      "0.251.2",
+      "0.251.4",
+      "0.251.6",
+      "0.251.8",
+      "0.252.0"
+    ],
+    "ansible": [
+      "0.251.0",
+      "0.251.2",
+      "0.251.4",
+      "0.251.6",
+      "0.251.8",
+      "0.252.0"
+    ],
+    "v-phiv.vss-services-ansible.ansible-task.574a071e-ecf3-4a5b-9c2a-b2760bb00b18": [
+      "0.251.0",
+      "0.251.2",
+      "0.251.4",
+      "0.251.6",
+      "0.251.8",
+      "0.252.0"
+    ],
+    "v-phiv.vss-services-ansible.ansible-task.ansible": [
+      "0.251.0",
+      "0.251.2",
+      "0.251.4",
+      "0.251.6",
+      "0.251.8",
+      "0.252.0"
+    ]
+  },
+  "warnings": []
+}

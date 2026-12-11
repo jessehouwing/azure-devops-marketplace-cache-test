@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "IBMDevOps",
+  "extension": "build-release-task-IBM",
+  "sourceTree": "f54d5386dd47687e01b81a75a142377b63bbe6bc",
+  "tasks": {
+    "09ecb8bf-a21a-47db-832f-8ec8a024a72c": [
+      "0.4.1",
+      "0.5.1",
+      "0.7.1",
+      "0.8.1"
+    ],
+    "427f290c-0813-4d67-8d80-1b688d7d6f8b": [
+      "0.3.0",
+      "0.6.0",
+      "0.7.0"
+    ],
+    "65510b98-105b-4a00-b75e-c9fee29541b8": [
+      "0.3.1",
+      "0.4.1",
+      "0.5.1"
+    ],
+    "9aedb129-53d6-492f-a306-45b7e1a95bb4": [
+      "0.17.1",
+      "0.18.1",
+      "0.20.1",
+      "0.21.1",
+      "1.1.1"
+    ],
+    "ibmdevops.build-release-task-ibm.rft.09ecb8bf-a21a-47db-832f-8ec8a024a72c": [
+      "0.4.1",
+      "0.5.1",
+      "0.7.1",
+      "0.8.1"
+    ],
+    "ibmdevops.build-release-task-ibm.rft.ibmrtasuitask": [
+      "0.4.1",
+      "0.5.1",
+      "0.7.1",
+      "0.8.1"
+    ],
+    "ibmdevops.build-release-task-ibm.rit.65510b98-105b-4a00-b75e-c9fee29541b8": [
+      "0.3.1",
+      "0.4.1",
+      "0.5.1"
+    ],
+    "ibmdevops.build-release-task-ibm.rit.ibmrationalapitask": [
+      "0.3.1",
+      "0.4.1",
+      "0.5.1"
+    ],
+    "ibmdevops.build-release-task-ibm.rpt.427f290c-0813-4d67-8d80-1b688d7d6f8b": [
+      "0.3.0",
+      "0.6.0",
+      "0.7.0"
+    ],
+    "ibmdevops.build-release-task-ibm.rpt.ibmrtasperformancetask": [
+      "0.3.0",
+      "0.6.0",
+      "0.7.0"
+    ],
+    "ibmdevops.build-release-task-ibm.rtas.9aedb129-53d6-492f-a306-45b7e1a95bb4": [
+      "0.17.1",
+      "0.18.1",
+      "0.20.1",
+      "0.21.1",
+      "1.1.1"
+    ],
+    "ibmdevops.build-release-task-ibm.rtas.rtastask": [
+      "0.17.1",
+      "0.18.1",
+      "0.20.1",
+      "0.21.1",
+      "1.1.1"
+    ],
+    "ibmrationalapitask": [
+      "0.3.1",
+      "0.4.1",
+      "0.5.1"
+    ],
+    "ibmrtasperformancetask": [
+      "0.3.0",
+      "0.6.0",
+      "0.7.0"
+    ],
+    "ibmrtasuitask": [
+      "0.4.1",
+      "0.5.1",
+      "0.7.1",
+      "0.8.1"
+    ],
+    "rtastask": [
+      "0.17.1",
+      "0.18.1",
+      "0.20.1",
+      "0.21.1",
+      "1.1.1"
+    ]
+  },
+  "warnings": []
+}

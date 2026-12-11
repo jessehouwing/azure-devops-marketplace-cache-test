@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "dp7g09",
+  "extension": "next-folder-task",
+  "sourceTree": "07c2853232cbf1d6636d91e038d1d40dc9659080",
+  "tasks": {
+    "60d7c5c0-7819-49d9-be44-696e8f27c63c": [
+      "0.0.1",
+      "0.0.2",
+      "0.1.2",
+      "0.1.5",
+      "0.1.6",
+      "0.1.7",
+      "0.1.8",
+      "0.1.9"
+    ],
+    "dp7g09.next-folder-task.custom-build-release-task.60d7c5c0-7819-49d9-be44-696e8f27c63c": [
+      "0.0.1",
+      "0.0.2",
+      "0.1.2",
+      "0.1.5",
+      "0.1.6",
+      "0.1.7",
+      "0.1.8",
+      "0.1.9"
+    ],
+    "dp7g09.next-folder-task.custom-build-release-task.nextfoldertask": [
+      "0.0.1",
+      "0.0.2",
+      "0.1.2",
+      "0.1.5",
+      "0.1.6",
+      "0.1.7",
+      "0.1.8",
+      "0.1.9"
+    ],
+    "nextfoldertask": [
+      "0.0.1",
+      "0.0.2",
+      "0.1.2",
+      "0.1.5",
+      "0.1.6",
+      "0.1.7",
+      "0.1.8",
+      "0.1.9"
+    ]
+  },
+  "warnings": []
+}

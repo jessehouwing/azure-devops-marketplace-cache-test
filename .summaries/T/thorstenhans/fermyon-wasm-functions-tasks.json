@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "thorstenhans",
+  "extension": "fermyon-wasm-functions-tasks",
+  "sourceTree": "1e69a42d0dc9ee3b083d7a9b0b25ce370b36e275",
+  "tasks": {
+    "170eadcb-31aa-4e8c-ad9c-715e94517e6c": [
+      "1.0.6"
+    ],
+    "82dc86ba-1813-422e-b5d3-3f26bb88f127": [
+      "1.0.6"
+    ],
+    "a4dbc3f4-2f63-44ad-9210-35595a3603ae": [
+      "1.0.6"
+    ],
+    "deploy-to-fermyon-wasm-functions": [
+      "1.0.6"
+    ],
+    "get-fermyon-wasm-functions-app-id": [
+      "1.0.6"
+    ],
+    "spin-aka-login": [
+      "1.0.6"
+    ],
+    "thorstenhans.fermyon-wasm-functions-tasks.spin-aka-deploy.a4dbc3f4-2f63-44ad-9210-35595a3603ae": [
+      "1.0.6"
+    ],
+    "thorstenhans.fermyon-wasm-functions-tasks.spin-aka-deploy.deploy-to-fermyon-wasm-functions": [
+      "1.0.6"
+    ],
+    "thorstenhans.fermyon-wasm-functions-tasks.spin-aka-get-app-id.82dc86ba-1813-422e-b5d3-3f26bb88f127": [
+      "1.0.6"
+    ],
+    "thorstenhans.fermyon-wasm-functions-tasks.spin-aka-get-app-id.get-fermyon-wasm-functions-app-id": [
+      "1.0.6"
+    ],
+    "thorstenhans.fermyon-wasm-functions-tasks.spin-aka-login.170eadcb-31aa-4e8c-ad9c-715e94517e6c": [
+      "1.0.6"
+    ],
+    "thorstenhans.fermyon-wasm-functions-tasks.spin-aka-login.spin-aka-login": [
+      "1.0.6"
+    ]
+  },
+  "warnings": []
+}

@@ -1,0 +1,78 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "JoshuaTheMiller",
+  "extension": "hello-world",
+  "sourceTree": "43f19ad9ef4dea40e5377b648d6e82e7c6d66fff",
+  "tasks": {
+    "382db202-f379-4780-9e0d-af0f3f295db8": [
+      "0.1.0",
+      "0.1.1",
+      "0.2.0",
+      "0.3.0",
+      "0.4.0",
+      "0.4.1",
+      "0.4.2",
+      "0.5.0",
+      "0.6.0",
+      "0.7.0"
+    ],
+    "77c2a7b1-1296-4f85-b72a-789a05bee697": [
+      "0.1.0",
+      "0.2.0"
+    ],
+    "installhelloworld": [
+      "0.1.0",
+      "0.1.1",
+      "0.2.0",
+      "0.3.0",
+      "0.4.0",
+      "0.4.1",
+      "0.4.2",
+      "0.5.0",
+      "0.6.0",
+      "0.7.0"
+    ],
+    "joshuathemiller.hello-world.install-task.382db202-f379-4780-9e0d-af0f3f295db8": [
+      "0.1.0",
+      "0.1.1",
+      "0.2.0",
+      "0.3.0",
+      "0.4.0",
+      "0.4.1",
+      "0.4.2",
+      "0.5.0",
+      "0.6.0",
+      "0.7.0"
+    ],
+    "joshuathemiller.hello-world.install-task.installhelloworld": [
+      "0.1.0",
+      "0.1.1",
+      "0.2.0",
+      "0.3.0",
+      "0.4.0",
+      "0.4.1",
+      "0.4.2",
+      "0.5.0",
+      "0.6.0",
+      "0.7.0"
+    ],
+    "joshuathemiller.hello-world.run-task.77c2a7b1-1296-4f85-b72a-789a05bee697": [
+      "0.1.0",
+      "0.2.0"
+    ],
+    "joshuathemiller.hello-world.run-task.runhelloworld": [
+      "0.1.0"
+    ],
+    "joshuathemiller.hello-world.run-task.runhelloworldapp": [
+      "0.2.0"
+    ],
+    "runhelloworld": [
+      "0.1.0"
+    ],
+    "runhelloworldapp": [
+      "0.2.0"
+    ]
+  },
+  "warnings": []
+}

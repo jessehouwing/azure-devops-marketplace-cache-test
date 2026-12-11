@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "Carbonetes",
+  "extension": "diggity",
+  "sourceTree": "08e864f0b0a3885e0fefc01f788312ecb491b4dc",
+  "tasks": {
+    "carbonetes.diggity.diggity.diggity": [
+      "1.0.121"
+    ],
+    "carbonetes.diggity.diggity.e3a1c2b4-1234-5678-9abc-def012345678": [
+      "1.0.121"
+    ],
+    "diggity": [
+      "1.0.121"
+    ],
+    "e3a1c2b4-1234-5678-9abc-def012345678": [
+      "1.0.121"
+    ]
+  },
+  "warnings": []
+}

@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "bernardomk",
+  "extension": "ecs-render-task-definition",
+  "sourceTree": "d19e8e70565eb6227858419022b584cfefffcee2",
+  "tasks": {
+    "2a7fcd2a-b769-4d91-a344-de859e723847": [
+      "1.0.0"
+    ],
+    "bernardomk.ecs-render-task-definition.ecs-render-task.2a7fcd2a-b769-4d91-a344-de859e723847": [
+      "1.0.0"
+    ],
+    "bernardomk.ecs-render-task-definition.ecs-render-task.ecsrendertaskdefinition": [
+      "1.0.0"
+    ],
+    "ecsrendertaskdefinition": [
+      "1.0.0"
+    ]
+  },
+  "warnings": []
+}

@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "JohnSeong",
+  "extension": "claude-code-review",
+  "sourceTree": "aac9a582190c639db01a7f70bb234f07fbf9a1f1",
+  "tasks": {
+    "claudecodereview": [
+      "1.0.0",
+      "1.1.0",
+      "1.1.1"
+    ],
+    "e255e7a8-1914-4e0e-994f-60ebc36d021d": [
+      "1.0.0",
+      "1.1.0",
+      "1.1.1"
+    ],
+    "johnseong.claude-code-review.claude-code-review-task.claudecodereview": [
+      "1.0.0",
+      "1.1.0",
+      "1.1.1"
+    ],
+    "johnseong.claude-code-review.claude-code-review-task.e255e7a8-1914-4e0e-994f-60ebc36d021d": [
+      "1.0.0",
+      "1.1.0",
+      "1.1.1"
+    ]
+  },
+  "warnings": []
+}

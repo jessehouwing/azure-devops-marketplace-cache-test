@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "tylermurry",
+  "extension": "pr-landmine",
+  "sourceTree": "d0f85100f13840ca642fc4e9999f0a913622e791",
+  "tasks": {
+    "a0ef6bd7-c004-43b4-b694-a1c771d837f4": [
+      "1.0.0",
+      "1.0.1",
+      "1.0.2",
+      "1.0.3",
+      "1.0.4",
+      "1.0.5",
+      "1.0.6",
+      "1.0.7"
+    ],
+    "pr-landmine": [
+      "1.0.0",
+      "1.0.1",
+      "1.0.2",
+      "1.0.3",
+      "1.0.4",
+      "1.0.5",
+      "1.0.6",
+      "1.0.7"
+    ],
+    "tylermurry.pr-landmine.custom-build-release-task.a0ef6bd7-c004-43b4-b694-a1c771d837f4": [
+      "1.0.0",
+      "1.0.1",
+      "1.0.2",
+      "1.0.3",
+      "1.0.4",
+      "1.0.5",
+      "1.0.6",
+      "1.0.7"
+    ],
+    "tylermurry.pr-landmine.custom-build-release-task.pr-landmine": [
+      "1.0.0",
+      "1.0.1",
+      "1.0.2",
+      "1.0.3",
+      "1.0.4",
+      "1.0.5",
+      "1.0.6",
+      "1.0.7"
+    ]
+  },
+  "warnings": []
+}

@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "geeklearningio",
+  "extension": "gl-vsts-tasks-ghost",
+  "sourceTree": "2ec4ecc9dbd587da138ae1e67040cf39af5f396f",
+  "tasks": {
+    "7ffedbc4-ff2a-4b3c-8ad6-9ea1958275c9": [
+      "0.1.19",
+      "0.1.21",
+      "0.1.23",
+      "0.1.24",
+      "1.0.999",
+      "1.0.1003",
+      "1.0.1006",
+      "2.0.999",
+      "2.0.1008"
+    ],
+    "geeklearningio.gl-vsts-tasks-ghost.ghost-theme-uploader-task.7ffedbc4-ff2a-4b3c-8ad6-9ea1958275c9": [
+      "0.1.19",
+      "0.1.21",
+      "0.1.23",
+      "0.1.24",
+      "1.0.999",
+      "1.0.1003",
+      "1.0.1006",
+      "2.0.999",
+      "2.0.1008"
+    ],
+    "geeklearningio.gl-vsts-tasks-ghost.ghost-theme-uploader-task.ghost": [
+      "0.1.19",
+      "0.1.21",
+      "0.1.23",
+      "0.1.24",
+      "1.0.999",
+      "1.0.1003",
+      "1.0.1006",
+      "2.0.999",
+      "2.0.1008"
+    ],
+    "ghost": [
+      "0.1.19",
+      "0.1.21",
+      "0.1.23",
+      "0.1.24",
+      "1.0.999",
+      "1.0.1003",
+      "1.0.1006",
+      "2.0.999",
+      "2.0.1008"
+    ]
+  },
+  "warnings": []
+}

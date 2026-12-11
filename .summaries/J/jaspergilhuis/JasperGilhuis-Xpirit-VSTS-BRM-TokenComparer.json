@@ -1,0 +1,70 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "jaspergilhuis",
+  "extension": "JasperGilhuis-Xpirit-VSTS-BRM-TokenComparer",
+  "sourceTree": "8b3fa793e13ae40da285ebba3ccb9882217b5d57",
+  "tasks": {
+    "4c2ad5b6-2102-4399-ba5d-15651cfabf67": [
+      "1.0.280",
+      "1.0.284",
+      "1.0.286",
+      "1.0.289",
+      "1.0.290",
+      "1.0.292",
+      "1.0.293",
+      "1.0.294",
+      "1.0.295",
+      "1.0.296",
+      "1.0.310",
+      "1.0.311",
+      "1.0.312"
+    ],
+    "jaspergilhuis.jaspergilhuis-xpirit-vsts-brm-tokencomparer.vsts.brm.tokencomparer.4c2ad5b6-2102-4399-ba5d-15651cfabf67": [
+      "1.0.280",
+      "1.0.284",
+      "1.0.286",
+      "1.0.289",
+      "1.0.290",
+      "1.0.292",
+      "1.0.293",
+      "1.0.294",
+      "1.0.295",
+      "1.0.296",
+      "1.0.310",
+      "1.0.311",
+      "1.0.312"
+    ],
+    "jaspergilhuis.jaspergilhuis-xpirit-vsts-brm-tokencomparer.vsts.brm.tokencomparer.token comparer": [
+      "1.0.280",
+      "1.0.284",
+      "1.0.286",
+      "1.0.289",
+      "1.0.290",
+      "1.0.292",
+      "1.0.293",
+      "1.0.294",
+      "1.0.295",
+      "1.0.296",
+      "1.0.310",
+      "1.0.311",
+      "1.0.312"
+    ],
+    "token comparer": [
+      "1.0.280",
+      "1.0.284",
+      "1.0.286",
+      "1.0.289",
+      "1.0.290",
+      "1.0.292",
+      "1.0.293",
+      "1.0.294",
+      "1.0.295",
+      "1.0.296",
+      "1.0.310",
+      "1.0.311",
+      "1.0.312"
+    ]
+  },
+  "warnings": []
+}

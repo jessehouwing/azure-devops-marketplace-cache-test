@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "MoimHossain",
+  "extension": "mh-synapse-workspace-deployment",
+  "sourceTree": "35602c180ab83e22db09beccd23be26805731949",
+  "tasks": {
+    "72c29f72-1203-4712-b3de-c3dd51662435": [
+      "1.0.0"
+    ],
+    "e1633ea2-7b7b-4090-81d9-1cc2ec48aa3d": [
+      "1.0.0",
+      "1.1.0",
+      "1.2.0",
+      "1.4.0",
+      "1.5.0",
+      "1.7.0",
+      "1.7.1",
+      "1.7.2",
+      "1.7.4",
+      "1.7.5",
+      "1.7.6"
+    ],
+    "moimhossain.mh-synapse-workspace-deployment.mh-synapse-deploy.e1633ea2-7b7b-4090-81d9-1cc2ec48aa3d": [
+      "1.0.0",
+      "1.1.0",
+      "1.2.0",
+      "1.4.0",
+      "1.5.0",
+      "1.7.0",
+      "1.7.1",
+      "1.7.2",
+      "1.7.4",
+      "1.7.5",
+      "1.7.6"
+    ],
+    "moimhossain.mh-synapse-workspace-deployment.mh-synapse-deploy.synapse-workspace-deployment-wif": [
+      "1.0.0",
+      "1.1.0",
+      "1.2.0",
+      "1.4.0",
+      "1.5.0",
+      "1.7.0",
+      "1.7.1",
+      "1.7.2",
+      "1.7.4",
+      "1.7.5",
+      "1.7.6"
+    ],
+    "moimhossain.mh-synapse-workspace-deployment.mh-toggle-trigger.72c29f72-1203-4712-b3de-c3dd51662435": [
+      "1.0.0"
+    ],
+    "moimhossain.mh-synapse-workspace-deployment.mh-toggle-trigger.toggle-triggers-dev-wif": [
+      "1.0.0"
+    ],
+    "synapse-workspace-deployment-wif": [
+      "1.0.0",
+      "1.1.0",
+      "1.2.0",
+      "1.4.0",
+      "1.5.0",
+      "1.7.0",
+      "1.7.1",
+      "1.7.2",
+      "1.7.4",
+      "1.7.5",
+      "1.7.6"
+    ],
+    "toggle-triggers-dev-wif": [
+      "1.0.0"
+    ]
+  },
+  "warnings": []
+}

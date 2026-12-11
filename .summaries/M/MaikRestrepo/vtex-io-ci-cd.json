@@ -1,0 +1,530 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "MaikRestrepo",
+  "extension": "vtex-io-ci-cd",
+  "sourceTree": "eae06a6f54a7a4a9b9f73cb93b79016d2faccf5b",
+  "tasks": {
+    "055e0012-a30e-4852-85d8-99864168751a": [
+      "0.1.0",
+      "0.1.1",
+      "0.1.2",
+      "0.1.3",
+      "0.1.4",
+      "0.1.5",
+      "0.1.7",
+      "0.1.9",
+      "0.2.0"
+    ],
+    "13840d47-a545-4eb5-afec-96e3ea4baf4d": [
+      "1.0.10",
+      "1.0.11",
+      "1.1.0"
+    ],
+    "22ef0b79-fa1a-42c9-8207-18ccc54ac61e": [
+      "0.1.0",
+      "0.1.1",
+      "0.1.2",
+      "0.1.3",
+      "0.1.4",
+      "0.1.6",
+      "0.1.8",
+      "0.2.0"
+    ],
+    "2e35b6af-b747-47f6-a547-f9a040992117": [
+      "1.0.9",
+      "1.1.0"
+    ],
+    "550e9418-7873-4d82-bd81-6ba26c150cc3": [
+      "1.0.0",
+      "1.1.0"
+    ],
+    "7439f7d7-420c-41d0-b6b5-1bcede38a02d": [
+      "0.1.1",
+      "0.2.1",
+      "0.2.2",
+      "0.3.5",
+      "0.4.0"
+    ],
+    "74d8d681-3633-42b4-a487-9f040e836874": [
+      "1.0.1",
+      "1.1.0"
+    ],
+    "9604e813-61ad-4dcf-87b1-6696b85a83c9": [
+      "0.1.0",
+      "0.1.1",
+      "0.1.2",
+      "0.1.3",
+      "0.1.4",
+      "0.1.5",
+      "0.1.6",
+      "0.1.7",
+      "0.1.8",
+      "0.1.9",
+      "0.1.10",
+      "0.1.11",
+      "0.1.14",
+      "0.1.15",
+      "0.1.19",
+      "0.2.0",
+      "0.2.1",
+      "0.3.6",
+      "0.4.0"
+    ],
+    "ab44eae8-2de6-4f89-b764-6e7f5578ee60": [
+      "1.0.0",
+      "1.1.0"
+    ],
+    "c74e5326-4dde-4e6d-9201-77dfe607060c": [
+      "0.1.0",
+      "0.1.1",
+      "0.1.3",
+      "0.1.4",
+      "0.1.5",
+      "0.1.6",
+      "0.1.7",
+      "0.1.8",
+      "0.1.9",
+      "0.1.13",
+      "0.2.1",
+      "0.2.2",
+      "0.3.5",
+      "0.4.0"
+    ],
+    "c79fad9f-262d-4b65-b313-dbeacc167113": [
+      "0.1.0",
+      "0.1.1",
+      "0.1.2",
+      "0.1.3",
+      "0.1.4",
+      "0.1.5",
+      "0.1.6",
+      "0.1.7",
+      "0.1.8",
+      "0.1.9",
+      "0.1.10",
+      "0.1.11",
+      "0.1.12",
+      "0.1.15",
+      "0.1.16",
+      "0.1.17",
+      "0.1.20",
+      "0.2.1",
+      "0.2.2",
+      "0.3.5",
+      "0.3.6",
+      "0.4.0"
+    ],
+    "cdc7d671-3119-40ec-81f0-06af35554664": [
+      "0.1.0",
+      "0.1.4",
+      "0.2.1",
+      "0.2.2",
+      "0.3.5",
+      "0.4.0"
+    ],
+    "changeorigintosourcebranch": [
+      "1.0.0",
+      "1.1.0"
+    ],
+    "f23f7ccf-0fd5-4c00-9e60-a04935a4fb95": [
+      "0.1.4",
+      "0.2.0",
+      "0.2.1",
+      "0.3.5",
+      "0.3.6",
+      "0.4.0"
+    ],
+    "f96278f9-e5ea-419d-9cf1-1de8a498be72": [
+      "0.1.5",
+      "0.2.0"
+    ],
+    "gitpullrequestlabels": [
+      "1.0.1",
+      "1.1.0"
+    ],
+    "gitpullrequestmergeintobranch": [
+      "0.1.5",
+      "0.2.0"
+    ],
+    "gitpullrequestrelease": [
+      "0.1.0",
+      "0.1.1",
+      "0.1.2",
+      "0.1.3",
+      "0.1.4",
+      "0.1.5",
+      "0.1.6",
+      "0.1.7",
+      "0.1.8",
+      "0.1.9",
+      "0.1.10",
+      "0.1.11",
+      "0.1.14",
+      "0.1.15",
+      "0.1.19",
+      "0.2.0",
+      "0.2.1",
+      "0.3.6",
+      "0.4.0"
+    ],
+    "gitrelease": [
+      "0.1.4",
+      "0.2.0",
+      "0.2.1",
+      "0.3.5",
+      "0.3.6",
+      "0.4.0"
+    ],
+    "maikrestrepo.vtex-io-ci-cd.custom-build-git-pullrequest-labels-task.74d8d681-3633-42b4-a487-9f040e836874": [
+      "1.0.1",
+      "1.1.0"
+    ],
+    "maikrestrepo.vtex-io-ci-cd.custom-build-git-pullrequest-labels-task.gitpullrequestlabels": [
+      "1.0.1",
+      "1.1.0"
+    ],
+    "maikrestrepo.vtex-io-ci-cd.custom-build-git-pullrequest-mergeintobranch-task.f96278f9-e5ea-419d-9cf1-1de8a498be72": [
+      "0.1.5",
+      "0.2.0"
+    ],
+    "maikrestrepo.vtex-io-ci-cd.custom-build-git-pullrequest-mergeintobranch-task.gitpullrequestmergeintobranch": [
+      "0.1.5",
+      "0.2.0"
+    ],
+    "maikrestrepo.vtex-io-ci-cd.custom-build-git-pullrequest-release-task.9604e813-61ad-4dcf-87b1-6696b85a83c9": [
+      "0.1.0",
+      "0.1.1",
+      "0.1.2",
+      "0.1.3",
+      "0.1.4",
+      "0.1.5",
+      "0.1.6",
+      "0.1.7",
+      "0.1.8",
+      "0.1.9",
+      "0.1.10",
+      "0.1.11",
+      "0.1.14",
+      "0.1.15",
+      "0.1.19",
+      "0.2.0",
+      "0.2.1",
+      "0.3.6",
+      "0.4.0"
+    ],
+    "maikrestrepo.vtex-io-ci-cd.custom-build-git-pullrequest-release-task.gitpullrequestrelease": [
+      "0.1.0",
+      "0.1.1",
+      "0.1.2",
+      "0.1.3",
+      "0.1.4",
+      "0.1.5",
+      "0.1.6",
+      "0.1.7",
+      "0.1.8",
+      "0.1.9",
+      "0.1.10",
+      "0.1.11",
+      "0.1.14",
+      "0.1.15",
+      "0.1.19",
+      "0.2.0",
+      "0.2.1",
+      "0.3.6",
+      "0.4.0"
+    ],
+    "maikrestrepo.vtex-io-ci-cd.custom-build-git-release-task.f23f7ccf-0fd5-4c00-9e60-a04935a4fb95": [
+      "0.1.4",
+      "0.2.0",
+      "0.2.1",
+      "0.3.5",
+      "0.3.6",
+      "0.4.0"
+    ],
+    "maikrestrepo.vtex-io-ci-cd.custom-build-git-release-task.gitrelease": [
+      "0.1.4",
+      "0.2.0",
+      "0.2.1",
+      "0.3.5",
+      "0.3.6",
+      "0.4.0"
+    ],
+    "maikrestrepo.vtex-io-ci-cd.custom-build-project-changeorigintosourcebranch-task.550e9418-7873-4d82-bd81-6ba26c150cc3": [
+      "1.0.0",
+      "1.1.0"
+    ],
+    "maikrestrepo.vtex-io-ci-cd.custom-build-project-changeorigintosourcebranch-task.pullrequestchangeorigintosourcebranch": [
+      "1.0.0",
+      "1.1.0"
+    ],
+    "maikrestrepo.vtex-io-ci-cd.custom-build-project-publish-changeorigintosourcebranch-task.ab44eae8-2de6-4f89-b764-6e7f5578ee60": [
+      "1.0.0",
+      "1.1.0"
+    ],
+    "maikrestrepo.vtex-io-ci-cd.custom-build-project-publish-changeorigintosourcebranch-task.changeorigintosourcebranch": [
+      "1.0.0",
+      "1.1.0"
+    ],
+    "maikrestrepo.vtex-io-ci-cd.custom-build-project-setupdependencies-task.13840d47-a545-4eb5-afec-96e3ea4baf4d": [
+      "1.0.10",
+      "1.0.11",
+      "1.1.0"
+    ],
+    "maikrestrepo.vtex-io-ci-cd.custom-build-project-setupdependencies-task.projectsetupdependencies": [
+      "1.0.10",
+      "1.0.11",
+      "1.1.0"
+    ],
+    "maikrestrepo.vtex-io-ci-cd.custom-build-vtex-beta-task.055e0012-a30e-4852-85d8-99864168751a": [
+      "0.1.0",
+      "0.1.1",
+      "0.1.2",
+      "0.1.3",
+      "0.1.4",
+      "0.1.5",
+      "0.1.7",
+      "0.1.9",
+      "0.2.0"
+    ],
+    "maikrestrepo.vtex-io-ci-cd.custom-build-vtex-beta-task.vtexbuildbeta": [
+      "0.1.0",
+      "0.1.1",
+      "0.1.2",
+      "0.1.3",
+      "0.1.4",
+      "0.1.5",
+      "0.1.7",
+      "0.1.9",
+      "0.2.0"
+    ],
+    "maikrestrepo.vtex-io-ci-cd.custom-build-vtex-deploy-task.7439f7d7-420c-41d0-b6b5-1bcede38a02d": [
+      "0.1.1",
+      "0.2.1",
+      "0.2.2",
+      "0.3.5",
+      "0.4.0"
+    ],
+    "maikrestrepo.vtex-io-ci-cd.custom-build-vtex-deploy-task.vtexdeploy": [
+      "0.1.1",
+      "0.2.1",
+      "0.2.2",
+      "0.3.5",
+      "0.4.0"
+    ],
+    "maikrestrepo.vtex-io-ci-cd.custom-build-vtex-login-task.2e35b6af-b747-47f6-a547-f9a040992117": [
+      "1.0.9",
+      "1.1.0"
+    ],
+    "maikrestrepo.vtex-io-ci-cd.custom-build-vtex-login-task.vtexlogin": [
+      "1.0.9",
+      "1.1.0"
+    ],
+    "maikrestrepo.vtex-io-ci-cd.custom-build-vtex-publish-task.c74e5326-4dde-4e6d-9201-77dfe607060c": [
+      "0.1.0",
+      "0.1.1",
+      "0.1.3",
+      "0.1.4",
+      "0.1.5",
+      "0.1.6",
+      "0.1.7",
+      "0.1.8",
+      "0.1.9",
+      "0.1.13",
+      "0.2.1",
+      "0.2.2",
+      "0.3.5",
+      "0.4.0"
+    ],
+    "maikrestrepo.vtex-io-ci-cd.custom-build-vtex-publish-task.vtexpublish": [
+      "0.1.0",
+      "0.1.1",
+      "0.1.3",
+      "0.1.4",
+      "0.1.5",
+      "0.1.6",
+      "0.1.7",
+      "0.1.8",
+      "0.1.9",
+      "0.1.13",
+      "0.2.1",
+      "0.2.2",
+      "0.3.5",
+      "0.4.0"
+    ],
+    "maikrestrepo.vtex-io-ci-cd.custom-build-vtex-pullrequest-deploy-task.cdc7d671-3119-40ec-81f0-06af35554664": [
+      "0.1.0",
+      "0.1.4",
+      "0.2.1",
+      "0.2.2",
+      "0.3.5",
+      "0.4.0"
+    ],
+    "maikrestrepo.vtex-io-ci-cd.custom-build-vtex-pullrequest-deploy-task.vtexpullrequestdeploy": [
+      "0.1.0",
+      "0.1.4",
+      "0.2.1",
+      "0.2.2",
+      "0.3.5",
+      "0.4.0"
+    ],
+    "maikrestrepo.vtex-io-ci-cd.custom-build-vtex-pullrequest-publish-task.c79fad9f-262d-4b65-b313-dbeacc167113": [
+      "0.1.0",
+      "0.1.1",
+      "0.1.2",
+      "0.1.3",
+      "0.1.4",
+      "0.1.5",
+      "0.1.6",
+      "0.1.7",
+      "0.1.8",
+      "0.1.9",
+      "0.1.10",
+      "0.1.11",
+      "0.1.12",
+      "0.1.15",
+      "0.1.16",
+      "0.1.17",
+      "0.1.20",
+      "0.2.1",
+      "0.2.2",
+      "0.3.5",
+      "0.3.6",
+      "0.4.0"
+    ],
+    "maikrestrepo.vtex-io-ci-cd.custom-build-vtex-pullrequest-publish-task.vtexpullrequestpublish": [
+      "0.1.0",
+      "0.1.1",
+      "0.1.2",
+      "0.1.3",
+      "0.1.4",
+      "0.1.5",
+      "0.1.6",
+      "0.1.7",
+      "0.1.8",
+      "0.1.9",
+      "0.1.10",
+      "0.1.11",
+      "0.1.12",
+      "0.1.15",
+      "0.1.16",
+      "0.1.17",
+      "0.1.20",
+      "0.2.1",
+      "0.2.2",
+      "0.3.5",
+      "0.3.6",
+      "0.4.0"
+    ],
+    "maikrestrepo.vtex-io-ci-cd.custom-build-vtex-release-task.22ef0b79-fa1a-42c9-8207-18ccc54ac61e": [
+      "0.1.0",
+      "0.1.1",
+      "0.1.2",
+      "0.1.3",
+      "0.1.4",
+      "0.1.6",
+      "0.1.8",
+      "0.2.0"
+    ],
+    "maikrestrepo.vtex-io-ci-cd.custom-build-vtex-release-task.vtexbuildrelease": [
+      "0.1.0",
+      "0.1.1",
+      "0.1.2",
+      "0.1.3",
+      "0.1.4",
+      "0.1.6",
+      "0.1.8",
+      "0.2.0"
+    ],
+    "projectsetupdependencies": [
+      "1.0.10",
+      "1.0.11",
+      "1.1.0"
+    ],
+    "pullrequestchangeorigintosourcebranch": [
+      "1.0.0",
+      "1.1.0"
+    ],
+    "vtexbuildbeta": [
+      "0.1.0",
+      "0.1.1",
+      "0.1.2",
+      "0.1.3",
+      "0.1.4",
+      "0.1.5",
+      "0.1.7",
+      "0.1.9",
+      "0.2.0"
+    ],
+    "vtexbuildrelease": [
+      "0.1.0",
+      "0.1.1",
+      "0.1.2",
+      "0.1.3",
+      "0.1.4",
+      "0.1.6",
+      "0.1.8",
+      "0.2.0"
+    ],
+    "vtexdeploy": [
+      "0.1.1",
+      "0.2.1",
+      "0.2.2",
+      "0.3.5",
+      "0.4.0"
+    ],
+    "vtexlogin": [
+      "1.0.9",
+      "1.1.0"
+    ],
+    "vtexpublish": [
+      "0.1.0",
+      "0.1.1",
+      "0.1.3",
+      "0.1.4",
+      "0.1.5",
+      "0.1.6",
+      "0.1.7",
+      "0.1.8",
+      "0.1.9",
+      "0.1.13",
+      "0.2.1",
+      "0.2.2",
+      "0.3.5",
+      "0.4.0"
+    ],
+    "vtexpullrequestdeploy": [
+      "0.1.0",
+      "0.1.4",
+      "0.2.1",
+      "0.2.2",
+      "0.3.5",
+      "0.4.0"
+    ],
+    "vtexpullrequestpublish": [
+      "0.1.0",
+      "0.1.1",
+      "0.1.2",
+      "0.1.3",
+      "0.1.4",
+      "0.1.5",
+      "0.1.6",
+      "0.1.7",
+      "0.1.8",
+      "0.1.9",
+      "0.1.10",
+      "0.1.11",
+      "0.1.12",
+      "0.1.15",
+      "0.1.16",
+      "0.1.17",
+      "0.1.20",
+      "0.2.1",
+      "0.2.2",
+      "0.3.5",
+      "0.3.6",
+      "0.4.0"
+    ]
+  },
+  "warnings": []
+}

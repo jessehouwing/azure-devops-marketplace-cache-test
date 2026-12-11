@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "iowacomputergurus",
+  "extension": "dotnetcore-pipeline-tasks",
+  "sourceTree": "a192d316526a909c9a4063c934c09260a2ef37c2",
+  "tasks": {
+    "9a4aaa5b-0edd-4018-b9eb-60dbba0ab713": [
+      "2.0.0",
+      "2.0.1",
+      "2.2.0"
+    ],
+    "azure-devops-efcore-script-task": [
+      "2.0.0",
+      "2.1.5",
+      "2.1.6",
+      "2.1.8",
+      "2.2.8",
+      "2.3.1",
+      "2.3.2"
+    ],
+    "c70ddfd9-8884-4536-9e3b-a5528aa408b8": [
+      "2.0.0",
+      "2.1.5",
+      "2.1.6",
+      "2.1.8",
+      "2.2.8",
+      "2.3.1",
+      "2.3.2"
+    ],
+    "iowacomputergurus.dotnetcore-pipeline-tasks.azure-devops-efcore-script-task.azure-devops-efcore-script-task": [
+      "2.0.0",
+      "2.1.5",
+      "2.1.6",
+      "2.1.8",
+      "2.2.8",
+      "2.3.1",
+      "2.3.2"
+    ],
+    "iowacomputergurus.dotnetcore-pipeline-tasks.azure-devops-efcore-script-task.c70ddfd9-8884-4536-9e3b-a5528aa408b8": [
+      "2.0.0",
+      "2.1.5",
+      "2.1.6",
+      "2.1.8",
+      "2.2.8",
+      "2.3.1",
+      "2.3.2"
+    ],
+    "iowacomputergurus.dotnetcore-pipeline-tasks.set-dot-net-core-assembly-version.9a4aaa5b-0edd-4018-b9eb-60dbba0ab713": [
+      "2.0.0",
+      "2.0.1",
+      "2.2.0"
+    ],
+    "iowacomputergurus.dotnetcore-pipeline-tasks.set-dot-net-core-assembly-version.set-dotnetcore-assembly-version": [
+      "2.0.0",
+      "2.0.1",
+      "2.2.0"
+    ],
+    "set-dotnetcore-assembly-version": [
+      "2.0.0",
+      "2.0.1",
+      "2.2.0"
+    ]
+  },
+  "warnings": []
+}

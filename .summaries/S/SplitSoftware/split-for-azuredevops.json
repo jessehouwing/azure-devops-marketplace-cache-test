@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "SplitSoftware",
+  "extension": "split-for-azuredevops",
+  "sourceTree": "f88fae02819de1d3d892665281f9e69e169ada1b",
+  "tasks": {
+    "184d6e5d-f8c1-429a-a90f-ff39dc4334ac": [
+      "1.0.0",
+      "2.0.0",
+      "3.0.0",
+      "4.0.0",
+      "4.2.0",
+      "4.2.2",
+      "4.2.3"
+    ],
+    "splitsoftware.split-for-azuredevops.split-release-task.184d6e5d-f8c1-429a-a90f-ff39dc4334ac": [
+      "1.0.0",
+      "2.0.0",
+      "3.0.0",
+      "4.0.0",
+      "4.2.0",
+      "4.2.2",
+      "4.2.3"
+    ],
+    "splitsoftware.split-for-azuredevops.split-release-task.splitupdatedefinition": [
+      "1.0.0",
+      "2.0.0",
+      "3.0.0",
+      "4.0.0",
+      "4.2.0",
+      "4.2.2",
+      "4.2.3"
+    ],
+    "splitupdatedefinition": [
+      "1.0.0",
+      "2.0.0",
+      "3.0.0",
+      "4.0.0",
+      "4.2.0",
+      "4.2.2",
+      "4.2.3"
+    ]
+  },
+  "warnings": []
+}

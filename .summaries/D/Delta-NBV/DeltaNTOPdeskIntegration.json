@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "Delta-NBV",
+  "extension": "DeltaNTOPdeskIntegration",
+  "sourceTree": "b8fa5680937e86f27f4caa22bbf877dd6e36eed8",
+  "tasks": {
+    "40fbb676-8235-4b87-9473-049e255010ae": [
+      "1.0.237",
+      "1.0.240",
+      "1.0.244",
+      "1.0.247",
+      "1.1.250",
+      "1.2.298",
+      "1.2.314"
+    ],
+    "delta-nbv.deltantopdeskintegration.deltan-topdeskchangemanagementintegration-managechangerequest.40fbb676-8235-4b87-9473-049e255010ae": [
+      "1.0.237",
+      "1.0.240",
+      "1.0.244",
+      "1.0.247",
+      "1.1.250",
+      "1.2.298",
+      "1.2.314"
+    ],
+    "delta-nbv.deltantopdeskintegration.deltan-topdeskchangemanagementintegration-managechangerequest.deltantopdeskmanagechangerequest": [
+      "1.0.237",
+      "1.0.240",
+      "1.0.244",
+      "1.0.247",
+      "1.1.250",
+      "1.2.298",
+      "1.2.314"
+    ],
+    "deltantopdeskmanagechangerequest": [
+      "1.0.237",
+      "1.0.240",
+      "1.0.244",
+      "1.0.247",
+      "1.1.250",
+      "1.2.298",
+      "1.2.314"
+    ]
+  },
+  "warnings": []
+}

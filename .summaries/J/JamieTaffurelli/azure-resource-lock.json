@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "JamieTaffurelli",
+  "extension": "azure-resource-lock",
+  "sourceTree": "94f7cf11e5423f58071fc09a9078025dd7116616",
+  "tasks": {
+    "43e18da9-1eab-447d-a0e7-70bfa9066848": [
+      "0.2.0",
+      "1.0.0"
+    ],
+    "azure-resource-lock": [
+      "0.2.0",
+      "1.0.0"
+    ],
+    "jamietaffurelli.azure-resource-lock.azure-resource-lock.43e18da9-1eab-447d-a0e7-70bfa9066848": [
+      "0.2.0",
+      "1.0.0"
+    ],
+    "jamietaffurelli.azure-resource-lock.azure-resource-lock.azure-resource-lock": [
+      "0.2.0",
+      "1.0.0"
+    ]
+  },
+  "warnings": []
+}

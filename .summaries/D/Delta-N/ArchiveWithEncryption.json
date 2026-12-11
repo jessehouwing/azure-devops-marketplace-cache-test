@@ -1,0 +1,62 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "Delta-N",
+  "extension": "ArchiveWithEncryption",
+  "sourceTree": "f14ca1b5ebeb594a505e712dc2afb2b4d420a72c",
+  "tasks": {
+    "850c8f90-736a-11e7-a022-fb39e4b90446": [
+      "0.1.6",
+      "1.0.0",
+      "2.0.0",
+      "2.1.0",
+      "2.2.0",
+      "2.2.1",
+      "2.2.2",
+      "2.2.3"
+    ],
+    "archivefileswithencryption": [
+      "0.1.6",
+      "1.0.0",
+      "2.0.0",
+      "2.1.0",
+      "2.2.0",
+      "2.2.1",
+      "2.2.2",
+      "2.2.3"
+    ],
+    "delta-n.archivewithencryption.archivefileswithencryption.850c8f90-736a-11e7-a022-fb39e4b90446": [
+      "0.1.6",
+      "1.0.0",
+      "2.0.0",
+      "2.1.0",
+      "2.2.0",
+      "2.2.1",
+      "2.2.2",
+      "2.2.3"
+    ],
+    "delta-n.archivewithencryption.archivefileswithencryption.archivefileswithencryption": [
+      "0.1.6",
+      "1.0.0",
+      "2.0.0",
+      "2.1.0",
+      "2.2.0",
+      "2.2.1",
+      "2.2.2",
+      "2.2.3"
+    ],
+    "delta-n.archivewithencryption.extractfileswithencryption.ececba64-5712-469e-a07a-29774f35f206": [
+      "1.0.0"
+    ],
+    "delta-n.archivewithencryption.extractfileswithencryption.extractfileswithencryption": [
+      "1.0.0"
+    ],
+    "ececba64-5712-469e-a07a-29774f35f206": [
+      "1.0.0"
+    ],
+    "extractfileswithencryption": [
+      "1.0.0"
+    ]
+  },
+  "warnings": []
+}

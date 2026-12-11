@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "twentythreech",
+  "extension": "allure-test-reports",
+  "sourceTree": "90ffc0fe9939313206af523b2ffb034dccefd485",
+  "tasks": {
+    "61b4d296-b4e7-4720-9977-0c7a9cbe7d14": [
+      "1.3.0",
+      "1.4.0",
+      "1.5.0",
+      "1.6.0",
+      "1.7.0",
+      "1.8.0",
+      "2.0.0"
+    ],
+    "alluregenerate": [
+      "1.3.0",
+      "1.4.0",
+      "1.5.0",
+      "1.6.0",
+      "1.7.0",
+      "1.8.0",
+      "2.0.0"
+    ],
+    "twentythreech.allure-test-reports.allure-generate.61b4d296-b4e7-4720-9977-0c7a9cbe7d14": [
+      "1.3.0",
+      "1.4.0",
+      "1.5.0",
+      "1.6.0",
+      "1.7.0",
+      "1.8.0",
+      "2.0.0"
+    ],
+    "twentythreech.allure-test-reports.allure-generate.alluregenerate": [
+      "1.3.0",
+      "1.4.0",
+      "1.5.0",
+      "1.6.0",
+      "1.7.0",
+      "1.8.0",
+      "2.0.0"
+    ]
+  },
+  "warnings": []
+}

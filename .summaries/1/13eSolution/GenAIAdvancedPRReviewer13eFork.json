@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "13eSolution",
+  "extension": "GenAIAdvancedPRReviewer13eFork",
+  "sourceTree": "129e1b54d86a6210a08a1ef5bdadea51bf600ab6",
+  "tasks": {
+    "13esolution.genaiadvancedprreviewer13efork.genaiadvancedprreviewer13efork.819905cf-7d44-4c7d-9dee-8007212d2d92": [
+      "2.76.0",
+      "2.78.0",
+      "2.79.0"
+    ],
+    "13esolution.genaiadvancedprreviewer13efork.genaiadvancedprreviewer13efork.genaiadvancedprreviewer13e": [
+      "2.76.0",
+      "2.78.0",
+      "2.79.0"
+    ],
+    "819905cf-7d44-4c7d-9dee-8007212d2d92": [
+      "2.76.0",
+      "2.78.0",
+      "2.79.0"
+    ],
+    "genaiadvancedprreviewer13e": [
+      "2.76.0",
+      "2.78.0",
+      "2.79.0"
+    ]
+  },
+  "warnings": []
+}

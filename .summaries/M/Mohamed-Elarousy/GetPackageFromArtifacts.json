@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "Mohamed-Elarousy",
+  "extension": "GetPackageFromArtifacts",
+  "sourceTree": "0c09f20f2bc294e6c205ee11ac01097d183c324b",
+  "tasks": {
+    "786ecec5-b468-4ab5-ad1c-0cbcd9db5f0f": [
+      "1.0.0"
+    ],
+    "getpackagefromartifacts": [
+      "1.0.0"
+    ],
+    "mohamed-elarousy.getpackagefromartifacts.getpackagefromartifacts.786ecec5-b468-4ab5-ad1c-0cbcd9db5f0f": [
+      "1.0.0"
+    ],
+    "mohamed-elarousy.getpackagefromartifacts.getpackagefromartifacts.getpackagefromartifacts": [
+      "1.0.0"
+    ]
+  },
+  "warnings": []
+}

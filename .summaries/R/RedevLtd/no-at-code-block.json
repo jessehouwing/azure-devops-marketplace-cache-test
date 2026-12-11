@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "RedevLtd",
+  "extension": "no-at-code-block",
+  "sourceTree": "a6a7369b474a133e6dd085088cdbde822fef4a6f",
+  "tasks": {
+    "90c8a22e-d9da-4762-8c63-2c965a66af4e": [
+      "0.2.0",
+      "0.3.0"
+    ],
+    "noatcodeblock": [
+      "0.2.0",
+      "0.3.0"
+    ],
+    "redevltd.no-at-code-block.no-at-code-block.90c8a22e-d9da-4762-8c63-2c965a66af4e": [
+      "0.2.0",
+      "0.3.0"
+    ],
+    "redevltd.no-at-code-block.no-at-code-block.noatcodeblock": [
+      "0.2.0",
+      "0.3.0"
+    ]
+  },
+  "warnings": []
+}

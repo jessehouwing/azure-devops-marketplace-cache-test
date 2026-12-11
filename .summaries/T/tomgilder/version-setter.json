@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "tomgilder",
+  "extension": "version-setter",
+  "sourceTree": "40bb2eb64976aa01e0ec86c9ae88008fd71eb0f8",
+  "tasks": {
+    "2238f3c2-5a94-4c23-92ee-734fbc613adf": [
+      "1.0.17",
+      "1.0.20"
+    ],
+    "iosversionsetter": [
+      "1.0.17",
+      "1.0.20"
+    ],
+    "tomgilder.version-setter.ios-set-version.2238f3c2-5a94-4c23-92ee-734fbc613adf": [
+      "1.0.17",
+      "1.0.20"
+    ],
+    "tomgilder.version-setter.ios-set-version.iosversionsetter": [
+      "1.0.17",
+      "1.0.20"
+    ]
+  },
+  "warnings": []
+}

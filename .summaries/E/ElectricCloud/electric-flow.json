@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "ElectricCloud",
+  "extension": "electric-flow",
+  "sourceTree": "7225d1eb53beebc02f8d6cd34287a3d797466f0a",
+  "tasks": {
+    "0442a599-dd0c-4d8d-b991-ace99fa47424": [
+      "1.1.1",
+      "1.2.0"
+    ],
+    "0e2424a3-42b6-48f5-b3fa-ac6ed16d4c57": [
+      "1.1.1",
+      "1.2.0"
+    ],
+    "41e66e30-f95f-11e8-a9f6-d16792ff02ec": [
+      "1.1.1",
+      "1.2.0"
+    ],
+    "call-rest": [
+      "1.1.1",
+      "1.2.0"
+    ],
+    "cd267176-2716-4cf7-b57b-420b126ec3da": [
+      "1.1.1",
+      "1.2.0"
+    ],
+    "electriccloud.electric-flow.call-rest.call-rest": [
+      "1.1.1",
+      "1.2.0"
+    ],
+    "electriccloud.electric-flow.call-rest.cd267176-2716-4cf7-b57b-420b126ec3da": [
+      "1.1.1",
+      "1.2.0"
+    ],
+    "electriccloud.electric-flow.publish-artifact.0e2424a3-42b6-48f5-b3fa-ac6ed16d4c57": [
+      "1.1.1",
+      "1.2.0"
+    ],
+    "electriccloud.electric-flow.publish-artifact.publish-artifact": [
+      "1.1.1",
+      "1.2.0"
+    ],
+    "electriccloud.electric-flow.run-pipeline.0442a599-dd0c-4d8d-b991-ace99fa47424": [
+      "1.1.1",
+      "1.2.0"
+    ],
+    "electriccloud.electric-flow.run-pipeline.run-pipeline": [
+      "1.1.1",
+      "1.2.0"
+    ],
+    "electriccloud.electric-flow.triggerrelease.41e66e30-f95f-11e8-a9f6-d16792ff02ec": [
+      "1.1.1",
+      "1.2.0"
+    ],
+    "electriccloud.electric-flow.triggerrelease.triggerrelease": [
+      "1.1.1",
+      "1.2.0"
+    ],
+    "publish-artifact": [
+      "1.1.1",
+      "1.2.0"
+    ],
+    "run-pipeline": [
+      "1.1.1",
+      "1.2.0"
+    ],
+    "triggerrelease": [
+      "1.1.1",
+      "1.2.0"
+    ]
+  },
+  "warnings": []
+}

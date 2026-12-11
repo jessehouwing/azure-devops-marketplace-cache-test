@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "pascalnaber",
+  "extension": "PascalNaber-Xpirit-CreateSasToken",
+  "sourceTree": "a94bc6baa1c179b79734bde5b84d526500bfd05a",
+  "tasks": {
+    "9e0b2bda-6a8d-4215-8e8c-3d47614db813": [
+      "1.0.39",
+      "1.0.40",
+      "1.0.41"
+    ],
+    "createsastoken": [
+      "1.0.39",
+      "1.0.40",
+      "1.0.41"
+    ],
+    "pascalnaber.pascalnaber-xpirit-createsastoken.xpirit-vsts-release-sastoken.9e0b2bda-6a8d-4215-8e8c-3d47614db813": [
+      "1.0.39",
+      "1.0.40",
+      "1.0.41"
+    ],
+    "pascalnaber.pascalnaber-xpirit-createsastoken.xpirit-vsts-release-sastoken.createsastoken": [
+      "1.0.39",
+      "1.0.40",
+      "1.0.41"
+    ]
+  },
+  "warnings": []
+}

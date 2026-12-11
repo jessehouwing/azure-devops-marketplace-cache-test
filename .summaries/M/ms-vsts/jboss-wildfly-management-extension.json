@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "ms-vsts",
+  "extension": "jboss-wildfly-management-extension",
+  "sourceTree": "ef54a9686b081d0b1f8227a81118dd4e8bed3ce1",
+  "tasks": {
+    "7faac1f2-af09-4deb-aecb-a171f29025c3": [
+      "1.0.0",
+      "1.112.0"
+    ],
+    "f7b6a475-645d-45c0-b953-8af17c516865": [
+      "1.0.0",
+      "1.112.0"
+    ],
+    "jbossdeployer": [
+      "1.0.0",
+      "1.112.0"
+    ],
+    "jbossmanagementcli": [
+      "1.0.0",
+      "1.112.0"
+    ],
+    "ms-vsts.jboss-wildfly-management-extension.jbosseap-deployer-task.7faac1f2-af09-4deb-aecb-a171f29025c3": [
+      "1.0.0",
+      "1.112.0"
+    ],
+    "ms-vsts.jboss-wildfly-management-extension.jbosseap-deployer-task.jbossdeployer": [
+      "1.0.0",
+      "1.112.0"
+    ],
+    "ms-vsts.jboss-wildfly-management-extension.jbosseap-management-cli-task.f7b6a475-645d-45c0-b953-8af17c516865": [
+      "1.0.0",
+      "1.112.0"
+    ],
+    "ms-vsts.jboss-wildfly-management-extension.jbosseap-management-cli-task.jbossmanagementcli": [
+      "1.0.0",
+      "1.112.0"
+    ]
+  },
+  "warnings": []
+}

@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "Ray-Lomax",
+  "extension": "AddTagToResourceByResourceGroupName",
+  "sourceTree": "3b155bfb681add6d0de5f8c99528171dde97b8a8",
+  "tasks": {
+    "addtagtoresourcebyresourcegroupname": [
+      "0.0.1",
+      "0.0.3",
+      "0.0.4"
+    ],
+    "fa1981c3-59e6-48e0-af38-5f076df12e4d": [
+      "0.0.1",
+      "0.0.3",
+      "0.0.4"
+    ],
+    "ray-lomax.addtagtoresourcebyresourcegroupname.custom-build-task.addtagtoresourcebyresourcegroupname": [
+      "0.0.1",
+      "0.0.3",
+      "0.0.4"
+    ],
+    "ray-lomax.addtagtoresourcebyresourcegroupname.custom-build-task.fa1981c3-59e6-48e0-af38-5f076df12e4d": [
+      "0.0.1",
+      "0.0.3",
+      "0.0.4"
+    ]
+  },
+  "warnings": []
+}

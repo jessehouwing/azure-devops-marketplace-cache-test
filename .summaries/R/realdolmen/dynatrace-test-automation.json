@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "realdolmen",
+  "extension": "dynatrace-test-automation",
+  "sourceTree": "fc1a17bcd0171af0d0395e3a2daa778877c25842",
+  "tasks": {
+    "collectdynatracetestrunresults": [
+      "2.5.4"
+    ],
+    "configureserverdotnet": [
+      "1.0.1"
+    ],
+    "d6a769a8-dc2b-11e8-9f8b-f2801f1b9fd1": [
+      "3.0.6"
+    ],
+    "d6a76c50-dc2b-11e8-9f8b-f2801f1b9fd1": [
+      "2.5.4"
+    ],
+    "d6a76f84-dc2b-11e8-9f8b-f2801f1b9fd1": [
+      "1.0.1"
+    ],
+    "realdolmen.dynatrace-test-automation.collect-dynatrace-testrun-results.collectdynatracetestrunresults": [
+      "2.5.4"
+    ],
+    "realdolmen.dynatrace-test-automation.collect-dynatrace-testrun-results.d6a76c50-dc2b-11e8-9f8b-f2801f1b9fd1": [
+      "2.5.4"
+    ],
+    "realdolmen.dynatrace-test-automation.configure-dynatrace-server-dotnet.configureserverdotnet": [
+      "1.0.1"
+    ],
+    "realdolmen.dynatrace-test-automation.configure-dynatrace-server-dotnet.d6a76f84-dc2b-11e8-9f8b-f2801f1b9fd1": [
+      "1.0.1"
+    ],
+    "realdolmen.dynatrace-test-automation.register-dynatrace-testrun.d6a769a8-dc2b-11e8-9f8b-f2801f1b9fd1": [
+      "3.0.6"
+    ],
+    "realdolmen.dynatrace-test-automation.register-dynatrace-testrun.registerdynatracetestrun": [
+      "3.0.6"
+    ],
+    "registerdynatracetestrun": [
+      "3.0.6"
+    ]
+  },
+  "warnings": []
+}

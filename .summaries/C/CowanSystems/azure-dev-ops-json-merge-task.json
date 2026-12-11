@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "CowanSystems",
+  "extension": "azure-dev-ops-json-merge-task",
+  "sourceTree": "c149647a9d8ce8d4345edbc0dacaa4a0f351a39c",
+  "tasks": {
+    "b7f8389b-1ddc-47e8-8fec-7e5b78695026": [
+      "1.2.9",
+      "1.2.12",
+      "1.2.13"
+    ],
+    "cowansystems.azure-dev-ops-json-merge-task.custom-build-release-task.b7f8389b-1ddc-47e8-8fec-7e5b78695026": [
+      "1.2.9",
+      "1.2.12",
+      "1.2.13"
+    ],
+    "cowansystems.azure-dev-ops-json-merge-task.custom-build-release-task.json-merge": [
+      "1.2.9",
+      "1.2.12",
+      "1.2.13"
+    ],
+    "json-merge": [
+      "1.2.9",
+      "1.2.12",
+      "1.2.13"
+    ]
+  },
+  "warnings": []
+}

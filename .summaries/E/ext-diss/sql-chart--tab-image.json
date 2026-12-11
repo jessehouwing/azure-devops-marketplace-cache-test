@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "ext-diss",
+  "extension": "sql-chart--tab-image",
+  "sourceTree": "416a65dc30f5d73331ec0ba061ed02980e007c4a",
+  "tasks": {
+    "9e86ce08-f524-42a2-8d0d-858f87c14d1f": [
+      "1.2.0"
+    ],
+    "ext-diss.sql-chart--tab-image.generar-grafo-dependencias.9e86ce08-f524-42a2-8d0d-858f87c14d1f": [
+      "1.2.0"
+    ],
+    "ext-diss.sql-chart--tab-image.generar-grafo-dependencias.generargrafodependencias": [
+      "1.2.0"
+    ],
+    "generargrafodependencias": [
+      "1.2.0"
+    ]
+  },
+  "warnings": []
+}

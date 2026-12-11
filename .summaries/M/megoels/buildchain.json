@@ -1,0 +1,70 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "megoels",
+  "extension": "buildchain",
+  "sourceTree": "b518c99399724dee4febeac1c588133d843b8881",
+  "tasks": {
+    "068f63f0-5ede-11e6-8db4-638929154cf3": [
+      "1.0.0"
+    ],
+    "363805f0-3eb6-11e6-880e-61c440f5ba19": [
+      "1.0.0"
+    ],
+    "55d3ccd0-b4ab-11e6-b1f1-81320662b638": [
+      "1.0.0"
+    ],
+    "92cda420-aa43-11e6-915e-d77172ce108a": [
+      "1.0.0"
+    ],
+    "a6808a30-c138-11e6-8c43-453c29d2d2d0": [
+      "1.0.0"
+    ],
+    "disableagent": [
+      "1.0.0"
+    ],
+    "getbuildartifact": [
+      "1.0.0"
+    ],
+    "megoels.buildchain.disable-agent.068f63f0-5ede-11e6-8db4-638929154cf3": [
+      "1.0.0"
+    ],
+    "megoels.buildchain.disable-agent.disableagent": [
+      "1.0.0"
+    ],
+    "megoels.buildchain.get-build-artifact.363805f0-3eb6-11e6-880e-61c440f5ba19": [
+      "1.0.0"
+    ],
+    "megoels.buildchain.get-build-artifact.getbuildartifact": [
+      "1.0.0"
+    ],
+    "megoels.buildchain.set-agent-capabilities.a6808a30-c138-11e6-8c43-453c29d2d2d0": [
+      "1.0.0"
+    ],
+    "megoels.buildchain.set-agent-capabilities.setagentcapabilities": [
+      "1.0.0"
+    ],
+    "megoels.buildchain.trigger-another-build.92cda420-aa43-11e6-915e-d77172ce108a": [
+      "1.0.0"
+    ],
+    "megoels.buildchain.trigger-another-build.triggeranotherbuildxplat": [
+      "1.0.0"
+    ],
+    "megoels.buildchain.wait-for-triggered-builds.55d3ccd0-b4ab-11e6-b1f1-81320662b638": [
+      "1.0.0"
+    ],
+    "megoels.buildchain.wait-for-triggered-builds.waitfortriggeredbuildsxplat": [
+      "1.0.0"
+    ],
+    "setagentcapabilities": [
+      "1.0.0"
+    ],
+    "triggeranotherbuildxplat": [
+      "1.0.0"
+    ],
+    "waitfortriggeredbuildsxplat": [
+      "1.0.0"
+    ]
+  },
+  "warnings": []
+}

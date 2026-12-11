@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "DenisRumyantsev",
+  "extension": "google-play-20230124",
+  "sourceTree": "4d2820f58cc3c72dda77515171c22877a83264bb",
+  "tasks": {
+    "20230124-29d3-482f-97d5-e3189a8347c2": [
+      "3.211.1"
+    ],
+    "20230124-4193-44e5-9db7-58d7d253f4d8": [
+      "2.211.0"
+    ],
+    "20230124-4e17-4244-b0fb-f540cea78153": [
+      "2.211.0"
+    ],
+    "20230124-620b-11e5-b4cf-8565e60f4d27": [
+      "4.217.0"
+    ],
+    "denisrumyantsev.google-play-20230124.google-play-promote.20230124-29d3-482f-97d5-e3189a8347c2": [
+      "3.211.1"
+    ],
+    "denisrumyantsev.google-play-20230124.google-play-promote.googleplaypromote20230124": [
+      "3.211.1"
+    ],
+    "denisrumyantsev.google-play-20230124.google-play-release.20230124-620b-11e5-b4cf-8565e60f4d27": [
+      "4.217.0"
+    ],
+    "denisrumyantsev.google-play-20230124.google-play-release.googleplayrelease20230124": [
+      "4.217.0"
+    ],
+    "denisrumyantsev.google-play-20230124.google-play-rollout-update.20230124-4e17-4244-b0fb-f540cea78153": [
+      "2.211.0"
+    ],
+    "denisrumyantsev.google-play-20230124.google-play-rollout-update.googleplayincreaserollout20230124": [
+      "2.211.0"
+    ],
+    "denisrumyantsev.google-play-20230124.google-play-status-update.20230124-4193-44e5-9db7-58d7d253f4d8": [
+      "2.211.0"
+    ],
+    "denisrumyantsev.google-play-20230124.google-play-status-update.googleplaystatusupdate20230124": [
+      "2.211.0"
+    ],
+    "googleplayincreaserollout20230124": [
+      "2.211.0"
+    ],
+    "googleplaypromote20230124": [
+      "3.211.1"
+    ],
+    "googleplayrelease20230124": [
+      "4.217.0"
+    ],
+    "googleplaystatusupdate20230124": [
+      "2.211.0"
+    ]
+  },
+  "warnings": []
+}

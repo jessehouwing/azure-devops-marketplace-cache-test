@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "robbot",
+  "extension": "veracodepackager",
+  "sourceTree": "8ac0b202487cfbd8f35e31f8a217635479df4514",
+  "tasks": {
+    "fa4c6810-15bc-49e4-bc15-d268839fa01a": [
+      "0.1.0"
+    ],
+    "robbot.veracodepackager.custom-build-release-task.fa4c6810-15bc-49e4-bc15-d268839fa01a": [
+      "0.1.0"
+    ],
+    "robbot.veracodepackager.custom-build-release-task.veracodepackager": [
+      "0.1.0"
+    ],
+    "veracodepackager": [
+      "0.1.0"
+    ]
+  },
+  "warnings": []
+}

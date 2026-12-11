@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "jeremy-morren",
+  "extension": "installdart",
+  "sourceTree": "03c10e83bf535d3e55bc3fcce0e5dc2f02dc2a69",
+  "tasks": {
+    "dcd439e9-97b6-47af-99cc-c14e3f64d8df": [
+      "1.1.0",
+      "1.1.1"
+    ],
+    "installdart": [
+      "1.1.0",
+      "1.1.1"
+    ],
+    "jeremy-morren.installdart.install-dart-task.dcd439e9-97b6-47af-99cc-c14e3f64d8df": [
+      "1.1.0",
+      "1.1.1"
+    ],
+    "jeremy-morren.installdart.install-dart-task.installdart": [
+      "1.1.0",
+      "1.1.1"
+    ]
+  },
+  "warnings": []
+}

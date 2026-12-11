@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "cory-r-stein",
+  "extension": "hashicorp-toolkit-azure-devops-extension",
+  "sourceTree": "600dd5effe7161ad31b97684326dd43002697a7a",
+  "tasks": {
+    "2bc67d20-6804-4f1b-b1e3-ef0f879a7c37": [
+      "0.0.3",
+      "0.0.4"
+    ],
+    "2c17ff95-ce81-4ae5-890d-eeed026e27a0": [
+      "0.0.2"
+    ],
+    "303471e8-fe83-426a-8113-0fda5d591ba6": [
+      "0.0.2"
+    ],
+    "cory-r-stein.hashicorp-toolkit-azure-devops-extension.hashicorp-read-vault-secrets-task.2bc67d20-6804-4f1b-b1e3-ef0f879a7c37": [
+      "0.0.3",
+      "0.0.4"
+    ],
+    "cory-r-stein.hashicorp-toolkit-azure-devops-extension.hashicorp-read-vault-secrets-task.2c17ff95-ce81-4ae5-890d-eeed026e27a0": [
+      "0.0.2"
+    ],
+    "cory-r-stein.hashicorp-toolkit-azure-devops-extension.hashicorp-read-vault-secrets-task.303471e8-fe83-426a-8113-0fda5d591ba6": [
+      "0.0.2"
+    ],
+    "cory-r-stein.hashicorp-toolkit-azure-devops-extension.hashicorp-read-vault-secrets-task.corystein-hashicorp-toolkit-vault-task": [
+      "0.0.3",
+      "0.0.4"
+    ],
+    "cory-r-stein.hashicorp-toolkit-azure-devops-extension.hashicorp-read-vault-secrets-task.corystein-hashicorp-vault-task": [
+      "0.0.2"
+    ],
+    "cory-r-stein.hashicorp-toolkit-azure-devops-extension.hashicorp-read-vault-secrets-task.crstein-hashicorp-read-secrets-from-vault": [
+      "0.0.2",
+      "0.0.3"
+    ],
+    "cory-r-stein.hashicorp-toolkit-azure-devops-extension.hashicorp-read-vault-secrets-task.fa1eab65-a93d-4c0c-8f2d-485fc0a6a9e6": [
+      "0.0.3"
+    ],
+    "corystein-hashicorp-toolkit-vault-task": [
+      "0.0.3",
+      "0.0.4"
+    ],
+    "corystein-hashicorp-vault-task": [
+      "0.0.2"
+    ],
+    "crstein-hashicorp-read-secrets-from-vault": [
+      "0.0.2",
+      "0.0.3"
+    ],
+    "fa1eab65-a93d-4c0c-8f2d-485fc0a6a9e6": [
+      "0.0.3"
+    ]
+  },
+  "warnings": []
+}

@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "Enov8",
+  "extension": "enov8-release-sync",
+  "sourceTree": "3fc4bf9e8781bc918bd8eb407a4e37ea28cfcf05",
+  "tasks": {
+    "4c9d60f0-1e65-4a0e-914c-6610baf18ea9": [
+      "1.0.0",
+      "1.0.3",
+      "1.0.4",
+      "1.0.5",
+      "1.0.6",
+      "1.0.7",
+      "1.0.8"
+    ],
+    "enov8.enov8-release-sync.enov8deploytask.4c9d60f0-1e65-4a0e-914c-6610baf18ea9": [
+      "1.0.0",
+      "1.0.3",
+      "1.0.4",
+      "1.0.5",
+      "1.0.6",
+      "1.0.7",
+      "1.0.8"
+    ],
+    "enov8.enov8-release-sync.enov8deploytask.enov8deploytask": [
+      "1.0.0",
+      "1.0.3",
+      "1.0.4",
+      "1.0.5",
+      "1.0.6",
+      "1.0.7",
+      "1.0.8"
+    ],
+    "enov8deploytask": [
+      "1.0.0",
+      "1.0.3",
+      "1.0.4",
+      "1.0.5",
+      "1.0.6",
+      "1.0.7",
+      "1.0.8"
+    ]
+  },
+  "warnings": []
+}

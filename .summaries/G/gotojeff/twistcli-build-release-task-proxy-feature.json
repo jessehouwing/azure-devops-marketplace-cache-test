@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "gotojeff",
+  "extension": "twistcli-build-release-task-proxy-feature",
+  "sourceTree": "27daa4800851efa55cb79ef218ec361d23134594",
+  "tasks": {
+    "03928031-4eac-41a3-9fd1-86ebd2c2a4ff": [
+      "1.1.4"
+    ],
+    "e5fe14b0-6962-514d-9e5d-ea5d2023bf1f": [
+      "1.0.2"
+    ],
+    "gotojeff.twistcli-build-release-task-proxy-feature.custom-build-release-task.e5fe14b0-6962-514d-9e5d-ea5d2023bf1f": [
+      "1.0.2"
+    ],
+    "gotojeff.twistcli-build-release-task-proxy-feature.custom-build-release-task.twistcli-scan": [
+      "1.0.2"
+    ],
+    "gotojeff.twistcli-build-release-task-proxy-feature.custom-build-release-task.twistcli-scan-proxy-supported": [
+      "1.0.2"
+    ],
+    "gotojeff.twistcli-build-release-task-proxy-feature.rasp-build-release-task.03928031-4eac-41a3-9fd1-86ebd2c2a4ff": [
+      "1.1.4"
+    ],
+    "gotojeff.twistcli-build-release-task-proxy-feature.rasp-build-release-task.twistcli-rasp": [
+      "1.1.4"
+    ],
+    "twistcli-rasp": [
+      "1.1.4"
+    ],
+    "twistcli-scan": [
+      "1.0.2"
+    ],
+    "twistcli-scan-proxy-supported": [
+      "1.0.2"
+    ]
+  },
+  "warnings": []
+}

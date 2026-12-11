@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "tufan",
+  "extension": "tfsec-custom",
+  "sourceTree": "73b670be70673f32fc97a782812d532b4a50c960",
+  "tasks": {
+    "c3f19cba-0769-48e1-a547-a712348e8ff9": [
+      "1.0.0",
+      "1.1.0"
+    ],
+    "tfsec-custom": [
+      "1.0.0",
+      "1.1.0"
+    ],
+    "tufan.tfsec-custom.custom-build-release-task.c3f19cba-0769-48e1-a547-a712348e8ff9": [
+      "1.0.0",
+      "1.1.0"
+    ],
+    "tufan.tfsec-custom.custom-build-release-task.tfsec-custom": [
+      "1.0.0",
+      "1.1.0"
+    ]
+  },
+  "warnings": []
+}

@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "ms-sql-dw",
+  "extension": "SQLDWDeployment",
+  "sourceTree": "598c203b3b40c9c4c97eb3bfaf7664b9de19381f",
+  "tasks": {
+    "2d429209-58fb-4a53-83ad-9cf58807b56c": [
+      "1.0.0",
+      "1.0.1",
+      "1.0.2"
+    ],
+    "ms-sql-dw.sqldwdeployment.sqldwdeployment-task.2d429209-58fb-4a53-83ad-9cf58807b56c": [
+      "1.0.0",
+      "1.0.1",
+      "1.0.2"
+    ],
+    "ms-sql-dw.sqldwdeployment.sqldwdeployment-task.sqlazuredatawarehousedacpacdeployment": [
+      "1.0.0",
+      "1.0.1",
+      "1.0.2"
+    ],
+    "sqlazuredatawarehousedacpacdeployment": [
+      "1.0.0",
+      "1.0.1",
+      "1.0.2"
+    ]
+  },
+  "warnings": []
+}

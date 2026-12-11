@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "SchwarzDigits",
+  "extension": "stackit-service-connection",
+  "sourceTree": "c59038fc88674cf9edc96743f1c78ed0abd52a94",
+  "tasks": {
+    "c8bcb5eb-5f5d-4c1e-8f3c-9e5d7f8a9b0c": [
+      "0.0.1",
+      "0.0.2",
+      "0.0.3",
+      "0.0.4",
+      "1.0.0"
+    ],
+    "schwarzdigits.stackit-service-connection.stackit-authenticate-task.c8bcb5eb-5f5d-4c1e-8f3c-9e5d7f8a9b0c": [
+      "0.0.1",
+      "0.0.2",
+      "0.0.3",
+      "0.0.4",
+      "1.0.0"
+    ],
+    "schwarzdigits.stackit-service-connection.stackit-authenticate-task.stackitauthenticate": [
+      "0.0.1",
+      "0.0.2",
+      "0.0.3",
+      "0.0.4",
+      "1.0.0"
+    ],
+    "stackitauthenticate": [
+      "0.0.1",
+      "0.0.2",
+      "0.0.3",
+      "0.0.4",
+      "1.0.0"
+    ]
+  },
+  "warnings": []
+}

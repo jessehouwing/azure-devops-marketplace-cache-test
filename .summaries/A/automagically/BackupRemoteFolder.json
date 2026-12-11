@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "automagically",
+  "extension": "BackupRemoteFolder",
+  "sourceTree": "237675db87354598de94eb0cc6de6de69cc53e7e",
+  "tasks": {
+    "automagically.backupremotefolder.backupremotefolder.backupremotefolder": [
+      "1.0.0"
+    ],
+    "automagically.backupremotefolder.backupremotefolder.f6e51d7e-8b51-4569-9782-b6ddb865f4dc": [
+      "1.0.0"
+    ],
+    "backupremotefolder": [
+      "1.0.0"
+    ],
+    "f6e51d7e-8b51-4569-9782-b6ddb865f4dc": [
+      "1.0.0"
+    ]
+  },
+  "warnings": []
+}

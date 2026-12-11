@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "OneFrame",
+  "extension": "OneFrame-Build-Analyst",
+  "sourceTree": "ace2fdd41241e5c7b2b709ab4d195229baaebe86",
+  "tasks": {
+    "40002fb1-6738-47cb-b507-29cba66f0339": [
+      "1.0.5",
+      "1.0.6",
+      "1.0.7",
+      "1.0.8",
+      "1.0.9",
+      "1.0.10",
+      "1.0.11"
+    ],
+    "oneframe-build-analyst": [
+      "1.0.5",
+      "1.0.6",
+      "1.0.7",
+      "1.0.8",
+      "1.0.9",
+      "1.0.10",
+      "1.0.11"
+    ],
+    "oneframe.oneframe-build-analyst.oneframe-buildanalyst.40002fb1-6738-47cb-b507-29cba66f0339": [
+      "1.0.5",
+      "1.0.6",
+      "1.0.7",
+      "1.0.8",
+      "1.0.9",
+      "1.0.10",
+      "1.0.11"
+    ],
+    "oneframe.oneframe-build-analyst.oneframe-buildanalyst.oneframe-build-analyst": [
+      "1.0.5",
+      "1.0.6",
+      "1.0.7",
+      "1.0.8",
+      "1.0.9",
+      "1.0.10",
+      "1.0.11"
+    ]
+  },
+  "warnings": []
+}

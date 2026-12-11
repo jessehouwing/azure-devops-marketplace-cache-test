@@ -1,0 +1,310 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "uftpublisher",
+  "extension": "UFT-Azure-extension",
+  "sourceTree": "ffa816ba9a64a5b85c2c1b9673bf410d828850eb",
+  "tasks": {
+    "2a12d98c-8838-40ba-be69-c0b5d88743f5": [
+      "1.0.4",
+      "1.0.9",
+      "1.1.0",
+      "2.0.2",
+      "2.0.3",
+      "3.0.0",
+      "4.0.0",
+      "4.0.1",
+      "4.0.2"
+    ],
+    "33ee3299-d0b4-4e23-b5f1-580e758d5406": [
+      "4.0.0",
+      "4.0.1",
+      "5.0.0",
+      "5.0.1",
+      "6.0.0"
+    ],
+    "37008dac-bee4-3d0a-b7ee-79be8c118d3c": [
+      "1.0.0"
+    ],
+    "8a2a673b-d762-486b-854d-75c57e8d6b8a": [
+      "4.0.0",
+      "5.0.0",
+      "5.0.1",
+      "6.0.0",
+      "7.0.0",
+      "7.0.1"
+    ],
+    "91008daf-aff5-4e1a-a6ff-8acf9d229e3c": [
+      "1.0.4",
+      "1.0.9",
+      "1.1.0",
+      "2.0.2",
+      "2.0.3",
+      "3.0.0",
+      "4.0.0",
+      "5.0.0",
+      "5.0.1",
+      "5.0.2",
+      "5.0.3"
+    ],
+    "a571ae7c-e100-42e1-8ced-498b46029772": [
+      "1.0.4",
+      "1.0.9",
+      "1.1.0",
+      "2.0.2",
+      "2.0.3",
+      "3.0.0",
+      "4.0.0",
+      "5.0.0",
+      "5.0.1",
+      "5.0.2",
+      "5.0.3",
+      "6.0.0"
+    ],
+    "almlabenvpreparetask": [
+      "1.0.4",
+      "1.0.9",
+      "1.1.0",
+      "2.0.2",
+      "2.0.3",
+      "3.0.0",
+      "4.0.0",
+      "4.0.1",
+      "4.0.2"
+    ],
+    "almlabmanagementstoptask": [
+      "1.0.0"
+    ],
+    "almlabmanagementtask": [
+      "1.0.4",
+      "1.0.9",
+      "1.1.0",
+      "2.0.2",
+      "2.0.3",
+      "3.0.0",
+      "4.0.0",
+      "5.0.0",
+      "5.0.1",
+      "5.0.2",
+      "5.0.3"
+    ],
+    "cfbe1493-3bb1-44d5-ac87-7f14a148a6f2": [
+      "1.0.4",
+      "1.0.9",
+      "1.1.0",
+      "2.0.2",
+      "2.0.3",
+      "3.0.0",
+      "4.0.0",
+      "5.0.0",
+      "5.0.1",
+      "6.0.0",
+      "7.0.0",
+      "7.0.1",
+      "8.0.0"
+    ],
+    "dfbe1493-3bb1-44d5-ac87-7f14a148a6f7": [
+      "1.0.4"
+    ],
+    "getmobiledevicestask": [
+      "4.0.0",
+      "4.0.1",
+      "5.0.0",
+      "5.0.1",
+      "6.0.0"
+    ],
+    "parallelrunnertask": [
+      "4.0.0",
+      "5.0.0",
+      "5.0.1",
+      "6.0.0",
+      "7.0.0",
+      "7.0.1"
+    ],
+    "reporttask": [
+      "1.0.4"
+    ],
+    "runfromalm": [
+      "1.0.4"
+    ],
+    "runfromalmtask": [
+      "1.0.9",
+      "1.1.0",
+      "2.0.2",
+      "2.0.3",
+      "3.0.0",
+      "4.0.0",
+      "5.0.0",
+      "5.0.1",
+      "5.0.2",
+      "5.0.3",
+      "6.0.0"
+    ],
+    "runfromfilesystemtask": [
+      "1.0.4",
+      "1.0.9",
+      "1.1.0",
+      "2.0.2",
+      "2.0.3",
+      "3.0.0",
+      "4.0.0",
+      "5.0.0",
+      "5.0.1",
+      "6.0.0",
+      "7.0.0",
+      "7.0.1",
+      "8.0.0"
+    ],
+    "uftpublisher.uft-azure-extension.custom-build-task-1.2a12d98c-8838-40ba-be69-c0b5d88743f5": [
+      "1.0.4",
+      "1.0.9",
+      "1.1.0",
+      "2.0.2",
+      "2.0.3",
+      "3.0.0",
+      "4.0.0",
+      "4.0.1",
+      "4.0.2"
+    ],
+    "uftpublisher.uft-azure-extension.custom-build-task-1.almlabenvpreparetask": [
+      "1.0.4",
+      "1.0.9",
+      "1.1.0",
+      "2.0.2",
+      "2.0.3",
+      "3.0.0",
+      "4.0.0",
+      "4.0.1",
+      "4.0.2"
+    ],
+    "uftpublisher.uft-azure-extension.custom-build-task-2.91008daf-aff5-4e1a-a6ff-8acf9d229e3c": [
+      "1.0.4",
+      "1.0.9",
+      "1.1.0",
+      "2.0.2",
+      "2.0.3",
+      "3.0.0",
+      "4.0.0",
+      "5.0.0",
+      "5.0.1",
+      "5.0.2",
+      "5.0.3"
+    ],
+    "uftpublisher.uft-azure-extension.custom-build-task-2.almlabmanagementtask": [
+      "1.0.4",
+      "1.0.9",
+      "1.1.0",
+      "2.0.2",
+      "2.0.3",
+      "3.0.0",
+      "4.0.0",
+      "5.0.0",
+      "5.0.1",
+      "5.0.2",
+      "5.0.3"
+    ],
+    "uftpublisher.uft-azure-extension.custom-build-task-3.a571ae7c-e100-42e1-8ced-498b46029772": [
+      "1.0.4",
+      "1.0.9",
+      "1.1.0",
+      "2.0.2",
+      "2.0.3",
+      "3.0.0",
+      "4.0.0",
+      "5.0.0",
+      "5.0.1",
+      "5.0.2",
+      "5.0.3",
+      "6.0.0"
+    ],
+    "uftpublisher.uft-azure-extension.custom-build-task-3.runfromalm": [
+      "1.0.4"
+    ],
+    "uftpublisher.uft-azure-extension.custom-build-task-3.runfromalmtask": [
+      "1.0.9",
+      "1.1.0",
+      "2.0.2",
+      "2.0.3",
+      "3.0.0",
+      "4.0.0",
+      "5.0.0",
+      "5.0.1",
+      "5.0.2",
+      "5.0.3",
+      "6.0.0"
+    ],
+    "uftpublisher.uft-azure-extension.custom-build-task-4.cfbe1493-3bb1-44d5-ac87-7f14a148a6f2": [
+      "1.0.4",
+      "1.0.9",
+      "1.1.0",
+      "2.0.2",
+      "2.0.3",
+      "3.0.0",
+      "4.0.0",
+      "5.0.0",
+      "5.0.1",
+      "6.0.0",
+      "7.0.0",
+      "7.0.1",
+      "8.0.0"
+    ],
+    "uftpublisher.uft-azure-extension.custom-build-task-4.runfromfilesystemtask": [
+      "1.0.4",
+      "1.0.9",
+      "1.1.0",
+      "2.0.2",
+      "2.0.3",
+      "3.0.0",
+      "4.0.0",
+      "5.0.0",
+      "5.0.1",
+      "6.0.0",
+      "7.0.0",
+      "7.0.1",
+      "8.0.0"
+    ],
+    "uftpublisher.uft-azure-extension.custom-build-task-5-new.33ee3299-d0b4-4e23-b5f1-580e758d5406": [
+      "4.0.0",
+      "4.0.1",
+      "5.0.0",
+      "5.0.1",
+      "6.0.0"
+    ],
+    "uftpublisher.uft-azure-extension.custom-build-task-5-new.getmobiledevicestask": [
+      "4.0.0",
+      "4.0.1",
+      "5.0.0",
+      "5.0.1",
+      "6.0.0"
+    ],
+    "uftpublisher.uft-azure-extension.custom-build-task-5.dfbe1493-3bb1-44d5-ac87-7f14a148a6f7": [
+      "1.0.4"
+    ],
+    "uftpublisher.uft-azure-extension.custom-build-task-5.reporttask": [
+      "1.0.4"
+    ],
+    "uftpublisher.uft-azure-extension.custom-build-task-6.8a2a673b-d762-486b-854d-75c57e8d6b8a": [
+      "4.0.0",
+      "5.0.0",
+      "5.0.1",
+      "6.0.0",
+      "7.0.0",
+      "7.0.1"
+    ],
+    "uftpublisher.uft-azure-extension.custom-build-task-6.parallelrunnertask": [
+      "4.0.0",
+      "5.0.0",
+      "5.0.1",
+      "6.0.0",
+      "7.0.0",
+      "7.0.1"
+    ],
+    "uftpublisher.uft-azure-extension.custom-build-task-7.37008dac-bee4-3d0a-b7ee-79be8c118d3c": [
+      "1.0.0"
+    ],
+    "uftpublisher.uft-azure-extension.custom-build-task-7.almlabmanagementstoptask": [
+      "1.0.0"
+    ]
+  },
+  "warnings": []
+}

@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "debben",
+  "extension": "vsts-helm-extension",
+  "sourceTree": "bc29feffca73f2ecd6ddd2fb9986e1076b5981c9",
+  "tasks": {
+    "9e3a653c-796e-11e7-8503-af4b0ce651e5": [
+      "0.0.1",
+      "0.0.2",
+      "0.0.4",
+      "0.0.5",
+      "0.1.0"
+    ],
+    "debben.vsts-helm-extension.helmtask.9e3a653c-796e-11e7-8503-af4b0ce651e5": [
+      "0.0.1",
+      "0.0.2",
+      "0.0.4",
+      "0.0.5",
+      "0.1.0"
+    ],
+    "debben.vsts-helm-extension.helmtask.helm": [
+      "0.0.1",
+      "0.0.2",
+      "0.0.4",
+      "0.0.5",
+      "0.1.0"
+    ],
+    "helm": [
+      "0.0.1",
+      "0.0.2",
+      "0.0.4",
+      "0.0.5",
+      "0.1.0"
+    ]
+  },
+  "warnings": []
+}

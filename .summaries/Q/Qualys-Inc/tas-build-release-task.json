@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "Qualys-Inc",
+  "extension": "tas-build-release-task",
+  "sourceTree": "65693973c0128722b52917767ba1e46654ec6639",
+  "tasks": {
+    "121567a3-a4c9-4257-b5c3-fbfa61c9954b": [
+      "0.1.1",
+      "1.1.1",
+      "2.0.0",
+      "3.0.0",
+      "4.0.0"
+    ],
+    "qualys-inc.tas-build-release-task.custom-build-release-task.121567a3-a4c9-4257-b5c3-fbfa61c9954b": [
+      "0.1.1",
+      "1.1.1",
+      "2.0.0",
+      "3.0.0",
+      "4.0.0"
+    ],
+    "qualys-inc.tas-build-release-task.custom-build-release-task.qualystasintegration": [
+      "0.1.1",
+      "1.1.1",
+      "2.0.0",
+      "3.0.0",
+      "4.0.0"
+    ],
+    "qualystasintegration": [
+      "0.1.1",
+      "1.1.1",
+      "2.0.0",
+      "3.0.0",
+      "4.0.0"
+    ]
+  },
+  "warnings": []
+}

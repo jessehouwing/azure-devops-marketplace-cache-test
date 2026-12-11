@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "ALM4Dataverse",
+  "extension": "alm4dataverse-azdo-extensions",
+  "sourceTree": "dcda1b0427011c8cfc6592cf155078c2010f52ec",
+  "tasks": {
+    "16f7fb6b-3b1e-46cd-a4cb-a2f018310f31": [
+      "1.1.1",
+      "1.1.4",
+      "1.1.5",
+      "1.1.6",
+      "1.1.7",
+      "1.1.8",
+      "1.1.9",
+      "1.1.10",
+      "1.1.11",
+      "1.1.14",
+      "1.1.15",
+      "1.1.16"
+    ],
+    "alm4dataverse.alm4dataverse-azdo-extensions.alm4dataverse-set-connection-variables.16f7fb6b-3b1e-46cd-a4cb-a2f018310f31": [
+      "1.1.1",
+      "1.1.4",
+      "1.1.5",
+      "1.1.6",
+      "1.1.7",
+      "1.1.8",
+      "1.1.9",
+      "1.1.10",
+      "1.1.11",
+      "1.1.14",
+      "1.1.15",
+      "1.1.16"
+    ],
+    "alm4dataverse.alm4dataverse-azdo-extensions.alm4dataverse-set-connection-variables.alm4dataversesetconnectionvariables": [
+      "1.1.1",
+      "1.1.4",
+      "1.1.5",
+      "1.1.6",
+      "1.1.7",
+      "1.1.8",
+      "1.1.9",
+      "1.1.10",
+      "1.1.11",
+      "1.1.14",
+      "1.1.15",
+      "1.1.16"
+    ],
+    "alm4dataversesetconnectionvariables": [
+      "1.1.1",
+      "1.1.4",
+      "1.1.5",
+      "1.1.6",
+      "1.1.7",
+      "1.1.8",
+      "1.1.9",
+      "1.1.10",
+      "1.1.11",
+      "1.1.14",
+      "1.1.15",
+      "1.1.16"
+    ]
+  },
+  "warnings": []
+}

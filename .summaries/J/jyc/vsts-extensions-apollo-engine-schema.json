@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "jyc",
+  "extension": "vsts-extensions-apollo-engine-schema",
+  "sourceTree": "7db546fab98f9b80ecd6563471b79b229afe17ba",
+  "tasks": {
+    "apollo-engine-schema": [
+      "0.1.0"
+    ],
+    "e3e21af7-e370-4e5b-8b96-0554ee25a60d": [
+      "0.1.0"
+    ],
+    "jyc.vsts-extensions-apollo-engine-schema.default-build-task.apollo-engine-schema": [
+      "0.1.0"
+    ],
+    "jyc.vsts-extensions-apollo-engine-schema.default-build-task.e3e21af7-e370-4e5b-8b96-0554ee25a60d": [
+      "0.1.0"
+    ]
+  },
+  "warnings": []
+}

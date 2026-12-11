@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "kros-kumecky",
+  "extension": "azure-parallel-deploy-x2",
+  "sourceTree": "b6554e2d620e06f3a08a4901e8f591eda963d163",
+  "tasks": {
+    "2e22ada9-4e7e-41ec-b215-2244d06080ec": [
+      "1.2.2",
+      "2.0.3"
+    ],
+    "azureparalleldeploy-1-1-1": [
+      "2.0.3"
+    ],
+    "azureparalleldeployv1": [
+      "1.2.2"
+    ],
+    "kros-kumecky.azure-parallel-deploy-x2.0477968a-4686-4790-bb4a-e1213a2e58a9.2e22ada9-4e7e-41ec-b215-2244d06080ec": [
+      "1.2.2",
+      "2.0.3"
+    ],
+    "kros-kumecky.azure-parallel-deploy-x2.0477968a-4686-4790-bb4a-e1213a2e58a9.azureparalleldeploy-1-1-1": [
+      "2.0.3"
+    ],
+    "kros-kumecky.azure-parallel-deploy-x2.0477968a-4686-4790-bb4a-e1213a2e58a9.azureparalleldeployv1": [
+      "1.2.2"
+    ]
+  },
+  "warnings": []
+}

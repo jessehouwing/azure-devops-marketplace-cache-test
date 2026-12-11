@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "jakkaj",
+  "extension": "vsts-yaml-writer",
+  "sourceTree": "ccf7dcce72f88003aed207408f54d7d7119d6fd1",
+  "tasks": {
+    "744a9dd0-5a2f-11e8-a39c-8fced24eace8": [
+      "0.20.0",
+      "0.20.1",
+      "0.20.2",
+      "0.21.1",
+      "0.21.2"
+    ],
+    "jakkaj.vsts-yaml-writer.custom-build-release-task.744a9dd0-5a2f-11e8-a39c-8fced24eace8": [
+      "0.20.0",
+      "0.20.1",
+      "0.20.2",
+      "0.21.1",
+      "0.21.2"
+    ],
+    "jakkaj.vsts-yaml-writer.custom-build-release-task.yamlwriter": [
+      "0.20.0",
+      "0.20.1",
+      "0.20.2",
+      "0.21.1",
+      "0.21.2"
+    ],
+    "yamlwriter": [
+      "0.20.0",
+      "0.20.1",
+      "0.20.2",
+      "0.21.1",
+      "0.21.2"
+    ]
+  },
+  "warnings": []
+}

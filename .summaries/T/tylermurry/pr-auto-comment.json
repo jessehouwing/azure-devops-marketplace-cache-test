@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "tylermurry",
+  "extension": "pr-auto-comment",
+  "sourceTree": "fdbf86c14888095430d0d1872e16f154040892d9",
+  "tasks": {
+    "8a0bb940-bf0f-4123-81db-6b8f9ecd408c": [
+      "1.0.0",
+      "1.1.0"
+    ],
+    "pr-auto-comment": [
+      "1.0.0",
+      "1.1.0"
+    ],
+    "tylermurry.pr-auto-comment.custom-build-release-task.8a0bb940-bf0f-4123-81db-6b8f9ecd408c": [
+      "1.0.0",
+      "1.1.0"
+    ],
+    "tylermurry.pr-auto-comment.custom-build-release-task.pr-auto-comment": [
+      "1.0.0",
+      "1.1.0"
+    ]
+  },
+  "warnings": []
+}

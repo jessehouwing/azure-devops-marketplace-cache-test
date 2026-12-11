@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "piotrgredowski",
+  "extension": "gpt-pr-preview",
+  "sourceTree": "dae372399c0e5e598392dfa7f91ecb51dbce24e8",
+  "tasks": {
+    "11667252-6660-4d76-a3a7-7e13c87728be": [
+      "0.12.3"
+    ],
+    "gpt_pr_review": [
+      "0.12.3"
+    ],
+    "piotrgredowski.gpt-pr-preview.gpt_pr_review.11667252-6660-4d76-a3a7-7e13c87728be": [
+      "0.12.3"
+    ],
+    "piotrgredowski.gpt-pr-preview.gpt_pr_review.gpt_pr_review": [
+      "0.12.3"
+    ]
+  },
+  "warnings": []
+}

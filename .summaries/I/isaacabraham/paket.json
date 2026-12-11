@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "isaacabraham",
+  "extension": "paket",
+  "sourceTree": "11e2d8220b32aa78baf5ebd2bebf47fdf2e1e1de",
+  "tasks": {
+    "1c4d173c-798c-4636-a842-2da42eb2c20e": [
+      "0.2.0",
+      "0.2.5"
+    ],
+    "90d5ae45-3fc2-4ede-b572-9a57379fbf8a": [
+      "0.4.0",
+      "0.4.5"
+    ],
+    "c2aea098-6aab-4cd3-9a0c-57b074df3df5": [
+      "0.2.0",
+      "0.2.5"
+    ],
+    "isaacabraham.paket.1c4d173c-798c-4636-a842-2da42eb2c20e.1c4d173c-798c-4636-a842-2da42eb2c20e": [
+      "0.2.0",
+      "0.2.5"
+    ],
+    "isaacabraham.paket.1c4d173c-798c-4636-a842-2da42eb2c20e.paketcredentialcleanup": [
+      "0.2.0",
+      "0.2.5"
+    ],
+    "isaacabraham.paket.90d5ae45-3fc2-4ede-b572-9a57379fbf8a.90d5ae45-3fc2-4ede-b572-9a57379fbf8a": [
+      "0.4.0",
+      "0.4.5"
+    ],
+    "isaacabraham.paket.90d5ae45-3fc2-4ede-b572-9a57379fbf8a.paketrestore": [
+      "0.4.0",
+      "0.4.5"
+    ],
+    "isaacabraham.paket.c2aea098-6aab-4cd3-9a0c-57b074df3df5.c2aea098-6aab-4cd3-9a0c-57b074df3df5": [
+      "0.2.0",
+      "0.2.5"
+    ],
+    "isaacabraham.paket.c2aea098-6aab-4cd3-9a0c-57b074df3df5.setcredentialmanager": [
+      "0.2.0",
+      "0.2.5"
+    ],
+    "paketcredentialcleanup": [
+      "0.2.0",
+      "0.2.5"
+    ],
+    "paketrestore": [
+      "0.4.0",
+      "0.4.5"
+    ],
+    "setcredentialmanager": [
+      "0.2.0",
+      "0.2.5"
+    ]
+  },
+  "warnings": []
+}

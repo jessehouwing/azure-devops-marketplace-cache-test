@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "AttackflowCICD",
+  "extension": "build-release-task",
+  "sourceTree": "82ed16bea61ce352f5986c9d647c4476bc408428",
+  "tasks": {
+    "72fbcc25-0619-4ea9-be01-7e0b4bcc4254": [
+      "0.38.5"
+    ],
+    "attackflow azure devops pipeline": [
+      "0.38.5"
+    ],
+    "attackflow scsa": [
+      "0.38.5"
+    ],
+    "attackflowcicd.build-release-task.custom-build-release-task.72fbcc25-0619-4ea9-be01-7e0b4bcc4254": [
+      "0.38.5"
+    ],
+    "attackflowcicd.build-release-task.custom-build-release-task.attackflow azure devops pipeline": [
+      "0.38.5"
+    ],
+    "attackflowcicd.build-release-task.custom-build-release-task.attackflow scsa": [
+      "0.38.5"
+    ]
+  },
+  "warnings": []
+}

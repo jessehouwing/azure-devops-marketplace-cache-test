@@ -1,0 +1,162 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "METAS-sy",
+  "extension": "metas-labview-build-task",
+  "sourceTree": "84c92e8f054b6807bcc530a38e1ce67c55d13823",
+  "tasks": {
+    "235a2cd5-73c4-43aa-a11f-96b54368edf2": [
+      "1.0.3",
+      "1.1.0",
+      "1.3.0",
+      "3.1.0",
+      "3.2.1",
+      "3.6.0",
+      "3.7.3"
+    ],
+    "27450797-ac01-494d-859a-63ab6ff57484": [
+      "3.1.1",
+      "3.6.0",
+      "3.7.3"
+    ],
+    "3832afbd-dddb-43f4-8ebf-dc35833544d2": [
+      "3.1.0",
+      "3.2.0",
+      "3.2.1",
+      "3.3.1",
+      "3.6.0",
+      "3.7.3"
+    ],
+    "86517a2c-b8a9-4f71-8e8b-75d36d4fd880": [
+      "1.3.0",
+      "1.4.0"
+    ],
+    "9b63338c-141b-419d-a6ef-abbbe929cc48": [
+      "1.1.0",
+      "1.2.0",
+      "1.3.0",
+      "3.1.0",
+      "3.2.0",
+      "3.6.0"
+    ],
+    "a7f3e2c1-4b5d-4a9e-8f2c-1d3e5a7b9c0d": [
+      "3.7.1",
+      "3.7.3"
+    ],
+    "buildpackagetask": [
+      "3.1.0",
+      "3.2.0",
+      "3.2.1",
+      "3.3.1",
+      "3.6.0",
+      "3.7.3"
+    ],
+    "buildtask": [
+      "1.0.3",
+      "1.1.0",
+      "1.3.0",
+      "3.1.0",
+      "3.2.1",
+      "3.6.0",
+      "3.7.3"
+    ],
+    "gittagtask": [
+      "1.3.0",
+      "1.4.0"
+    ],
+    "installvipmpackagetask": [
+      "3.7.1",
+      "3.7.3"
+    ],
+    "metas-sy.metas-labview-build-task.custom-build-package-task.3832afbd-dddb-43f4-8ebf-dc35833544d2": [
+      "3.1.0",
+      "3.2.0",
+      "3.2.1",
+      "3.3.1",
+      "3.6.0",
+      "3.7.3"
+    ],
+    "metas-sy.metas-labview-build-task.custom-build-package-task.buildpackagetask": [
+      "3.1.0",
+      "3.2.0",
+      "3.2.1",
+      "3.3.1",
+      "3.6.0",
+      "3.7.3"
+    ],
+    "metas-sy.metas-labview-build-task.custom-build-task.235a2cd5-73c4-43aa-a11f-96b54368edf2": [
+      "1.0.3",
+      "1.1.0",
+      "1.3.0",
+      "3.1.0",
+      "3.2.1",
+      "3.6.0",
+      "3.7.3"
+    ],
+    "metas-sy.metas-labview-build-task.custom-build-task.buildtask": [
+      "1.0.3",
+      "1.1.0",
+      "1.3.0",
+      "3.1.0",
+      "3.2.1",
+      "3.6.0",
+      "3.7.3"
+    ],
+    "metas-sy.metas-labview-build-task.custom-git-tag-task.86517a2c-b8a9-4f71-8e8b-75d36d4fd880": [
+      "1.3.0",
+      "1.4.0"
+    ],
+    "metas-sy.metas-labview-build-task.custom-git-tag-task.gittagtask": [
+      "1.3.0",
+      "1.4.0"
+    ],
+    "metas-sy.metas-labview-build-task.custom-install-vipm-package-task.a7f3e2c1-4b5d-4a9e-8f2c-1d3e5a7b9c0d": [
+      "3.7.1",
+      "3.7.3"
+    ],
+    "metas-sy.metas-labview-build-task.custom-install-vipm-package-task.installvipmpackagetask": [
+      "3.7.1",
+      "3.7.3"
+    ],
+    "metas-sy.metas-labview-build-task.custom-run-unit-test-task.27450797-ac01-494d-859a-63ab6ff57484": [
+      "3.1.1",
+      "3.6.0",
+      "3.7.3"
+    ],
+    "metas-sy.metas-labview-build-task.custom-run-unit-test-task.rununitteststask": [
+      "3.1.1",
+      "3.6.0",
+      "3.7.3"
+    ],
+    "metas-sy.metas-labview-build-task.custom-select-labview-task.9b63338c-141b-419d-a6ef-abbbe929cc48": [
+      "1.1.0",
+      "1.2.0",
+      "1.3.0",
+      "3.1.0",
+      "3.2.0",
+      "3.6.0"
+    ],
+    "metas-sy.metas-labview-build-task.custom-select-labview-task.selectlabviewtask": [
+      "1.1.0",
+      "1.2.0",
+      "1.3.0",
+      "3.1.0",
+      "3.2.0",
+      "3.6.0"
+    ],
+    "rununitteststask": [
+      "3.1.1",
+      "3.6.0",
+      "3.7.3"
+    ],
+    "selectlabviewtask": [
+      "1.1.0",
+      "1.2.0",
+      "1.3.0",
+      "3.1.0",
+      "3.2.0",
+      "3.6.0"
+    ]
+  },
+  "warnings": []
+}

@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "DanielMeixner",
+  "extension": "IotHubDeviceTwinUpdater",
+  "sourceTree": "c22f59c4fc639d92856fc37b2f2457490e975412",
+  "tasks": {
+    "dad90023-5d96-4914-8d27-5ee5daada5fe": [
+      "0.1.0"
+    ],
+    "danielmeixner.iothubdevicetwinupdater.custom-build-task.dad90023-5d96-4914-8d27-5ee5daada5fe": [
+      "0.1.0"
+    ],
+    "danielmeixner.iothubdevicetwinupdater.custom-build-task.iothub-devicetwin-task": [
+      "0.1.0"
+    ],
+    "iothub-devicetwin-task": [
+      "0.1.0"
+    ]
+  },
+  "warnings": []
+}

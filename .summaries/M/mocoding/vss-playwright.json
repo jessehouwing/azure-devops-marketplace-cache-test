@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "mocoding",
+  "extension": "vss-playwright",
+  "sourceTree": "3a1b650387d3fdacdeb76ce626dc30d187cb62e4",
+  "tasks": {
+    "9daaa917-6494-41a7-b0fe-88d95a6f2826": [
+      "1.1.12"
+    ],
+    "mocoding.vss-playwright.uploadplaywrightreport.9daaa917-6494-41a7-b0fe-88d95a6f2826": [
+      "1.1.12"
+    ],
+    "mocoding.vss-playwright.uploadplaywrightreport.uploadplaywrightreport": [
+      "1.1.12"
+    ],
+    "uploadplaywrightreport": [
+      "1.1.12"
+    ]
+  },
+  "warnings": []
+}

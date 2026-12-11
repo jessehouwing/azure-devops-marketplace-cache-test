@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "SOFYAI",
+  "extension": "sofyai-push-build-changes",
+  "sourceTree": "936ba82b81275af92c67f65eeff5c6c517e7339c",
+  "tasks": {
+    "d286d2c5-7178-45ae-b971-71633ed92ec1": [
+      "1.0.2",
+      "1.0.3"
+    ],
+    "sofyai-push-build-changes": [
+      "1.0.2",
+      "1.0.3"
+    ],
+    "sofyai.sofyai-push-build-changes.custom-build-release-task.d286d2c5-7178-45ae-b971-71633ed92ec1": [
+      "1.0.2",
+      "1.0.3"
+    ],
+    "sofyai.sofyai-push-build-changes.custom-build-release-task.sofyai-push-build-changes": [
+      "1.0.2",
+      "1.0.3"
+    ]
+  },
+  "warnings": []
+}

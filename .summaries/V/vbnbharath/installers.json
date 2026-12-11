@@ -1,0 +1,94 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "vbnbharath",
+  "extension": "installers",
+  "sourceTree": "21f93fd047d4b794054ea82f00a22f9d943e40da",
+  "tasks": {
+    "32631892-f53c-4b5d-a91a-57d2e93f3299": [
+      "1.0.0"
+    ],
+    "4fd4ed38-3750-4671-a7dd-b11e62e8d3b4": [
+      "1.0.0"
+    ],
+    "5da0ead7-1384-4fea-80e7-aba545becc2a": [
+      "1.0.0"
+    ],
+    "7a15433f-1f54-4ede-b905-4e7e0207458f": [
+      "1.0.0"
+    ],
+    "9a4495be-8ecb-45e6-9c4c-35694959b46d": [
+      "1.0.0"
+    ],
+    "e4480923-6dad-49e8-9f5e-c5df8b8063f8": [
+      "1.0.0"
+    ],
+    "e99466f4-d97b-4c57-a4ad-b700728afd04": [
+      "1.0.0"
+    ],
+    "installargocdcli": [
+      "1.0.0"
+    ],
+    "installcheckmarxonecli": [
+      "1.0.0"
+    ],
+    "installdatabrickscli": [
+      "1.0.0"
+    ],
+    "installhashicorpsentinelcli": [
+      "1.0.0"
+    ],
+    "installopentofucli": [
+      "1.0.0"
+    ],
+    "installpackercli": [
+      "1.0.0"
+    ],
+    "installwizcli": [
+      "1.0.0"
+    ],
+    "vbnbharath.installers.argo.e99466f4-d97b-4c57-a4ad-b700728afd04": [
+      "1.0.0"
+    ],
+    "vbnbharath.installers.argo.installargocdcli": [
+      "1.0.0"
+    ],
+    "vbnbharath.installers.cx1.4fd4ed38-3750-4671-a7dd-b11e62e8d3b4": [
+      "1.0.0"
+    ],
+    "vbnbharath.installers.cx1.installcheckmarxonecli": [
+      "1.0.0"
+    ],
+    "vbnbharath.installers.dbx.e4480923-6dad-49e8-9f5e-c5df8b8063f8": [
+      "1.0.0"
+    ],
+    "vbnbharath.installers.dbx.installdatabrickscli": [
+      "1.0.0"
+    ],
+    "vbnbharath.installers.hcp.9a4495be-8ecb-45e6-9c4c-35694959b46d": [
+      "1.0.0"
+    ],
+    "vbnbharath.installers.hcp.installhashicorpsentinelcli": [
+      "1.0.0"
+    ],
+    "vbnbharath.installers.pkr.32631892-f53c-4b5d-a91a-57d2e93f3299": [
+      "1.0.0"
+    ],
+    "vbnbharath.installers.pkr.installpackercli": [
+      "1.0.0"
+    ],
+    "vbnbharath.installers.tofu.7a15433f-1f54-4ede-b905-4e7e0207458f": [
+      "1.0.0"
+    ],
+    "vbnbharath.installers.tofu.installopentofucli": [
+      "1.0.0"
+    ],
+    "vbnbharath.installers.wiz.5da0ead7-1384-4fea-80e7-aba545becc2a": [
+      "1.0.0"
+    ],
+    "vbnbharath.installers.wiz.installwizcli": [
+      "1.0.0"
+    ]
+  },
+  "warnings": []
+}

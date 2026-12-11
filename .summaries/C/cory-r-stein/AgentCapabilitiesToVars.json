@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "cory-r-stein",
+  "extension": "AgentCapabilitiesToVars",
+  "sourceTree": "7383cc66c9ae596256b1ab3a1b96fca2630cd213",
+  "tasks": {
+    "51fa7ac6-d9cc-41c0-b7f3-2c7f4a31d153": [
+      "0.0.1",
+      "0.0.2",
+      "0.0.3"
+    ],
+    "agent-capabilities": [
+      "0.0.1",
+      "0.0.2",
+      "0.0.3"
+    ],
+    "cory-r-stein.agentcapabilitiestovars.agent-capabilities-task.51fa7ac6-d9cc-41c0-b7f3-2c7f4a31d153": [
+      "0.0.1",
+      "0.0.2",
+      "0.0.3"
+    ],
+    "cory-r-stein.agentcapabilitiestovars.agent-capabilities-task.agent-capabilities": [
+      "0.0.1",
+      "0.0.2",
+      "0.0.3"
+    ]
+  },
+  "warnings": []
+}

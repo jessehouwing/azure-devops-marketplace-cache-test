@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "OpkeyDevTesting",
+  "extension": "my-first-ci-extension",
+  "sourceTree": "09361c14c94bec0c503eca281063ce47693e3879",
+  "tasks": {
+    "5d8d2355-ccf3-496e-b925-df325e80d2fc": [
+      "0.0.1",
+      "0.0.9"
+    ],
+    "opkeydevtesting.my-first-ci-extension.test-custom-build-task.5d8d2355-ccf3-496e-b925-df325e80d2fc": [
+      "0.0.1",
+      "0.0.9"
+    ],
+    "opkeydevtesting.my-first-ci-extension.test-custom-build-task.samplecustomplugin": [
+      "0.0.1",
+      "0.0.9"
+    ],
+    "samplecustomplugin": [
+      "0.0.1",
+      "0.0.9"
+    ]
+  },
+  "warnings": []
+}

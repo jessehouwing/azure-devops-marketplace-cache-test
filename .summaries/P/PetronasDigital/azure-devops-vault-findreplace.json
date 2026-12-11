@@ -1,0 +1,82 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "PetronasDigital",
+  "extension": "azure-devops-vault-findreplace",
+  "sourceTree": "f8df0543ca8ab05e4eac1bb77c1ceff9f267a928",
+  "tasks": {
+    "1378dcc9-fa93-4539-b16c-4ffc2de4a7ca": [
+      "1.0.1"
+    ],
+    "2877ea0e-d12a-4afc-afa6-213ef3bac5a9": [
+      "1.0.3",
+      "1.0.6",
+      "1.0.7",
+      "1.0.8",
+      "1.0.9",
+      "1.0.10",
+      "1.0.11",
+      "1.0.12",
+      "1.0.13",
+      "1.0.14",
+      "1.0.15",
+      "1.1.1",
+      "1.1.2"
+    ],
+    "petronasdigital.azure-devops-vault-findreplace.azure.devops.vault-findreplace.kv.read.2877ea0e-d12a-4afc-afa6-213ef3bac5a9": [
+      "1.0.3",
+      "1.0.6",
+      "1.0.7",
+      "1.0.8",
+      "1.0.9",
+      "1.0.10",
+      "1.0.11",
+      "1.0.12",
+      "1.0.13",
+      "1.0.14",
+      "1.0.15",
+      "1.1.1",
+      "1.1.2"
+    ],
+    "petronasdigital.azure-devops-vault-findreplace.azure.devops.vault-findreplace.kv.read.vaultreadfindreplace": [
+      "1.0.3",
+      "1.0.6",
+      "1.0.7",
+      "1.0.8",
+      "1.0.9",
+      "1.0.10",
+      "1.0.11",
+      "1.0.12",
+      "1.0.13",
+      "1.0.14",
+      "1.0.15",
+      "1.1.1",
+      "1.1.2"
+    ],
+    "petronasdigital.azure-devops-vault-findreplace.azure.devops.vault-interaction.kv.read.1378dcc9-fa93-4539-b16c-4ffc2de4a7ca": [
+      "1.0.1"
+    ],
+    "petronasdigital.azure-devops-vault-findreplace.azure.devops.vault-interaction.kv.read.vaultreadkv": [
+      "1.0.1"
+    ],
+    "vaultreadfindreplace": [
+      "1.0.3",
+      "1.0.6",
+      "1.0.7",
+      "1.0.8",
+      "1.0.9",
+      "1.0.10",
+      "1.0.11",
+      "1.0.12",
+      "1.0.13",
+      "1.0.14",
+      "1.0.15",
+      "1.1.1",
+      "1.1.2"
+    ],
+    "vaultreadkv": [
+      "1.0.1"
+    ]
+  },
+  "warnings": []
+}

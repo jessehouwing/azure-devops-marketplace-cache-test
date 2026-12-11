@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "PRIMAVERABSS",
+  "extension": "editdatabrickscluster-task",
+  "sourceTree": "f9dea8e0a69d80a236e78a2006ddeb0b1ec3ec93",
+  "tasks": {
+    "a63426ab-c7a9-4cf2-9392-713c0b25bc88": [
+      "1.0.4"
+    ],
+    "editdatabrickscluster": [
+      "1.0.4"
+    ],
+    "primaverabss.editdatabrickscluster-task.get-set-build-version-task.a63426ab-c7a9-4cf2-9392-713c0b25bc88": [
+      "1.0.4"
+    ],
+    "primaverabss.editdatabrickscluster-task.get-set-build-version-task.editdatabrickscluster": [
+      "1.0.4"
+    ]
+  },
+  "warnings": []
+}

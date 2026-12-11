@@ -1,0 +1,34 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "Kobiton",
+  "extension": "Kobiton",
+  "sourceTree": "af5bd09301a38d2faa31d4c33678f835310ee208",
+  "tasks": {
+    "4cac8c72-5d22-4afc-88c3-5043739fd0c8": [
+      "2.0.12"
+    ],
+    "eadc9625-f22e-4ae3-8552-ffc93e6d1180": [
+      "2.0.12"
+    ],
+    "kobiton.kobiton.trigger-automation-test-release-task.4cac8c72-5d22-4afc-88c3-5043739fd0c8": [
+      "2.0.12"
+    ],
+    "kobiton.kobiton.trigger-automation-test-release-task.trigger-automation-test": [
+      "2.0.12"
+    ],
+    "kobiton.kobiton.upload-app-file-release-task.eadc9625-f22e-4ae3-8552-ffc93e6d1180": [
+      "2.0.12"
+    ],
+    "kobiton.kobiton.upload-app-file-release-task.upload-app-file": [
+      "2.0.12"
+    ],
+    "trigger-automation-test": [
+      "2.0.12"
+    ],
+    "upload-app-file": [
+      "2.0.12"
+    ]
+  },
+  "warnings": []
+}

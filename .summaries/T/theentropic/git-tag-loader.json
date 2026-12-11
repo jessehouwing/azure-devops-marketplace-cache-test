@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "theentropic",
+  "extension": "git-tag-loader",
+  "sourceTree": "454550b2ff40302832567225f2094d4b87a37427",
+  "tasks": {
+    "765f249c-959b-49ff-8409-8e07b94216c4": [
+      "1.0.0"
+    ],
+    "gittagloader": [
+      "1.0.0"
+    ],
+    "theentropic.git-tag-loader.git-tag-loader.765f249c-959b-49ff-8409-8e07b94216c4": [
+      "1.0.0"
+    ],
+    "theentropic.git-tag-loader.git-tag-loader.gittagloader": [
+      "1.0.0"
+    ]
+  },
+  "warnings": []
+}

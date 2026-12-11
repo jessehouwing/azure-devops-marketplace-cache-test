@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "digitalmedia34",
+  "extension": "updateconfig",
+  "sourceTree": "6eca13c3635323380cb6e6b888b065b955ee3b90",
+  "tasks": {
+    "a0515ec8-6254-5ffd-932c-86772e2b5960": [
+      "1.2.1",
+      "1.2.2",
+      "1.3.1",
+      "1.3.2",
+      "1.4.0",
+      "1.4.1",
+      "1.4.2",
+      "1.4.3"
+    ],
+    "digitalmedia34.updateconfig.updateconfig-task.a0515ec8-6254-5ffd-932c-86772e2b5960": [
+      "1.2.1",
+      "1.2.2",
+      "1.3.1",
+      "1.3.2",
+      "1.4.0",
+      "1.4.1",
+      "1.4.2",
+      "1.4.3"
+    ],
+    "digitalmedia34.updateconfig.updateconfig-task.updateconfig": [
+      "1.2.1",
+      "1.2.2",
+      "1.3.1",
+      "1.3.2",
+      "1.4.0",
+      "1.4.1",
+      "1.4.2",
+      "1.4.3"
+    ],
+    "updateconfig": [
+      "1.2.1",
+      "1.2.2",
+      "1.3.1",
+      "1.3.2",
+      "1.4.0",
+      "1.4.1",
+      "1.4.2",
+      "1.4.3"
+    ]
+  },
+  "warnings": []
+}

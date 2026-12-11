@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "VikramaReddy",
+  "extension": "build-task",
+  "sourceTree": "3ab52cae3b539a9e37fada421eb55d1364fd2e33",
+  "tasks": {
+    "{d1776ee2-1edf-46de-bdf2-3cba0cbf35e5}": [
+      "3.0.0",
+      "4.0.0",
+      "5.0.0",
+      "6.0.0",
+      "7.0.0"
+    ],
+    "apppoolstopstart": [
+      "3.0.0"
+    ],
+    "apppoolstopstart local/remote": [
+      "4.0.0",
+      "5.0.0",
+      "6.0.0",
+      "7.0.0"
+    ],
+    "vikramareddy.build-task.custom-build-task.{d1776ee2-1edf-46de-bdf2-3cba0cbf35e5}": [
+      "3.0.0",
+      "4.0.0",
+      "5.0.0",
+      "6.0.0",
+      "7.0.0"
+    ],
+    "vikramareddy.build-task.custom-build-task.apppoolstopstart": [
+      "3.0.0"
+    ],
+    "vikramareddy.build-task.custom-build-task.apppoolstopstart local/remote": [
+      "4.0.0",
+      "5.0.0",
+      "6.0.0",
+      "7.0.0"
+    ]
+  },
+  "warnings": []
+}

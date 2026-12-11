@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "sadiablo",
+  "extension": "semantic-versioning",
+  "sourceTree": "8279d77b02111a7e781acc876667d23d8e9c2671",
+  "tasks": {
+    "b8e5c3a1-7d4f-4e9b-a2c6-1f3d5e7b9a0c": [
+      "0.8.3",
+      "0.9.0"
+    ],
+    "getsemanticversion": [
+      "0.8.3",
+      "0.9.0"
+    ],
+    "sadiablo.semantic-versioning.semantic-version-task.b8e5c3a1-7d4f-4e9b-a2c6-1f3d5e7b9a0c": [
+      "0.8.3",
+      "0.9.0"
+    ],
+    "sadiablo.semantic-versioning.semantic-version-task.getsemanticversion": [
+      "0.8.3",
+      "0.9.0"
+    ]
+  },
+  "warnings": []
+}

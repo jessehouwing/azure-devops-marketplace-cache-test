@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "meterian",
+  "extension": "meterian",
+  "sourceTree": "f8487f5449a6705fff829b834c70c34478a82f40",
+  "tasks": {
+    "9e07995a-5414-430d-93bc-5da4c4a25324": [
+      "0.0.1",
+      "0.2.1",
+      "0.2.2",
+      "0.2.3",
+      "0.2.5",
+      "0.2.7",
+      "0.2.9"
+    ],
+    "meterian scanner": [
+      "0.0.1",
+      "0.2.1",
+      "0.2.2",
+      "0.2.3",
+      "0.2.5",
+      "0.2.7",
+      "0.2.9"
+    ],
+    "meterian.meterian.custom-build-release-task.9e07995a-5414-430d-93bc-5da4c4a25324": [
+      "0.0.1",
+      "0.2.1",
+      "0.2.2",
+      "0.2.3",
+      "0.2.5",
+      "0.2.7",
+      "0.2.9"
+    ],
+    "meterian.meterian.custom-build-release-task.meterian scanner": [
+      "0.0.1",
+      "0.2.1",
+      "0.2.2",
+      "0.2.3",
+      "0.2.5",
+      "0.2.7",
+      "0.2.9"
+    ]
+  },
+  "warnings": []
+}

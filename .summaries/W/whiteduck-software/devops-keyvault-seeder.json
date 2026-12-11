@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "whiteduck-software",
+  "extension": "devops-keyvault-seeder",
+  "sourceTree": "2fda29c6a6811031230f2b240900bcf1640a601a",
+  "tasks": {
+    "88e530ad-cf5e-4b88-a5d9-e6ce96760718": [
+      "1.0.0"
+    ],
+    "keyvaultseeder": [
+      "1.0.0"
+    ],
+    "whiteduck-software.devops-keyvault-seeder.keyvaultseeder.88e530ad-cf5e-4b88-a5d9-e6ce96760718": [
+      "1.0.0"
+    ],
+    "whiteduck-software.devops-keyvault-seeder.keyvaultseeder.keyvaultseeder": [
+      "1.0.0"
+    ]
+  },
+  "warnings": []
+}

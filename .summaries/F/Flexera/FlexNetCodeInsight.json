@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "Flexera",
+  "extension": "FlexNetCodeInsight",
+  "sourceTree": "107d869cb825f11a469642011c82a723f0f71d10",
+  "tasks": {
+    "47e3bce5-9c73-4e84-8477-c4260704a5f2": [
+      "1.0.0"
+    ],
+    "flexera.flexnetcodeinsight.buildtask.47e3bce5-9c73-4e84-8477-c4260704a5f2": [
+      "1.0.0"
+    ],
+    "flexera.flexnetcodeinsight.buildtask.flexnet code insight scan": [
+      "1.0.0"
+    ],
+    "flexnet code insight scan": [
+      "1.0.0"
+    ]
+  },
+  "warnings": []
+}

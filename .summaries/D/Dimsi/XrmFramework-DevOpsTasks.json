@@ -1,0 +1,226 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "Dimsi",
+  "extension": "XrmFramework-DevOpsTasks",
+  "sourceTree": "7865cff2a4afd36be2e3bf24bd3b2d62cd014ad6",
+  "tasks": {
+    "0f1a6d84-7c21-4a9e-9b3d-1f6c08f4a2b1": [
+      "1.0.1"
+    ],
+    "26f59c5b-1960-498a-a96f-043eee7c3970": [
+      "1.0.0",
+      "1.0.1",
+      "1.0.2",
+      "1.0.3",
+      "1.0.4",
+      "1.0.5",
+      "1.0.6",
+      "1.0.7",
+      "1.0.8",
+      "1.0.9",
+      "1.0.10",
+      "1.1.1",
+      "1.1.2"
+    ],
+    "524e7781-1960-498a-a96f-043dde7c3970": [
+      "2.1.0",
+      "2.1.1",
+      "2.1.2"
+    ],
+    "524e7781-1960-498a-a96f-043eee7c3970": [
+      "2.0.20",
+      "2.1.0"
+    ],
+    "587f2c4b-1960-498a-a96f-043eee7c3970": [
+      "1.0.1",
+      "1.0.2",
+      "1.0.3",
+      "1.0.4",
+      "1.0.5",
+      "1.0.6",
+      "1.0.7",
+      "1.0.8",
+      "1.0.9",
+      "1.1.1",
+      "1.1.2"
+    ],
+    "856e1561-1960-498a-a96f-043eee7c3970": [
+      "1.0.9",
+      "1.0.10",
+      "1.0.11",
+      "1.0.12",
+      "1.0.13",
+      "1.0.14",
+      "1.0.15",
+      "1.0.16",
+      "1.0.18",
+      "1.0.19",
+      "1.0.20",
+      "1.0.21",
+      "1.0.22"
+    ],
+    "dimsi.xrmframework-devopstasks.cliinstall.0f1a6d84-7c21-4a9e-9b3d-1f6c08f4a2b1": [
+      "1.0.1"
+    ],
+    "dimsi.xrmframework-devopstasks.cliinstall.xrmframeworkcliinstall": [
+      "1.0.1"
+    ],
+    "dimsi.xrmframework-devopstasks.connectionstringscreation.856e1561-1960-498a-a96f-043eee7c3970": [
+      "1.0.9",
+      "1.0.10",
+      "1.0.11",
+      "1.0.12",
+      "1.0.13",
+      "1.0.14",
+      "1.0.15",
+      "1.0.16",
+      "1.0.18",
+      "1.0.19",
+      "1.0.20",
+      "1.0.21",
+      "1.0.22"
+    ],
+    "dimsi.xrmframework-devopstasks.connectionstringscreation.xrmframeworkconnectionstringscreation": [
+      "1.0.9",
+      "1.0.10",
+      "1.0.11",
+      "1.0.12",
+      "1.0.13",
+      "1.0.14",
+      "1.0.15",
+      "1.0.16",
+      "1.0.18",
+      "1.0.19",
+      "1.0.20",
+      "1.0.21",
+      "1.0.22"
+    ],
+    "dimsi.xrmframework-devopstasks.deployplugins.26f59c5b-1960-498a-a96f-043eee7c3970": [
+      "1.0.1",
+      "1.0.2",
+      "1.0.3",
+      "1.0.4",
+      "1.0.5",
+      "1.0.6",
+      "1.0.7",
+      "1.0.8",
+      "1.0.9",
+      "1.0.10",
+      "1.1.1",
+      "1.1.2"
+    ],
+    "dimsi.xrmframework-devopstasks.deployplugins.xrmframeworkdeployplugins": [
+      "1.0.1",
+      "1.0.2",
+      "1.0.3",
+      "1.0.4",
+      "1.0.5",
+      "1.0.6",
+      "1.0.7",
+      "1.0.8",
+      "1.0.9",
+      "1.0.10",
+      "1.1.1",
+      "1.1.2"
+    ],
+    "dimsi.xrmframework-devopstasks.deploywebresources.26f59c5b-1960-498a-a96f-043eee7c3970": [
+      "1.0.0"
+    ],
+    "dimsi.xrmframework-devopstasks.deploywebresources.587f2c4b-1960-498a-a96f-043eee7c3970": [
+      "1.0.1",
+      "1.0.2",
+      "1.0.3",
+      "1.0.4",
+      "1.0.5",
+      "1.0.6",
+      "1.0.7",
+      "1.0.8",
+      "1.0.9",
+      "1.1.1",
+      "1.1.2"
+    ],
+    "dimsi.xrmframework-devopstasks.deploywebresources.xrmframeworkdeploywebresources": [
+      "1.0.0",
+      "1.0.1",
+      "1.0.2",
+      "1.0.3",
+      "1.0.4",
+      "1.0.5",
+      "1.0.6",
+      "1.0.7",
+      "1.0.8",
+      "1.0.9",
+      "1.1.1",
+      "1.1.2"
+    ],
+    "dimsi.xrmframework-devopstasks.setenvironmentruntimestate.524e7781-1960-498a-a96f-043dde7c3970": [
+      "2.1.0",
+      "2.1.1",
+      "2.1.2"
+    ],
+    "dimsi.xrmframework-devopstasks.setenvironmentruntimestate.524e7781-1960-498a-a96f-043eee7c3970": [
+      "2.0.20",
+      "2.1.0"
+    ],
+    "dimsi.xrmframework-devopstasks.setenvironmentruntimestate.xrmframeworkenvironmentruntimestate": [
+      "2.0.20",
+      "2.1.0",
+      "2.1.1",
+      "2.1.2"
+    ],
+    "xrmframeworkcliinstall": [
+      "1.0.1"
+    ],
+    "xrmframeworkconnectionstringscreation": [
+      "1.0.9",
+      "1.0.10",
+      "1.0.11",
+      "1.0.12",
+      "1.0.13",
+      "1.0.14",
+      "1.0.15",
+      "1.0.16",
+      "1.0.18",
+      "1.0.19",
+      "1.0.20",
+      "1.0.21",
+      "1.0.22"
+    ],
+    "xrmframeworkdeployplugins": [
+      "1.0.1",
+      "1.0.2",
+      "1.0.3",
+      "1.0.4",
+      "1.0.5",
+      "1.0.6",
+      "1.0.7",
+      "1.0.8",
+      "1.0.9",
+      "1.0.10",
+      "1.1.1",
+      "1.1.2"
+    ],
+    "xrmframeworkdeploywebresources": [
+      "1.0.0",
+      "1.0.1",
+      "1.0.2",
+      "1.0.3",
+      "1.0.4",
+      "1.0.5",
+      "1.0.6",
+      "1.0.7",
+      "1.0.8",
+      "1.0.9",
+      "1.1.1",
+      "1.1.2"
+    ],
+    "xrmframeworkenvironmentruntimestate": [
+      "2.0.20",
+      "2.1.0",
+      "2.1.1",
+      "2.1.2"
+    ]
+  },
+  "warnings": []
+}

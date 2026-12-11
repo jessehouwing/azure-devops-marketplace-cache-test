@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "TotalALM",
+  "extension": "totalalm-tokenization",
+  "sourceTree": "7ee410df408629451102a7f4e3c15dc63a0a59dd",
+  "tasks": {
+    "4b8ea1ca-9132-4caa-8127-7490130e131f": [
+      "1.22.0",
+      "2.0.0",
+      "2.1.0",
+      "2.2.0",
+      "2.3.0",
+      "2.8.0",
+      "2.9.0",
+      "2.10.0"
+    ],
+    "tokenization": [
+      "1.22.0",
+      "2.0.0",
+      "2.1.0",
+      "2.2.0",
+      "2.3.0",
+      "2.8.0",
+      "2.9.0",
+      "2.10.0"
+    ],
+    "totalalm.totalalm-tokenization.tokenization-build-task.4b8ea1ca-9132-4caa-8127-7490130e131f": [
+      "1.22.0",
+      "2.0.0",
+      "2.1.0",
+      "2.2.0",
+      "2.3.0",
+      "2.8.0",
+      "2.9.0",
+      "2.10.0"
+    ],
+    "totalalm.totalalm-tokenization.tokenization-build-task.tokenization": [
+      "1.22.0",
+      "2.0.0",
+      "2.1.0",
+      "2.2.0",
+      "2.3.0",
+      "2.8.0",
+      "2.9.0",
+      "2.10.0"
+    ]
+  },
+  "warnings": []
+}

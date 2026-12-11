@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "BMC",
+  "extension": "BMCAutoRun",
+  "sourceTree": "25b3c9187dc13ec737fe9848c8bf817be10d27b8",
+  "tasks": {
+    "36b2e1e2-9a87-4be7-bd17-68f97e5e995c": [
+      "1.0.1",
+      "23.1.0"
+    ],
+    "azure extension for ttt autorun": [
+      "23.1.0"
+    ],
+    "bmc.bmcautorun.custom-build-release-task.36b2e1e2-9a87-4be7-bd17-68f97e5e995c": [
+      "1.0.1",
+      "23.1.0"
+    ],
+    "bmc.bmcautorun.custom-build-release-task.azure extension for ttt autorun": [
+      "23.1.0"
+    ],
+    "bmc.bmcautorun.custom-build-release-task.bmcttautorun": [
+      "1.0.1"
+    ],
+    "bmcttautorun": [
+      "1.0.1"
+    ]
+  },
+  "warnings": []
+}

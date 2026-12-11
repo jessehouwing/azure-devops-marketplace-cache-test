@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "Observesio",
+  "extension": "observes",
+  "sourceTree": "a1169063ada47d972e65b3cc8ed744097d7ed0db",
+  "tasks": {
+    "5da30cc0-ce7f-4b2c-a1dd-71a9473ad36d": [
+      "1.0.0",
+      "1.0.1",
+      "1.0.3",
+      "1.0.4",
+      "1.1.0",
+      "1.1.1",
+      "1.1.2",
+      "1.2.0",
+      "1.2.1",
+      "1.2.2"
+    ],
+    "observes": [
+      "1.0.0",
+      "1.0.1",
+      "1.0.3",
+      "1.0.4",
+      "1.1.0",
+      "1.1.1",
+      "1.1.2",
+      "1.2.0",
+      "1.2.1",
+      "1.2.2"
+    ],
+    "observesio.observes.observes-scanner.5da30cc0-ce7f-4b2c-a1dd-71a9473ad36d": [
+      "1.0.0",
+      "1.0.1",
+      "1.0.3",
+      "1.0.4",
+      "1.1.0",
+      "1.1.1",
+      "1.1.2",
+      "1.2.0",
+      "1.2.1",
+      "1.2.2"
+    ],
+    "observesio.observes.observes-scanner.observes": [
+      "1.0.0",
+      "1.0.1",
+      "1.0.3",
+      "1.0.4",
+      "1.1.0",
+      "1.1.1",
+      "1.1.2",
+      "1.2.0",
+      "1.2.1",
+      "1.2.2"
+    ]
+  },
+  "warnings": []
+}

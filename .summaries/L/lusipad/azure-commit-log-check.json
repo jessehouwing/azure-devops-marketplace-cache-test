@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "lusipad",
+  "extension": "azure-commit-log-check",
+  "sourceTree": "b861bcbdf2b182e5d5fc8361f219d260d4adbfb3",
+  "tasks": {
+    "8a8f6d5e-f5d0-4e1b-8a0c-7c8d8a0e5e5e": [
+      "1.0.0"
+    ],
+    "azurecommitlogcheck": [
+      "1.0.0"
+    ],
+    "lusipad.azure-commit-log-check.azure-commitlog-check-task.8a8f6d5e-f5d0-4e1b-8a0c-7c8d8a0e5e5e": [
+      "1.0.0"
+    ],
+    "lusipad.azure-commit-log-check.azure-commitlog-check-task.azurecommitlogcheck": [
+      "1.0.0"
+    ]
+  },
+  "warnings": []
+}

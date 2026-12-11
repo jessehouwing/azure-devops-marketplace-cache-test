@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "FedordeVeth",
+  "extension": "portainer-deployer",
+  "sourceTree": "bf3da74feaf424cce7f9ca5d251ac3181b33f4df",
+  "tasks": {
+    "9e7c5146-5e3a-49ca-b691-ed143cc7c3df": [
+      "0.0.1",
+      "0.0.8",
+      "0.0.9",
+      "0.0.10",
+      "0.0.11",
+      "0.0.12",
+      "0.0.13",
+      "0.0.14",
+      "0.0.15",
+      "0.0.16",
+      "0.0.17",
+      "0.0.18"
+    ],
+    "fedordeveth.portainer-deployer.portainer-deployer.9e7c5146-5e3a-49ca-b691-ed143cc7c3df": [
+      "0.0.1",
+      "0.0.8",
+      "0.0.9",
+      "0.0.10",
+      "0.0.11",
+      "0.0.12",
+      "0.0.13",
+      "0.0.14",
+      "0.0.15",
+      "0.0.16",
+      "0.0.17",
+      "0.0.18"
+    ],
+    "fedordeveth.portainer-deployer.portainer-deployer.portainerdeploy": [
+      "0.0.1",
+      "0.0.8",
+      "0.0.9",
+      "0.0.10",
+      "0.0.11",
+      "0.0.12",
+      "0.0.13",
+      "0.0.14",
+      "0.0.15",
+      "0.0.16",
+      "0.0.17",
+      "0.0.18"
+    ],
+    "portainerdeploy": [
+      "0.0.1",
+      "0.0.8",
+      "0.0.9",
+      "0.0.10",
+      "0.0.11",
+      "0.0.12",
+      "0.0.13",
+      "0.0.14",
+      "0.0.15",
+      "0.0.16",
+      "0.0.17",
+      "0.0.18"
+    ]
+  },
+  "warnings": []
+}

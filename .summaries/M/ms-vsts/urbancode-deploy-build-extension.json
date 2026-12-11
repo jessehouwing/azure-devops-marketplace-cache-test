@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "ms-vsts",
+  "extension": "urbancode-deploy-build-extension",
+  "sourceTree": "4cd12c368a7632b9c294f841a0f58cd49dd5fcd7",
+  "tasks": {
+    "ac998cef-0be9-470f-955c-cca3afe31485": [
+      "0.1.0",
+      "0.1.1",
+      "0.121.0"
+    ],
+    "d7b8f29f-640e-4e08-926b-de4e265b6742": [
+      "0.1.0",
+      "0.1.1",
+      "0.121.0"
+    ],
+    "ms-vsts.urbancode-deploy-build-extension.udclient-task.d7b8f29f-640e-4e08-926b-de4e265b6742": [
+      "0.1.0",
+      "0.1.1",
+      "0.121.0"
+    ],
+    "ms-vsts.urbancode-deploy-build-extension.udclient-task.udclient": [
+      "0.1.0",
+      "0.1.1",
+      "0.121.0"
+    ],
+    "ms-vsts.urbancode-deploy-build-extension.udpushcomponentversion-task.ac998cef-0be9-470f-955c-cca3afe31485": [
+      "0.1.0",
+      "0.1.1",
+      "0.121.0"
+    ],
+    "ms-vsts.urbancode-deploy-build-extension.udpushcomponentversion-task.udpushcomponentversion": [
+      "0.1.0",
+      "0.1.1",
+      "0.121.0"
+    ],
+    "udclient": [
+      "0.1.0",
+      "0.1.1",
+      "0.121.0"
+    ],
+    "udpushcomponentversion": [
+      "0.1.0",
+      "0.1.1",
+      "0.121.0"
+    ]
+  },
+  "warnings": []
+}

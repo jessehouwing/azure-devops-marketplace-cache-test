@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "ai-build-analyzer",
+  "extension": "azdevops-build-ai-analyzer",
+  "sourceTree": "8f041c147453a0974d005c4b01e18fbd50631f2f",
+  "tasks": {
+    "8f3b9c2e-5a41-4d6f-9b2a-7c1e4d8a6f30": [
+      "2.5.0"
+    ],
+    "ai-build-analyzer.azdevops-build-ai-analyzer.ai-analyzer-task.8f3b9c2e-5a41-4d6f-9b2a-7c1e4d8a6f30": [
+      "2.5.0"
+    ],
+    "ai-build-analyzer.azdevops-build-ai-analyzer.ai-analyzer-task.aibuildanalyzer": [
+      "2.5.0"
+    ],
+    "aibuildanalyzer": [
+      "2.5.0"
+    ]
+  },
+  "warnings": []
+}

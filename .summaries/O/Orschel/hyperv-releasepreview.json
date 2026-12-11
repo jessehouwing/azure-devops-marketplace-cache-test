@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "Orschel",
+  "extension": "hyperv-releasepreview",
+  "sourceTree": "0395ef97dfeabbf54a7091c2fbb3e9688204c7db",
+  "tasks": {
+    "a7e3c1f9-4b26-4d80-9f31-6c2e8b7a1d54": [
+      "9.1.20",
+      "9.1.22"
+    ],
+    "hypervserverreleasepreview": [
+      "9.1.20",
+      "9.1.22"
+    ],
+    "orschel.hyperv-releasepreview.72be4bbf-8ab2-564a-bfc0-840d2a667825.a7e3c1f9-4b26-4d80-9f31-6c2e8b7a1d54": [
+      "9.1.20",
+      "9.1.22"
+    ],
+    "orschel.hyperv-releasepreview.72be4bbf-8ab2-564a-bfc0-840d2a667825.hypervserverreleasepreview": [
+      "9.1.20",
+      "9.1.22"
+    ]
+  },
+  "warnings": []
+}

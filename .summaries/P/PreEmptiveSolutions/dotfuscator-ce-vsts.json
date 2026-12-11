@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "PreEmptiveSolutions",
+  "extension": "dotfuscator-ce-vsts",
+  "sourceTree": "84abf67ddee19b791fab78ad442f52f5d4fadf1e",
+  "tasks": {
+    "a7b7cf28-1b21-4f9c-864d-4093d9a10b68": [
+      "0.0.63",
+      "0.0.66",
+      "1.0.0",
+      "1.0.3",
+      "1.0.4",
+      "1.0.7",
+      "1.0.9",
+      "1.1.0"
+    ],
+    "b996d298-d638-4d01-b76c-326f2a996bf3": [
+      "0.0.63",
+      "0.0.66",
+      "1.0.0",
+      "1.0.3",
+      "1.0.4",
+      "1.0.7",
+      "1.0.9",
+      "1.1.0"
+    ],
+    "preemptivesolutions.dotfuscator-ce-vsts.protect-with-dotfuscator-ce.a7b7cf28-1b21-4f9c-864d-4093d9a10b68": [
+      "0.0.63",
+      "0.0.66",
+      "1.0.0",
+      "1.0.3",
+      "1.0.4",
+      "1.0.7",
+      "1.0.9",
+      "1.1.0"
+    ],
+    "preemptivesolutions.dotfuscator-ce-vsts.protect-with-dotfuscator-ce.protectwithdotfuscatorce": [
+      "0.0.63",
+      "0.0.66",
+      "1.0.0",
+      "1.0.3",
+      "1.0.4",
+      "1.0.7",
+      "1.0.9",
+      "1.1.0"
+    ],
+    "preemptivesolutions.dotfuscator-ce-vsts.provision-dotfuscator-ce.b996d298-d638-4d01-b76c-326f2a996bf3": [
+      "0.0.63",
+      "0.0.66",
+      "1.0.0",
+      "1.0.3",
+      "1.0.4",
+      "1.0.7",
+      "1.0.9",
+      "1.1.0"
+    ],
+    "preemptivesolutions.dotfuscator-ce-vsts.provision-dotfuscator-ce.provisiondotfuscatorce": [
+      "0.0.63",
+      "0.0.66",
+      "1.0.0",
+      "1.0.3",
+      "1.0.4",
+      "1.0.7",
+      "1.0.9",
+      "1.1.0"
+    ],
+    "protectwithdotfuscatorce": [
+      "0.0.63",
+      "0.0.66",
+      "1.0.0",
+      "1.0.3",
+      "1.0.4",
+      "1.0.7",
+      "1.0.9",
+      "1.1.0"
+    ],
+    "provisiondotfuscatorce": [
+      "0.0.63",
+      "0.0.66",
+      "1.0.0",
+      "1.0.3",
+      "1.0.4",
+      "1.0.7",
+      "1.0.9",
+      "1.1.0"
+    ]
+  },
+  "warnings": []
+}

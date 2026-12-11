@@ -1,0 +1,34 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "JoshuaCampbell",
+  "extension": "ebg-devops-tools",
+  "sourceTree": "382b80f53bfd5217d3fecb383348c05da208d840",
+  "tasks": {
+    "8d09ef8e-4e82-4802-af33-6d094ad1b6f4": [
+      "1.0.0"
+    ],
+    "b7dca1f3-958e-4cb4-9ee9-94a4039099ed": [
+      "1.0.0"
+    ],
+    "ebgearlyboundgenerator": [
+      "1.0.0"
+    ],
+    "ebgtoolinstaller": [
+      "1.0.0"
+    ],
+    "joshuacampbell.ebg-devops-tools.ebgearlyboundgenerator.8d09ef8e-4e82-4802-af33-6d094ad1b6f4": [
+      "1.0.0"
+    ],
+    "joshuacampbell.ebg-devops-tools.ebgearlyboundgenerator.ebgearlyboundgenerator": [
+      "1.0.0"
+    ],
+    "joshuacampbell.ebg-devops-tools.ebgtoolinstaller.b7dca1f3-958e-4cb4-9ee9-94a4039099ed": [
+      "1.0.0"
+    ],
+    "joshuacampbell.ebg-devops-tools.ebgtoolinstaller.ebgtoolinstaller": [
+      "1.0.0"
+    ]
+  },
+  "warnings": []
+}

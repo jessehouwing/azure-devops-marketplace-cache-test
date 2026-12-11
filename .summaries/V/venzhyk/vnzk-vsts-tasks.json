@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "venzhyk",
+  "extension": "vnzk-vsts-tasks",
+  "sourceTree": "dbf2a283d9506e42535e22a9682e1f33a13fe236",
+  "tasks": {
+    "3a7613e0-380c-11e8-b960-2bb8288bde3a": [
+      "0.3.17"
+    ],
+    "createrelease": [
+      "0.3.17"
+    ],
+    "venzhyk.vnzk-vsts-tasks.vnzk.tasks.createrelease.3a7613e0-380c-11e8-b960-2bb8288bde3a": [
+      "0.3.17"
+    ],
+    "venzhyk.vnzk-vsts-tasks.vnzk.tasks.createrelease.createrelease": [
+      "0.3.17"
+    ]
+  },
+  "warnings": []
+}

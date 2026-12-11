@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "JoeGodwin",
+  "extension": "hello-world-tasks",
+  "sourceTree": "f51e9148799f95cfbf37b8f58511efa5ce5f2228",
+  "tasks": {
+    "84cbca5e-2247-4c08-8b29-9a3c4d09aeab": [
+      "0.1.0"
+    ],
+    "helloworldextension": [
+      "0.1.0"
+    ],
+    "joegodwin.hello-world-tasks.package-extension-build-task.84cbca5e-2247-4c08-8b29-9a3c4d09aeab": [
+      "0.1.0"
+    ],
+    "joegodwin.hello-world-tasks.package-extension-build-task.helloworldextension": [
+      "0.1.0"
+    ]
+  },
+  "warnings": []
+}

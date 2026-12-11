@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "SETISAS",
+  "extension": "file-to-variable",
+  "sourceTree": "1663884947b3badddadec217091abc80e5294097",
+  "tasks": {
+    "2edc5463-c7ef-4a6d-952b-ffd367574311": [
+      "1.0.0",
+      "1.1.0"
+    ],
+    "file-to-variable": [
+      "1.0.0",
+      "1.1.0"
+    ],
+    "setisas.file-to-variable.custom-build-release-task.2edc5463-c7ef-4a6d-952b-ffd367574311": [
+      "1.0.0",
+      "1.1.0"
+    ],
+    "setisas.file-to-variable.custom-build-release-task.file-to-variable": [
+      "1.0.0",
+      "1.1.0"
+    ]
+  },
+  "warnings": []
+}

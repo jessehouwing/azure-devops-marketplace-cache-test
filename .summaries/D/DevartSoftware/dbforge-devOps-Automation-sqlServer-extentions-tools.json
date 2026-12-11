@@ -1,0 +1,164 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "DevartSoftware",
+  "extension": "dbforge-devOps-Automation-sqlServer-extentions-tools",
+  "sourceTree": "7664f98902239f9de7011d98d2a761318a72589e",
+  "tasks": {
+    "23b50454-c64e-4bd4-a574-eaf48501e1b0": [
+      "1.0.16",
+      "1.1.0",
+      "1.1.1"
+    ],
+    "2dc0ee13-5011-4793-90bb-98fedaa9c3c2": [
+      "1.0.28",
+      "1.1.0",
+      "1.1.1"
+    ],
+    "5c826f20-4d2b-4ab6-a3f5-54956a2f65fe": [
+      "1.0.20",
+      "1.1.15",
+      "1.1.16"
+    ],
+    "703b47b0-5d27-4110-a028-2447cf744d63": [
+      "1.0.60",
+      "1.1.1",
+      "1.1.2"
+    ],
+    "a6d51157-b531-4722-a439-44ba0d7beba1": [
+      "1.0.47",
+      "1.1.0",
+      "1.1.1"
+    ],
+    "b55c1d3c-b074-4df6-8eaf-279de27b3762": [
+      "1.0.18",
+      "1.0.19",
+      "1.0.20"
+    ],
+    "b9c57c81-1fa4-4a7b-841e-b1724e2f9284": [
+      "1.0.17",
+      "1.1.16",
+      "1.1.17"
+    ],
+    "dac5faac-2ba0-46b9-a837-fe8e9c634313": [
+      "1.1.0",
+      "1.1.1"
+    ],
+    "dbforgebuild": [
+      "1.0.47",
+      "1.1.0",
+      "1.1.1"
+    ],
+    "dbforgedocument": [
+      "1.1.0",
+      "1.1.1"
+    ],
+    "dbforgeexecute": [
+      "1.0.16",
+      "1.1.0",
+      "1.1.1"
+    ],
+    "dbforgepackage": [
+      "1.0.17",
+      "1.1.16",
+      "1.1.17"
+    ],
+    "dbforgepopulate": [
+      "1.0.18",
+      "1.0.19",
+      "1.0.20",
+      "1.0.28",
+      "1.1.0",
+      "1.1.1"
+    ],
+    "dbforgepublish": [
+      "1.0.20",
+      "1.1.15",
+      "1.1.16"
+    ],
+    "dbforgesync": [
+      "1.0.60",
+      "1.1.1",
+      "1.1.2"
+    ],
+    "devartsoftware.dbforge-devops-automation-sqlserver-extentions-tools.build-task.a6d51157-b531-4722-a439-44ba0d7beba1": [
+      "1.0.47",
+      "1.1.0",
+      "1.1.1"
+    ],
+    "devartsoftware.dbforge-devops-automation-sqlserver-extentions-tools.build-task.dbforgebuild": [
+      "1.0.47",
+      "1.1.0",
+      "1.1.1"
+    ],
+    "devartsoftware.dbforge-devops-automation-sqlserver-extentions-tools.document-task.dac5faac-2ba0-46b9-a837-fe8e9c634313": [
+      "1.1.0",
+      "1.1.1"
+    ],
+    "devartsoftware.dbforge-devops-automation-sqlserver-extentions-tools.document-task.dbforgedocument": [
+      "1.1.0",
+      "1.1.1"
+    ],
+    "devartsoftware.dbforge-devops-automation-sqlserver-extentions-tools.execute-task.23b50454-c64e-4bd4-a574-eaf48501e1b0": [
+      "1.0.16",
+      "1.1.0",
+      "1.1.1"
+    ],
+    "devartsoftware.dbforge-devops-automation-sqlserver-extentions-tools.execute-task.dbforgeexecute": [
+      "1.0.16",
+      "1.1.0",
+      "1.1.1"
+    ],
+    "devartsoftware.dbforge-devops-automation-sqlserver-extentions-tools.package-task.b9c57c81-1fa4-4a7b-841e-b1724e2f9284": [
+      "1.0.17",
+      "1.1.16",
+      "1.1.17"
+    ],
+    "devartsoftware.dbforge-devops-automation-sqlserver-extentions-tools.package-task.dbforgepackage": [
+      "1.0.17",
+      "1.1.16",
+      "1.1.17"
+    ],
+    "devartsoftware.dbforge-devops-automation-sqlserver-extentions-tools.populate-task.2dc0ee13-5011-4793-90bb-98fedaa9c3c2": [
+      "1.0.28",
+      "1.1.0",
+      "1.1.1"
+    ],
+    "devartsoftware.dbforge-devops-automation-sqlserver-extentions-tools.populate-task.dbforgepopulate": [
+      "1.0.28",
+      "1.1.0",
+      "1.1.1"
+    ],
+    "devartsoftware.dbforge-devops-automation-sqlserver-extentions-tools.publish-task.5c826f20-4d2b-4ab6-a3f5-54956a2f65fe": [
+      "1.0.20",
+      "1.1.15",
+      "1.1.16"
+    ],
+    "devartsoftware.dbforge-devops-automation-sqlserver-extentions-tools.publish-task.dbforgepublish": [
+      "1.0.20",
+      "1.1.15",
+      "1.1.16"
+    ],
+    "devartsoftware.dbforge-devops-automation-sqlserver-extentions-tools.sync-task.703b47b0-5d27-4110-a028-2447cf744d63": [
+      "1.0.60",
+      "1.1.1",
+      "1.1.2"
+    ],
+    "devartsoftware.dbforge-devops-automation-sqlserver-extentions-tools.sync-task.dbforgesync": [
+      "1.0.60",
+      "1.1.1",
+      "1.1.2"
+    ],
+    "devartsoftware.dbforge-devops-automation-sqlserver-extentions-tools.test-task.b55c1d3c-b074-4df6-8eaf-279de27b3762": [
+      "1.0.18",
+      "1.0.19",
+      "1.0.20"
+    ],
+    "devartsoftware.dbforge-devops-automation-sqlserver-extentions-tools.test-task.dbforgepopulate": [
+      "1.0.18",
+      "1.0.19",
+      "1.0.20"
+    ]
+  },
+  "warnings": []
+}

@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "endtest-technologies",
+  "extension": "endtest-azure-pipelines",
+  "sourceTree": "07c42550f08270c8e55ac49b352178d01ed163f6",
+  "tasks": {
+    "48cca5a9-95af-4f73-a7f5-269b49dfcbcc": [
+      "1.0.0",
+      "1.0.2",
+      "1.0.3",
+      "1.0.4",
+      "1.0.5"
+    ],
+    "endtest-technologies.endtest-azure-pipelines.endtest-run-task.48cca5a9-95af-4f73-a7f5-269b49dfcbcc": [
+      "1.0.0",
+      "1.0.2",
+      "1.0.3",
+      "1.0.4",
+      "1.0.5"
+    ],
+    "endtest-technologies.endtest-azure-pipelines.endtest-run-task.endtestrun": [
+      "1.0.0",
+      "1.0.2",
+      "1.0.3",
+      "1.0.4",
+      "1.0.5"
+    ],
+    "endtestrun": [
+      "1.0.0",
+      "1.0.2",
+      "1.0.3",
+      "1.0.4",
+      "1.0.5"
+    ]
+  },
+  "warnings": []
+}

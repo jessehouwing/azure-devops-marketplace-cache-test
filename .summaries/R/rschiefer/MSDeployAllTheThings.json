@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "rschiefer",
+  "extension": "MSDeployAllTheThings",
+  "sourceTree": "19b5560e3423fa7efdc3440406838acca089807b",
+  "tasks": {
+    "bfb8e654-51d4-4ed0-8e04-2b3f0f4fcb6d": [
+      "0.1.0",
+      "0.2.0",
+      "0.3.0",
+      "0.6.0",
+      "0.7.0",
+      "0.8.0"
+    ],
+    "msdeploypackagesync": [
+      "0.1.0",
+      "0.2.0",
+      "0.3.0",
+      "0.6.0",
+      "0.7.0",
+      "0.8.0"
+    ],
+    "rschiefer.msdeployallthethings.msdeploy-package-sync.bfb8e654-51d4-4ed0-8e04-2b3f0f4fcb6d": [
+      "0.1.0",
+      "0.2.0",
+      "0.3.0",
+      "0.6.0",
+      "0.7.0",
+      "0.8.0"
+    ],
+    "rschiefer.msdeployallthethings.msdeploy-package-sync.msdeploypackagesync": [
+      "0.1.0",
+      "0.2.0",
+      "0.3.0",
+      "0.6.0",
+      "0.7.0",
+      "0.8.0"
+    ]
+  },
+  "warnings": []
+}

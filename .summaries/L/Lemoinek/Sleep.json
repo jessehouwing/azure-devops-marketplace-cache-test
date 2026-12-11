@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "Lemoinek",
+  "extension": "Sleep",
+  "sourceTree": "3e4e040ea12fa4c5fc62e823449fcfe4f218989c",
+  "tasks": {
+    "e1d1b32d-5eed-4a1b-a2dd-c2a94fcfe70d": [
+      "0.1.0"
+    ],
+    "lemoinek.sleep.sleep.e1d1b32d-5eed-4a1b-a2dd-c2a94fcfe70d": [
+      "0.1.0"
+    ],
+    "lemoinek.sleep.sleep.sleep": [
+      "0.1.0"
+    ],
+    "sleep": [
+      "0.1.0"
+    ]
+  },
+  "warnings": []
+}

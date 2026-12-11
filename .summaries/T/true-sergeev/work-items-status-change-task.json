@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "true-sergeev",
+  "extension": "work-items-status-change-task",
+  "sourceTree": "dcf94732cffa3685bdf10b820d8793cdb163189e",
+  "tasks": {
+    "90d0a0fd-dbb3-4382-9ab4-991873697b0f": [
+      "0.1.0"
+    ],
+    "change state of linked work items": [
+      "0.1.0"
+    ],
+    "true-sergeev.work-items-status-change-task.work-items-status-change-task.90d0a0fd-dbb3-4382-9ab4-991873697b0f": [
+      "0.1.0"
+    ],
+    "true-sergeev.work-items-status-change-task.work-items-status-change-task.change state of linked work items": [
+      "0.1.0"
+    ]
+  },
+  "warnings": []
+}

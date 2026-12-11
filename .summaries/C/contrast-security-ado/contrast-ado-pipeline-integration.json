@@ -1,0 +1,34 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "contrast-security-ado",
+  "extension": "contrast-ado-pipeline-integration",
+  "sourceTree": "4270ce7db92e522632aa2b847d5b5f613b313686",
+  "tasks": {
+    "2534085c-5e1c-54f8-bc0f-43f5464d4308": [
+      "0.1.0"
+    ],
+    "4e53e12b-e9f0-4b28-b8b3-6a965f4bf0fb": [
+      "0.1.0"
+    ],
+    "contrast-security-ado.contrast-ado-pipeline-integration.contrastassesssecurity.2534085c-5e1c-54f8-bc0f-43f5464d4308": [
+      "0.1.0"
+    ],
+    "contrast-security-ado.contrast-ado-pipeline-integration.contrastassesssecurity.contrastintegration": [
+      "0.1.0"
+    ],
+    "contrast-security-ado.contrast-ado-pipeline-integration.contrastlocalscanner.4e53e12b-e9f0-4b28-b8b3-6a965f4bf0fb": [
+      "0.1.0"
+    ],
+    "contrast-security-ado.contrast-ado-pipeline-integration.contrastlocalscanner.contrastlocalscanner": [
+      "0.1.0"
+    ],
+    "contrastintegration": [
+      "0.1.0"
+    ],
+    "contrastlocalscanner": [
+      "0.1.0"
+    ]
+  },
+  "warnings": []
+}

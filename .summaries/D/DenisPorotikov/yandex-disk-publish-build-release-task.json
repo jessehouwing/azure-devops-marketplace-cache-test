@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "DenisPorotikov",
+  "extension": "yandex-disk-publish-build-release-task",
+  "sourceTree": "215cc3c5f94868964a1eb7664683290aa95a6729",
+  "tasks": {
+    "bebb32ce-c324-4bfe-a928-0da040edfcff": [
+      "0.1.0",
+      "0.5.6",
+      "0.5.7",
+      "0.5.8",
+      "0.5.9"
+    ],
+    "denisporotikov.yandex-disk-publish-build-release-task.yandex-disk-publish-build-release-task.bebb32ce-c324-4bfe-a928-0da040edfcff": [
+      "0.1.0",
+      "0.5.6",
+      "0.5.7",
+      "0.5.8",
+      "0.5.9"
+    ],
+    "denisporotikov.yandex-disk-publish-build-release-task.yandex-disk-publish-build-release-task.yandexdiskpublishtask": [
+      "0.1.0",
+      "0.5.6",
+      "0.5.7",
+      "0.5.8",
+      "0.5.9"
+    ],
+    "yandexdiskpublishtask": [
+      "0.1.0",
+      "0.5.6",
+      "0.5.7",
+      "0.5.8",
+      "0.5.9"
+    ]
+  },
+  "warnings": []
+}

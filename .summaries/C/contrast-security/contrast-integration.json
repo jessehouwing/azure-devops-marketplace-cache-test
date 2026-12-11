@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "contrast-security",
+  "extension": "contrast-integration",
+  "sourceTree": "193608facd25a1b04008f8873bab0ddbd3f99421",
+  "tasks": {
+    "0a6815d0-3981-4605-ba2a-ee9d9996e815": [
+      "1.0.0"
+    ],
+    "1f1b8087-fa9d-4de7-9fe1-498cbcdf4a9f": [
+      "2.0.0",
+      "2.1.0",
+      "2.2.0",
+      "2.3.0"
+    ],
+    "contrast-security.contrast-integration.release-gate.0a6815d0-3981-4605-ba2a-ee9d9996e815": [
+      "1.0.0"
+    ],
+    "contrast-security.contrast-integration.release-gate.contrastgate": [
+      "1.0.0"
+    ],
+    "contrast-security.contrast-integration.verify-application.1f1b8087-fa9d-4de7-9fe1-498cbcdf4a9f": [
+      "2.0.0",
+      "2.1.0",
+      "2.2.0",
+      "2.3.0"
+    ],
+    "contrast-security.contrast-integration.verify-application.contrastintegration": [
+      "2.0.0",
+      "2.1.0",
+      "2.2.0",
+      "2.3.0"
+    ],
+    "contrastgate": [
+      "1.0.0"
+    ],
+    "contrastintegration": [
+      "2.0.0",
+      "2.1.0",
+      "2.2.0",
+      "2.3.0"
+    ]
+  },
+  "warnings": []
+}

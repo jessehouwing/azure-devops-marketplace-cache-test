@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "d3nz1l-publisher",
+  "extension": "sonarqube-support-non-master",
+  "sourceTree": "a85421f7f3b52f40e82edfde1a61bf5493b6468b",
+  "tasks": {
+    "4af04610-69fd-4a21-babc-ad0f9a005919": [
+      "5.13.0"
+    ],
+    "b9bff913-b02d-4a8e-a49f-5c1f9e10e968": [
+      "5.13.0"
+    ],
+    "d3nz1l-publisher.sonarqube-support-non-master.4af04610-69fd-4a21-babc-ad0f9a005919.4af04610-69fd-4a21-babc-ad0f9a005919": [
+      "5.13.0"
+    ],
+    "d3nz1l-publisher.sonarqube-support-non-master.4af04610-69fd-4a21-babc-ad0f9a005919.sonarqubeanalyze": [
+      "5.13.0"
+    ],
+    "d3nz1l-publisher.sonarqube-support-non-master.b9bff913-b02d-4a8e-a49f-5c1f9e10e968.b9bff913-b02d-4a8e-a49f-5c1f9e10e968": [
+      "5.13.0"
+    ],
+    "d3nz1l-publisher.sonarqube-support-non-master.b9bff913-b02d-4a8e-a49f-5c1f9e10e968.sonarqubepreparebranchsupport": [
+      "5.13.0"
+    ],
+    "d3nz1l-publisher.sonarqube-support-non-master.d43ededf-89f6-44d5-8f02-939ad48f225b.d43ededf-89f6-44d5-8f02-939ad48f225b": [
+      "5.0.2"
+    ],
+    "d3nz1l-publisher.sonarqube-support-non-master.d43ededf-89f6-44d5-8f02-939ad48f225b.sonarqubepublish": [
+      "5.0.2"
+    ],
+    "d43ededf-89f6-44d5-8f02-939ad48f225b": [
+      "5.0.2"
+    ],
+    "sonarqubeanalyze": [
+      "5.13.0"
+    ],
+    "sonarqubepreparebranchsupport": [
+      "5.13.0"
+    ],
+    "sonarqubepublish": [
+      "5.0.2"
+    ]
+  },
+  "warnings": []
+}

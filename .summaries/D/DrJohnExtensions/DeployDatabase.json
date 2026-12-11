@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "DrJohnExtensions",
+  "extension": "DeployDatabase",
+  "sourceTree": "6013002ba8d45c4c621ef08e448d00a99071b80f",
+  "tasks": {
+    "deploydatabasetask": [
+      "1.1.0",
+      "1.2.2",
+      "1.2.4",
+      "1.2.6",
+      "1.2.7",
+      "1.2.8",
+      "1.2.9"
+    ],
+    "drjohnextensions.deploydatabase.deploydatabase.deploydatabasetask": [
+      "1.1.0",
+      "1.2.2",
+      "1.2.4",
+      "1.2.6",
+      "1.2.7",
+      "1.2.8",
+      "1.2.9"
+    ],
+    "drjohnextensions.deploydatabase.deploydatabase.eabf475c-6daf-4aca-9baa-aec01ce7aa51": [
+      "1.1.0",
+      "1.2.2",
+      "1.2.4",
+      "1.2.6",
+      "1.2.7",
+      "1.2.8",
+      "1.2.9"
+    ],
+    "eabf475c-6daf-4aca-9baa-aec01ce7aa51": [
+      "1.1.0",
+      "1.2.2",
+      "1.2.4",
+      "1.2.6",
+      "1.2.7",
+      "1.2.8",
+      "1.2.9"
+    ]
+  },
+  "warnings": []
+}

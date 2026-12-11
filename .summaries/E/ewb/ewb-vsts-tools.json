@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "ewb",
+  "extension": "ewb-vsts-tools",
+  "sourceTree": "e803d8baec0bffc0d15d704f5372e2ea45f61e98",
+  "tasks": {
+    "37dda93c-8427-4372-9b7b-9b6e10f3f745": [
+      "0.0.0"
+    ],
+    "ewb.ewb-vsts-tools.ewbawspowershellcoremodulescript.37dda93c-8427-4372-9b7b-9b6e10f3f745": [
+      "0.0.0"
+    ],
+    "ewb.ewb-vsts-tools.ewbawspowershellcoremodulescript.ewbawspowershellcoremodulescript": [
+      "0.0.0"
+    ],
+    "ewbawspowershellcoremodulescript": [
+      "0.0.0"
+    ]
+  },
+  "warnings": []
+}

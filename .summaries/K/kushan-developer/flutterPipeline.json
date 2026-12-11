@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "kushan-developer",
+  "extension": "flutterPipeline",
+  "sourceTree": "6000ff61f11b3e0fdca2c3b0dbb090a7d3121414",
+  "tasks": {
+    "09a0efc1-93c9-40a4-b6ad-478b0326a8d2": [
+      "0.2.33"
+    ],
+    "64750ad2-e84b-437a-9e27-ce0e506aff77": [
+      "0.2.34"
+    ],
+    "705203ee-dff4-419e-85f7-2bbbb9d07caf": [
+      "0.2.35"
+    ],
+    "e3afaac5-bb5b-4435-9a1d-640552aa018c": [
+      "0.2.32"
+    ],
+    "flutterbuild": [
+      "0.2.34"
+    ],
+    "fluttercommand": [
+      "0.2.33"
+    ],
+    "flutterinstall": [
+      "0.2.35"
+    ],
+    "fluttertest": [
+      "0.2.32"
+    ],
+    "kushan-developer.flutterpipeline.flutter-build.64750ad2-e84b-437a-9e27-ce0e506aff77": [
+      "0.2.34"
+    ],
+    "kushan-developer.flutterpipeline.flutter-build.flutterbuild": [
+      "0.2.34"
+    ],
+    "kushan-developer.flutterpipeline.flutter-command.09a0efc1-93c9-40a4-b6ad-478b0326a8d2": [
+      "0.2.33"
+    ],
+    "kushan-developer.flutterpipeline.flutter-command.fluttercommand": [
+      "0.2.33"
+    ],
+    "kushan-developer.flutterpipeline.flutter-install.705203ee-dff4-419e-85f7-2bbbb9d07caf": [
+      "0.2.35"
+    ],
+    "kushan-developer.flutterpipeline.flutter-install.flutterinstall": [
+      "0.2.35"
+    ],
+    "kushan-developer.flutterpipeline.flutter-test.e3afaac5-bb5b-4435-9a1d-640552aa018c": [
+      "0.2.32"
+    ],
+    "kushan-developer.flutterpipeline.flutter-test.fluttertest": [
+      "0.2.32"
+    ]
+  },
+  "warnings": []
+}

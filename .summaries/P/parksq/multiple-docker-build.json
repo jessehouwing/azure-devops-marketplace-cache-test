@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "parksq",
+  "extension": "multiple-docker-build",
+  "sourceTree": "4be6a521a4abf96a55d1559653e3be75e4035b4e",
+  "tasks": {
+    "e48d66e9-e9e9-4e33-9872-a4b92b25d6fc": [
+      "3.0.0"
+    ],
+    "multidockerbuild": [
+      "3.0.0"
+    ],
+    "parksq.multiple-docker-build.custom-build-release-task.e48d66e9-e9e9-4e33-9872-a4b92b25d6fc": [
+      "3.0.0"
+    ],
+    "parksq.multiple-docker-build.custom-build-release-task.multidockerbuild": [
+      "3.0.0"
+    ]
+  },
+  "warnings": []
+}

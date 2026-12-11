@@ -1,0 +1,134 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "mightoraio",
+  "extension": "mightora-playwright-for-power-platform",
+  "sourceTree": "64caa671c6d9478b4454000b76d686fff5be98ff",
+  "tasks": {
+    "4dbd42b0-b347-49f5-ae12-be5be9c4314d": [
+      "0.1.50",
+      "1.0.32",
+      "1.0.33",
+      "1.0.46",
+      "1.1.51"
+    ],
+    "579190ac-ccd4-4451-a188-a6150001cf1a": [
+      "2.2.14",
+      "2.2.15",
+      "2.2.16",
+      "2.2.17",
+      "2.2.18",
+      "2.2.19",
+      "2.2.20"
+    ],
+    "579190ac-ccd4-4451-a199-a6150001cf1a": [
+      "2.2.13"
+    ],
+    "579190ac-ccd4-4451-a288-a6150001cf1a": [
+      "0.1.50",
+      "1.0.2",
+      "1.0.5",
+      "1.0.6",
+      "1.0.8",
+      "1.0.10",
+      "1.0.12",
+      "1.0.13",
+      "1.0.46",
+      "1.1.51"
+    ],
+    "committorepo": [
+      "2.2.13"
+    ],
+    "mightoraio.mightora-playwright-for-power-platform.mightora-committorepo-task.579190ac-ccd4-4451-a199-a6150001cf1a": [
+      "2.2.13"
+    ],
+    "mightoraio.mightora-playwright-for-power-platform.mightora-committorepo-task.committorepo": [
+      "2.2.13"
+    ],
+    "mightoraio.mightora-playwright-for-power-platform.mightoria-installplaywright.579190ac-ccd4-4451-a188-a6150001cf1a": [
+      "2.2.14",
+      "2.2.15",
+      "2.2.16",
+      "2.2.17",
+      "2.2.18",
+      "2.2.19",
+      "2.2.20"
+    ],
+    "mightoraio.mightora-playwright-for-power-platform.mightoria-installplaywright.mightoria-installplaywright": [
+      "2.2.14",
+      "2.2.15",
+      "2.2.16",
+      "2.2.17",
+      "2.2.18",
+      "2.2.19",
+      "2.2.20"
+    ],
+    "mightoraio.mightora-playwright-for-power-platform.mightoria-playwrightforpowerplatform.579190ac-ccd4-4451-a288-a6150001cf1a": [
+      "0.1.50",
+      "1.0.2",
+      "1.0.5",
+      "1.0.6",
+      "1.0.8",
+      "1.0.10",
+      "1.0.12",
+      "1.0.13",
+      "1.0.46",
+      "1.1.51"
+    ],
+    "mightoraio.mightora-playwright-for-power-platform.mightoria-playwrightforpowerplatform.mightoria-playwrightforpowerplatform": [
+      "0.1.50",
+      "1.0.2",
+      "1.0.5",
+      "1.0.6",
+      "1.0.8",
+      "1.0.10",
+      "1.0.12",
+      "1.0.13",
+      "1.0.46",
+      "1.1.51"
+    ],
+    "mightoraio.mightora-playwright-for-power-platform.mightoria-playwrightforpowerplatformadvanced.4dbd42b0-b347-49f5-ae12-be5be9c4314d": [
+      "0.1.50",
+      "1.0.32",
+      "1.0.33",
+      "1.0.46",
+      "1.1.51"
+    ],
+    "mightoraio.mightora-playwright-for-power-platform.mightoria-playwrightforpowerplatformadvanced.mightoria-playwrightforpowerplatformadvanced": [
+      "0.1.50",
+      "1.0.32",
+      "1.0.33",
+      "1.0.46",
+      "1.1.51"
+    ],
+    "mightoria-installplaywright": [
+      "2.2.14",
+      "2.2.15",
+      "2.2.16",
+      "2.2.17",
+      "2.2.18",
+      "2.2.19",
+      "2.2.20"
+    ],
+    "mightoria-playwrightforpowerplatform": [
+      "0.1.50",
+      "1.0.2",
+      "1.0.5",
+      "1.0.6",
+      "1.0.8",
+      "1.0.10",
+      "1.0.12",
+      "1.0.13",
+      "1.0.46",
+      "1.1.51"
+    ],
+    "mightoria-playwrightforpowerplatformadvanced": [
+      "0.1.50",
+      "1.0.32",
+      "1.0.33",
+      "1.0.46",
+      "1.1.51"
+    ]
+  },
+  "warnings": []
+}

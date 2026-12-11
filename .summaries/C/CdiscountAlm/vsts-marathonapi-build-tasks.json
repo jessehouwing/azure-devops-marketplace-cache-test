@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
+  "publisher": "CdiscountAlm",
+  "extension": "vsts-marathonapi-build-tasks",
+  "sourceTree": "772773fb3c2e72645757aedf1bb6301132904b4b",
+  "tasks": {
+    "38d9696d-62b8-4035-879d-964e88d87eb4": [
+      "0.2.2",
+      "0.3.3",
+      "1.1.0"
+    ],
+    "cdiscountalm.vsts-marathonapi-build-tasks.vsts-marathonapi-build-marathondeploy.38d9696d-62b8-4035-879d-964e88d87eb4": [
+      "0.2.2",
+      "0.3.3",
+      "1.1.0"
+    ],
+    "cdiscountalm.vsts-marathonapi-build-tasks.vsts-marathonapi-build-marathondeploy.marathondeploy": [
+      "0.2.2",
+      "0.3.3",
+      "1.1.0"
+    ],
+    "marathondeploy": [
+      "0.2.2",
+      "0.3.3",
+      "1.1.0"
+    ]
+  },
+  "warnings": []
+}
