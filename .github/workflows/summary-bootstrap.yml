@@ -66,9 +66,17 @@ jobs:
           git -C ../.cache add -- .summaries
           git -C ../.cache commit --quiet -m "Bootstrap per-extension marketplace summaries" -m "Co-authored-by: Copilot App <223556219+Copilot@users.noreply.github.com>"
           if ($LASTEXITCODE -ne 0) { throw "Summary commit failed" }
+          git fetch --depth=1 origin main
+          if ($LASTEXITCODE -ne 0) { throw "Could not fetch publication base" }
+          $base = git rev-parse FETCH_HEAD
+          if ($base -cne "c14daa5bbe869b381c8c9ac1aad824c1698a9d4f") { throw "Main changed since validation was prepared" }
+          git config user.name "GitHub Copilot"
+          git config user.email "223556219+Copilot@users.noreply.github.com"
+          $source = git commit-tree "HEAD^{tree}" -p $base -m "Add sharded incremental marketplace generation" -m "Co-authored-by: Copilot App <223556219+Copilot@users.noreply.github.com>"
+          if ($LASTEXITCODE -ne 0) { throw "Could not prepare validated source commit" }
           git fetch --depth=3 ../.cache HEAD
           if ($LASTEXITCODE -ne 0) { throw "Could not stage cache objects for atomic publication" }
-          git push --atomic origin HEAD:refs/heads/main FETCH_HEAD:refs/heads/cache
+          git push --atomic origin "${source}:refs/heads/main" FETCH_HEAD:refs/heads/cache
           if ($LASTEXITCODE -ne 0) { throw "Atomic publication failed" }
       - uses: actions/upload-artifact@v7.0.2
         if: always()
