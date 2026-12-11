@@ -1,0 +1,103 @@
+name: Create Renovate Data
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "5 4 * * *"
+
+permissions:
+  contents: read
+
+concurrency:
+  group: create-renovate-data
+  cancel-in-progress: false
+
+jobs:
+  update:
+    permissions:
+      contents: write
+
+    runs-on: windows-latest
+
+    steps:
+      - uses: actions/checkout@v7.0.1 # zizmor: ignore[artipacked] this workflow pushes generated data
+        with:
+          ref: main
+          path: src
+          fetch-depth: 1
+
+      - uses: actions/checkout@v7.0.1 # zizmor: ignore[artipacked] this workflow pushes cache updates
+        with:
+          ref: cache
+          path: .cache
+          fetch-depth: 1
+
+      - name: Use node
+        uses: actions/setup-node@v7.2.0
+        with:
+          node-version: 24
+          cache: npm
+          cache-dependency-path: src/package-lock.json
+
+      - name: Download recent extensions
+        run: |
+          .\01-update-extension-cache.ps1 -CachePath ../.cache
+        working-directory: src
+        env:
+          AZURE_DEVOPS_PAT: ${{ secrets.AZURE_DEVOPS_PAT }}
+          SKIP_COMMIT: "true"
+        shell: pwsh
+
+      - name: Commit and push cache
+        working-directory: .cache
+        shell: pwsh
+        run: |
+          git config user.email "jesse.houwing@gmail.com"
+          git config user.name "Jesse Houwing"
+          git add -A
+          if ($LASTEXITCODE -ne 0) { throw "Failed to stage cache changes" }
+          git diff --cached --quiet
+          if ($LASTEXITCODE -eq 1) {
+            git commit -m "Update .cache"
+            if ($LASTEXITCODE -ne 0) { throw "Failed to commit cache changes" }
+            git push origin HEAD:refs/heads/cache
+            if ($LASTEXITCODE -ne 0) { throw "Failed to push cache changes" }
+          } elseif ($LASTEXITCODE -ne 0) {
+            throw "Failed to inspect cache changes"
+          }
+
+      - name: Generate azure-pipelines-marketplace-tasks.json
+        run: |
+          .\02-generate-renovate-data-marketplace.ps1 -CachePath ../.cache
+        working-directory: src
+        env:
+          SKIP_COMMIT: "true"
+        shell: pwsh
+
+      - name: Generate azure-pipelines-builtin-tasks.json
+        run: |
+          .\03-generate-renovate-data-builtin.ps1
+        working-directory: src
+        env:
+          AZURE_DEVOPS_PAT: ${{ secrets.AZURE_DEVOPS_PAT }}
+          AZURE_DEVOPS_ORG: ${{ vars.AZURE_DEVOPS_ORG }}
+          SKIP_COMMIT: "true"
+        shell: pwsh
+
+      - name: Commit and push generated data
+        working-directory: src
+        shell: pwsh
+        run: |
+          git config user.email "jesse.houwing@gmail.com"
+          git config user.name "Jesse Houwing"
+          git add azure-pipelines-marketplace-tasks.json azure-pipelines-builtin-tasks.json
+          if ($LASTEXITCODE -ne 0) { throw "Failed to stage generated data" }
+          git diff --cached --quiet
+          if ($LASTEXITCODE -eq 1) {
+            git commit -m "Update generated task data"
+            if ($LASTEXITCODE -ne 0) { throw "Failed to commit generated data" }
+            git push origin HEAD:refs/heads/main
+            if ($LASTEXITCODE -ne 0) { throw "Failed to push generated data" }
+          } elseif ($LASTEXITCODE -ne 0) {
+            throw "Failed to inspect generated data changes"
+          }

@@ -1,0 +1,5 @@
+00-set-pat.ps1
+.cache/
+*.vsix
+.vs/
+node_modules/
