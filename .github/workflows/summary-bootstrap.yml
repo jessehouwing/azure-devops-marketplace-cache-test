@@ -37,7 +37,7 @@ jobs:
           .\Initialize-MarketplaceCache.ps1 -CachePath ../.cache
           git -C ../.cache config user.name "GitHub Copilot"
           git -C ../.cache config user.email "223556219+Copilot@users.noreply.github.com"
-          git -C ../.cache commit -m "Shard marketplace cache by publisher initial" -m "Co-authored-by: Copilot App <223556219+Copilot@users.noreply.github.com>"
+          git -C ../.cache commit --quiet -m "Shard marketplace cache by publisher initial" -m "Co-authored-by: Copilot App <223556219+Copilot@users.noreply.github.com>"
           if ($LASTEXITCODE -ne 0) { throw "Migration commit failed" }
       - name: Bootstrap every extension summary
         working-directory: src
@@ -64,7 +64,7 @@ jobs:
         shell: pwsh
         run: |
           git -C ../.cache add -- .summaries
-          git -C ../.cache commit -m "Bootstrap per-extension marketplace summaries" -m "Co-authored-by: Copilot App <223556219+Copilot@users.noreply.github.com>"
+          git -C ../.cache commit --quiet -m "Bootstrap per-extension marketplace summaries" -m "Co-authored-by: Copilot App <223556219+Copilot@users.noreply.github.com>"
           if ($LASTEXITCODE -ne 0) { throw "Summary commit failed" }
           git fetch --depth=3 ../.cache HEAD
           if ($LASTEXITCODE -ne 0) { throw "Could not stage cache objects for atomic publication" }

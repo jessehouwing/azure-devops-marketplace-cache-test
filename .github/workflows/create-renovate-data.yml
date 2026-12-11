@@ -81,7 +81,7 @@ jobs:
           if ($LASTEXITCODE -ne 0) { throw "Failed to stage cache changes" }
           git diff --cached --quiet
           if ($LASTEXITCODE -eq 1) {
-            git commit -m "Update .cache"
+            git commit --quiet -m "Update .cache"
             if ($LASTEXITCODE -ne 0) { throw "Failed to commit cache changes" }
             git push origin HEAD:refs/heads/cache
             if ($LASTEXITCODE -ne 0) { throw "Failed to push cache changes" }
@@ -127,7 +127,7 @@ jobs:
           if ($LASTEXITCODE -ne 0) { throw "Failed to stage summaries" }
           git diff --cached --quiet
           if ($LASTEXITCODE -eq 1) {
-            git commit -m "Update marketplace summaries"
+            git commit --quiet -m "Update marketplace summaries"
             if ($LASTEXITCODE -ne 0) { throw "Failed to commit summaries" }
             git push origin HEAD:refs/heads/cache
             if ($LASTEXITCODE -ne 0) { throw "Failed to push summaries" }
@@ -145,7 +145,7 @@ jobs:
           if ($LASTEXITCODE -ne 0) { throw "Failed to stage generated data" }
           git diff --cached --quiet
           if ($LASTEXITCODE -eq 1) {
-            git commit -m "Update generated task data"
+            git commit --quiet -m "Update generated task data"
             if ($LASTEXITCODE -ne 0) { throw "Failed to commit generated data" }
             git push origin HEAD:refs/heads/main
             if ($LASTEXITCODE -ne 0) { throw "Failed to push generated data" }
