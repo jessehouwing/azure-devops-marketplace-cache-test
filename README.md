@@ -40,9 +40,10 @@ incremental and full results, reports drift, and refreshes the summaries. A fail
 full build does not publish an incremental fallback. `-ReportPath` saves the
 comparison and read counts; `-Verbose` enables per-version diagnostics.
 
-Known missing contribution directories and unusable task records remain excluded,
-as in the original full generator, but their diagnostics are retained in summaries
-and reported even when those summaries are reused. Restoring raw files changes the
+Known missing contribution directories remain excluded, as in the original full
+generator. Task records with missing identifiers retain the original key-generation
+behavior rather than silently changing published data. Diagnostics are retained in
+summaries and reported even when those summaries are reused. Restoring raw files changes the
 extension's tree and invalidates its summary. Unreadable or malformed required JSON
 fails the build rather than producing a trusted summary.
 
