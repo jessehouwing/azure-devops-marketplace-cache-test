@@ -3,18 +3,20 @@ $script = Join-Path $PSScriptRoot "..\02-generate-renovate-data-marketplace.ps1"
 $updateScript = Join-Path $PSScriptRoot "..\01-update-extension-cache.ps1"
 $testRoot = Join-Path ([System.IO.Path]::GetTempPath()) "marketplace-cache-test-$([guid]::NewGuid())"
 $previousSkipCommit = $env:SKIP_COMMIT
+. "$PSScriptRoot/../lib/marketplace-cache.ps1"
 
 try {
     $src = Join-Path $testRoot "src"
     $cache = Join-Path $testRoot "cache"
-    $task = Join-Path $cache "publisher/extension/1.0.0/task/nested"
+    $task = Join-Path $cache "P/publisher/extension/1.0.0/task/nested"
     New-Item -ItemType Directory -Path $src, $task -Force | Out-Null
     '[{"publisher":{"publisherName":"publisher"},"extensionName":"extension"}]' |
         Set-Content (Join-Path $cache "extensions.json")
     '{"versions":[{"version":"1.0.0","flags":1}]}' |
-        Set-Content (Join-Path $cache "publisher/extension/extension.json")
+        Set-Content (Join-Path $cache "P/publisher/extension/extension.json")
     '{"contributions":[{"type":"ms.vss-distributed-task.task","id":"contribution","properties":{"name":"task"}}]}' |
-        Set-Content (Join-Path $cache "publisher/extension/1.0.0/extension.vsomanifest")
+        Set-Content (Join-Path $cache "P/publisher/extension/1.0.0/extension.vsomanifest")
+    Write-CacheJson (Join-Path $cache "cache-layout.json") @{ version = 1; sharding = "publisher-initial" }
     '{"name":"example","id":"example-id","version":{"Major":1,"Minor":2,"Patch":3}}' |
         Set-Content (Join-Path $task "task.json")
 

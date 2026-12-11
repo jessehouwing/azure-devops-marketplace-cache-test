@@ -1,3 +1,4 @@
+[CmdletBinding()]
 param (
     [string]$CachePath = ".cache"
 )
@@ -6,6 +7,7 @@ $skipCache = $env:USE_CACHE -eq "false"
 $skipCommit = $env:SKIP_COMMIT -eq "true"
 
 $ErrorActionPreference = "Stop"
+. "$PSScriptRoot/lib/marketplace-cache.ps1"
 
 if (-not $skipCommit) {
     $cacheGitRoot = & git -C $CachePath rev-parse --show-toplevel
@@ -19,6 +21,8 @@ if (-not $skipCommit) {
     & git -C $CachePath config --local user.name "Jesse Houwing"
     if ($LASTEXITCODE -ne 0) { throw "Failed to configure cache Git name" }
 }
+
+Assert-CacheLayout $CachePath
 
 function Import-Extensions {
     [cmdletbinding()]
@@ -311,7 +315,7 @@ function format-taskmanifests {
                 author       = $taskJson.author
             }
 
-            write-output "Normalizing task manifest: $($taskJson.name) $($taskJson.version.Major).$($taskJson.version.Minor).$($taskJson.version.Patch)"
+            Write-Verbose "Normalizing task manifest: $($taskJson.name) $($taskJson.version.Major).$($taskJson.version.Minor).$($taskJson.version.Patch)"
 
             ConvertTo-Json -Depth 100 $result | Set-Content -Path $taskJsonFile.FullName
         }
@@ -444,14 +448,14 @@ foreach ($extension in $extensionsToProcess) {
     $extensionId = $extension.extensionName
 
     write-progress -activity "Processing extensions" -status "$extensionsProcessed - $($extensionsToProcess.count) | $publisherId/$extensionId" -percentComplete (($extensionsProcessed / $($extensionsToProcess.count)) * 100)
-    write-output "Processing extensions | $extensionsProcessed - $($extensionsToProcess.count) | $publisherId/$extensionId"
+    Write-Verbose "Processing extensions | $extensionsProcessed - $($extensionsToProcess.count) | $publisherId/$extensionId"
     $ProgressPreference = "silentlycontinue"
     $extensionsProcessed += 1
 
-    write-output "::group::$publisherId/$extensionId"
-    mkdir -path "$CachePath/$publisherId/$extensionId/" -Force | out-null
+    $extensionPath = Join-Path $CachePath (Get-ExtensionRelativePath $publisherId $extensionId)
+    mkdir -path $extensionPath -Force | out-null
 
-    $extensionDataFile = "$CachePath/$publisherId/$extensionId/extension.json"
+    $extensionDataFile = Join-Path $extensionPath "extension.json"
     $fetchExtensionData = $true
     if (Test-Path -Path $extensionDataFile -PathType Leaf) {
         $extensionData = get-content -raw -Path $extensionDataFile | ConvertFrom-Json -Depth 100
@@ -470,8 +474,8 @@ foreach ($extension in $extensionsToProcess) {
         $publisherId = $publisherId
         $extensionId = $extensionId
 
-        $savePath = "$CachePath/$publisherId/$extensionId/$($version.version).vsix"
-        $extractedPath = "$CachePath/$publisherId/$extensionId/$($version.version)/"
+        $savePath = Join-Path $extensionPath "$($version.version).vsix"
+        $extractedPath = Join-Path $extensionPath $version.version
         $vsixUrl = ($version.files ?? @()) | where-object { $_.assetType -eq "Microsoft.VisualStudio.Services.VSIXPackage" } | select-object -ExpandProperty source
         $vsixManifestUrl = ($version.files ?? @()) | where-object { $_.assetType -eq "Microsoft.VisualStudio.Services.VsixManifest" } | select-object -ExpandProperty source
 
@@ -479,7 +483,7 @@ foreach ($extension in $extensionsToProcess) {
             -not (Test-Path -Path $extractedPath -PathType Container) -or
             (-not $vsixManifestUrl -and -not (test-path -path "$extractedPath/extension.vsixmanifest" -PathType Leaf))
         ) {
-            write-output "Downloading VSIX: $($version.version)"
+            Write-Verbose "Downloading VSIX: $($version.version)"
             try {
                 Invoke-WebRequest -Uri $vsixUrl -OutFile $savePath -TimeoutSec 300
                 (& 7z x $savePath "-o$extractedPath" "task.json" "extension.vsixmanifest" "extension.vsomanifest" -y -r -bd -aoa -spd -bb0) | out-null
@@ -498,16 +502,16 @@ foreach ($extension in $extensionsToProcess) {
         }
 
         if ($vsixManifestUrl -and (-not(test-path -path "$extractedPath/extension.vsixmanifest" -PathType Leaf))) {
-            write-output "Downloading VSIX Manifest: $($version.version)"
+            Write-Verbose "Downloading VSIX Manifest: $($version.version)"
             mkdir $extractedPath -Force | out-null
             Invoke-WebRequest -Uri $vsixManifestUrl -OutFile "$extractedPath/extension.vsixmanifest"
             Set-Content -path "$extractedPath/.completed" -value "true" -Force
         }
     }
 
-    write-output "::endgroup::"
 }
 
+Write-Output "Cache refresh: $extensionsProcessed extensions processed."
 write-commit -message "Update .cache"
 if (-not $skipCommit) {
     & git -C $CachePath push
