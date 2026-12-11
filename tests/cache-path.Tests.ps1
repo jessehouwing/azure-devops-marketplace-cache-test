@@ -1,5 +1,6 @@
 $ErrorActionPreference = "Stop"
 $script = Join-Path $PSScriptRoot "..\02-generate-renovate-data-marketplace.ps1"
+$updateScript = Join-Path $PSScriptRoot "..\01-update-extension-cache.ps1"
 $testRoot = Join-Path ([System.IO.Path]::GetTempPath()) "marketplace-cache-test-$([guid]::NewGuid())"
 $previousSkipCommit = $env:SKIP_COMMIT
 
@@ -37,6 +38,32 @@ try {
         }
         if (Test-Path "azure-pipelines-marketplace-tasks.json") {
             throw "Missing cache produced an output file"
+        }
+
+        git init --quiet .
+        if ($LASTEXITCODE -ne 0) { throw "Failed to initialize test repository" }
+        New-Item -ItemType Directory -Path ".cache" | Out-Null
+        $env:SKIP_COMMIT = "false"
+        try {
+            & $updateScript -CachePath ".cache" | Out-Null
+            throw "A cache inside the source checkout should have failed"
+        }
+        catch {
+            if ($_.Exception.Message -notlike "Cache path must be the root of its own Git checkout:*") { throw }
+        }
+
+        git init --quiet $cache
+        if ($LASTEXITCODE -ne 0) { throw "Failed to initialize cache repository" }
+        function npm { throw "Reached cache update" }
+        try {
+            & $updateScript -CachePath "../cache" | Out-Null
+            throw "Expected the mocked cache update to stop"
+        }
+        catch {
+            if ($_.Exception.Message -ne "Reached cache update") { throw }
+        }
+        finally {
+            Remove-Item function:\npm
         }
     }
     finally {

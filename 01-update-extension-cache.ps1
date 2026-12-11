@@ -7,6 +7,19 @@ $skipCommit = $env:SKIP_COMMIT -eq "true"
 
 $ErrorActionPreference = "Stop"
 
+if (-not $skipCommit) {
+    $cacheGitRoot = & git -C $CachePath rev-parse --show-toplevel
+    if ($LASTEXITCODE -ne 0) { throw "Cache path must be a Git checkout: $CachePath" }
+    if ([System.IO.Path]::GetFullPath($cacheGitRoot).TrimEnd('\', '/') -ne
+        (Resolve-Path -LiteralPath $CachePath).ProviderPath.TrimEnd('\', '/')) {
+        throw "Cache path must be the root of its own Git checkout: $CachePath"
+    }
+    & git -C $CachePath config --local user.email "jesse.houwing@gmail.com"
+    if ($LASTEXITCODE -ne 0) { throw "Failed to configure cache Git email" }
+    & git -C $CachePath config --local user.name "Jesse Houwing"
+    if ($LASTEXITCODE -ne 0) { throw "Failed to configure cache Git name" }
+}
+
 function Import-Extensions {
     [cmdletbinding()]
     Param (
@@ -357,12 +370,6 @@ $extensionsToProcess = @()
 $updatedExtensions = @()
 $cacheFile = Join-Path $CachePath "extensions.json"
 mkdir -path $CachePath -Force | out-null
-if (-not $skipCommit) {
-    & git -C $CachePath config --local user.email "jesse.houwing@gmail.com"
-    if ($LASTEXITCODE -ne 0) { throw "Failed to configure cache Git email" }
-    & git -C $CachePath config --local user.name "Jesse Houwing"
-    if ($LASTEXITCODE -ne 0) { throw "Failed to configure cache Git name" }
-}
 $cachedExtensions = @()
 $highWatermark = $null
 
