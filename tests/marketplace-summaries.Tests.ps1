@@ -28,6 +28,7 @@ try {
     New-Item -ItemType Directory -Path $cache, $output -Force | Out-Null
     Invoke-CacheGit $cache @("init", "--quiet") | Out-Null
     Invoke-CacheGit $cache @("config", "core.autocrlf", "false") | Out-Null
+    Assert-True ((Get-PublisherShard "$([char]0x017F)publisher") -eq "_") "Non-ASCII initial did not use the reserved shard"
     $inventory = @()
     foreach ($publisher in @("a", "Aardvark", "0publisher", "-other")) {
         $inventory += @{ publisher = @{ publisherName = $publisher }; extensionName = "one" }
@@ -39,9 +40,11 @@ try {
             Write-CacheJson (Join-Path $ext "1.0.0/task/nested/task.json") @{
                 name = "Shared"; id = "shared-id"; version = @{ Major = $major; Minor = 0; Patch = 0 }
             }
-            Write-CacheJson (Join-Path $ext "1.0.0/extension.vsomanifest") @{
-                contributions = @(@{ type = "ms.vss-distributed-task.task"; id = "contrib"; properties = @{ name = "task" } })
+            $contributions = @(@{ type = "ms.vss-distributed-task.task"; id = "contrib"; properties = @{ name = "task" } })
+            if ($publisher -eq "a") {
+                $contributions += @{ type = "ms.vss-distributed-task.task"; id = "missing"; properties = @{ name = "absent-task" } }
             }
+            Write-CacheJson (Join-Path $ext "1.0.0/extension.vsomanifest") @{ contributions = $contributions }
         }
         Write-CacheJson (Join-Path $ext "extension.json") @{ versions = $versions }
         [IO.File]::WriteAllBytes((Join-Path $ext "line-endings.bin"), [byte[]](65,13,10,66,10))
@@ -75,6 +78,7 @@ try {
         Assert-True ([IO.File]::ReadAllText((Join-Path $output "azure-pipelines-marketplace-tasks.json")) -ceq $original) "Committed summaries did not recover missing published output"
         Assert-True (-not (Invoke-CacheGit $cache @("status", "--porcelain"))) "Unchanged summaries were rewritten"
         Assert-True ($report.metrics.noTaskExtensions -eq 2) "Empty summaries were not reused"
+        Assert-True ($report.metrics.sourceWarnings -eq 1) "Cached raw-data omissions disappeared from diagnostics"
 
         $summaryPath = Join-Path $cache ".summaries/A/a/one.json"
         foreach ($field in @("publisher", "sourceTree", "generatorFingerprint")) {

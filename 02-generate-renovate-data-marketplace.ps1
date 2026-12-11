@@ -26,6 +26,7 @@ $metrics = [ordered]@{
     rawManifestsRead = 0
     versionsWithoutManifest = 0
     invalidTaskVersions = 0
+    sourceWarnings = 0
     noTaskExtensions = 0
     keys = 0
     versionPairs = 0
@@ -67,12 +68,15 @@ function New-Aggregate {
 function Read-RawJson {
     param ([string]$Path)
     $metrics.rawManifestsRead++
-    return ([System.IO.File]::ReadAllText($Path) | ConvertFrom-Json -AsHashtable)
+    $value = [System.IO.File]::ReadAllText($Path) | ConvertFrom-Json -AsHashtable
+    if ($value -isnot [System.Collections.IDictionary]) { throw "Expected a JSON object in $Path" }
+    return $value
 }
 
 function Get-ExtensionTasks {
     param ($Entry)
     $metrics.rawExtensionsRead++
+    $diagnostics[$Entry.path] = [System.Collections.Generic.List[string]]::new()
     $result = @{}
     $extensionPath = Join-Path $CachePath $Entry.path
     $metadata = Read-RawJson (Join-Path $extensionPath "extension.json")
@@ -87,9 +91,11 @@ function Get-ExtensionTasks {
         }
         $manifest = Read-RawJson $manifestPath
         foreach ($contribution in ($manifest.contributions | Where-Object type -eq "ms.vss-distributed-task.task")) {
-            $taskPath = Join-Path $versionPath $contribution.properties.name
+            $taskPath = Join-Path $versionPath ([string]$contribution.properties.name)
             if (-not (Test-Path -LiteralPath $taskPath -PathType Container)) {
-                throw "Missing task contribution directory: $taskPath"
+                $relative = [IO.Path]::GetRelativePath($CachePath, $taskPath).Replace('\', '/')
+                $diagnostics[$Entry.path].Add("Missing task contribution directory (excluded): $relative")
+                continue
             }
             $files = Get-ChildItem -LiteralPath $taskPath -Filter task.json -Recurse -File
             foreach ($file in $files) {
@@ -98,18 +104,18 @@ function Get-ExtensionTasks {
                 $rawVersion = "0$($task.version.Major).0$($task.version.Minor).0$($task.version.Patch)"
                 if (-not [System.Version]::TryParse($rawVersion, [ref]$parsedVersion)) {
                     $metrics.invalidTaskVersions++
-                    Write-Warning "Could not parse version for task $($task.name) in $($Entry.path): $rawVersion"
+                    $diagnostics[$Entry.path].Add("Could not parse task version: $($task.name), $rawVersion")
                     continue
                 }
                 $prefix = "$($Entry.publisher).$($Entry.extension).$($contribution.id)"
                 if ($task.name -isnot [string]) {
-                    Write-Warning "Task has no usable name: $($file.FullName)"
+                    $diagnostics[$Entry.path].Add("Task has no usable name: $([IO.Path]::GetRelativePath($CachePath, $file.FullName).Replace('\', '/'))")
                     continue
                 }
                 Add-TaskVersion $result $task.name $parsedVersion.ToString()
                 Add-TaskVersion $result "$prefix.$($task.name)" $parsedVersion.ToString()
                 if ($task.id -isnot [string]) {
-                    Write-Warning "Task has no usable ID: $($file.FullName)"
+                    $diagnostics[$Entry.path].Add("Task has no usable ID: $([IO.Path]::GetRelativePath($CachePath, $file.FullName).Replace('\', '/'))")
                     continue
                 }
                 Add-TaskVersion $result $task.id $parsedVersion.ToString()
@@ -125,9 +131,11 @@ function Test-Summary {
     if ($Summary -isnot [System.Collections.IDictionary] -or
         $Summary.schemaVersion -ne $schemaVersion -or $Summary.generatorFingerprint -cne $fingerprint -or
         $Summary.publisher -cne $Entry.publisher -or $Summary.extension -cne $Entry.extension -or
-        $Summary.sourceTree -cne $Entry.tree -or $Summary.tasks -isnot [System.Collections.IDictionary]) {
+        $Summary.sourceTree -cne $Entry.tree -or $Summary.tasks -isnot [System.Collections.IDictionary] -or
+        $Summary.warnings -isnot [array]) {
         return $false
     }
+    foreach ($warning in $Summary.warnings) { if ($warning -isnot [string]) { return $false } }
     foreach ($key in $Summary.tasks.Keys) {
         if ($key -isnot [string] -or $key -cne $key.ToLowerInvariant() -or $Summary.tasks[$key] -isnot [array]) { return $false }
         foreach ($version in $Summary.tasks[$key]) {
@@ -207,6 +215,7 @@ foreach ($extension in $inventory) {
 }
 $metrics.extensions = $entries.Count
 $pending = @{}
+$diagnostics = @{}
 $emptyExtensions = [System.Collections.Generic.HashSet[string]]::new([StringComparer]::OrdinalIgnoreCase)
 $candidate = New-Aggregate
 if ($hasBaseline) {
@@ -215,6 +224,7 @@ if ($hasBaseline) {
         $summary = Read-SummaryJson $summaryFile
         if (Test-Summary $summary $entry) {
             $tasks = $summary.tasks
+            $diagnostics[$entry.path] = $summary.warnings
             $metrics.summariesReused++
         }
         else {
@@ -270,6 +280,7 @@ if ($cacheable) {
             extension = $entry.extension
             sourceTree = $entry.tree
             tasks = $pending[$entry.path]
+            warnings = [string[]]@($diagnostics[$entry.path])
         })
     }
     $manifest = [ordered]@{
@@ -294,8 +305,19 @@ $metrics.summariesRebuilt = if ($cacheable) { $pending.Count } else { 0 }
 $metrics.noTaskExtensions = $emptyExtensions.Count
 $metrics.keys = $result.Count
 foreach ($versions in $result.Values) { $metrics.versionPairs += $versions.Count }
+$warnings = [ordered]@{}
+foreach ($path in ($diagnostics.Keys | Sort-Object)) {
+    if ($diagnostics[$path].Count) {
+        $warnings[$path] = [string[]]@($diagnostics[$path])
+        $metrics.sourceWarnings += $diagnostics[$path].Count
+        foreach ($warning in $diagnostics[$path]) { Write-Verbose $warning }
+    }
+}
+if ($metrics.sourceWarnings) {
+    Write-Warning "$($metrics.sourceWarnings) raw-cache omissions or invalid task records across $($warnings.Count) extensions. Details are preserved in summaries and the report; use -Verbose to print them. A full rebuild cannot restore missing raw files."
+}
 $metrics.elapsedSeconds = [math]::Round($clock.Elapsed.TotalSeconds, 3)
-$report = [ordered]@{ sourceCommit = $sourceCommit; metrics = $metrics; comparison = $comparison }
+$report = [ordered]@{ sourceCommit = $sourceCommit; metrics = $metrics; comparison = $comparison; warnings = $warnings }
 if ($ReportPath) { Write-CacheJson $ReportPath $report }
 if ($MetricsPath) { Write-CacheJson $MetricsPath $metrics }
 $message = "Marketplace $($metrics.mode): $($metrics.extensions) extensions, $($metrics.summariesReused) summaries reused, $($metrics.summariesRebuilt) rebuilt, $($metrics.rawManifestsRead) raw manifests read, $($metrics.keys) keys, $($metrics.versionPairs) versions; $($metrics.elapsedSeconds)s."

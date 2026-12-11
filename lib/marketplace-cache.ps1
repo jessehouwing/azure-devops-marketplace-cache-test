@@ -8,8 +8,8 @@ function Assert-CacheName {
 function Get-PublisherShard {
     param ([string]$Publisher)
     Assert-CacheName $Publisher
-    $initial = $Publisher.Substring(0, 1).ToUpperInvariant()
-    if ($initial -cmatch '^[A-Z0-9]$') { return $initial }
+    $initial = $Publisher.Substring(0, 1)
+    if ($initial -cmatch '^[A-Za-z0-9]$') { return $initial.ToUpperInvariant() }
     return "_"
 }
 
