@@ -3,7 +3,7 @@
   "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
   "publisher": "OneLuckiDev",
   "extension": "release-web-smoke-test-task",
-  "sourceTree": "0d74d9e109edebdd7bfd0bc3e82b8ef08e72f198",
+  "sourceTree": "6e06d42e75be51a28762e5f7495599ae560e8ebe",
   "tasks": {
     "eea06bb8-4912-47d5-b3bf-2b742388daf3": [
       "1.0.1",
@@ -20,7 +20,10 @@
       "1.0.21",
       "1.0.22",
       "1.0.23",
-      "1.0.24"
+      "1.0.24",
+      "1.0.25",
+      "2.0.1",
+      "2.0.2"
     ],
     "oneluckidev.release-web-smoke-test-task.vsts-release-web-test.eea06bb8-4912-47d5-b3bf-2b742388daf3": [
       "1.0.1",
@@ -37,7 +40,10 @@
       "1.0.21",
       "1.0.22",
       "1.0.23",
-      "1.0.24"
+      "1.0.24",
+      "1.0.25",
+      "2.0.1",
+      "2.0.2"
     ],
     "oneluckidev.release-web-smoke-test-task.vsts-release-web-test.oneluckidevwebsmoketest": [
       "1.0.1",
@@ -54,7 +60,10 @@
       "1.0.21",
       "1.0.22",
       "1.0.23",
-      "1.0.24"
+      "1.0.24",
+      "1.0.25",
+      "2.0.1",
+      "2.0.2"
     ],
     "oneluckidevwebsmoketest": [
       "1.0.1",
@@ -71,7 +80,10 @@
       "1.0.21",
       "1.0.22",
       "1.0.23",
-      "1.0.24"
+      "1.0.24",
+      "1.0.25",
+      "2.0.1",
+      "2.0.2"
     ]
   },
   "warnings": []

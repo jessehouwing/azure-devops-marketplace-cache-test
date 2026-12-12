@@ -3,35 +3,39 @@
   "generatorFingerprint": "18F198B2F2EA280B7F161A75B4AD81DA7AD69768E3C881772B6D7520A02B1B29:8872B9AA9991320397A330C52FB75CFDDE07BEDC5F7C511158B53EDE4EC689BC",
   "publisher": "bonddim",
   "extension": "terramate-devops-extension",
-  "sourceTree": "adc574b9e7e957bcebe04ea5b2f7fc17e9af26f6",
+  "sourceTree": "f02bcce82fcf0de358bd32568a12fc8309baf8c8",
   "tasks": {
     "bonddim.terramate-devops-extension.terramate-installer-task.fd1fc9ba-5f5d-11f0-9430-00155d997860": [
       "0.1.0",
       "0.2.3",
       "0.2.5",
       "0.2.26",
-      "0.2.64"
+      "0.2.64",
+      "0.2.81"
     ],
     "bonddim.terramate-devops-extension.terramate-installer-task.terramateinstaller": [
       "0.1.0",
       "0.2.3",
       "0.2.5",
       "0.2.26",
-      "0.2.64"
+      "0.2.64",
+      "0.2.81"
     ],
     "fd1fc9ba-5f5d-11f0-9430-00155d997860": [
       "0.1.0",
       "0.2.3",
       "0.2.5",
       "0.2.26",
-      "0.2.64"
+      "0.2.64",
+      "0.2.81"
     ],
     "terramateinstaller": [
       "0.1.0",
       "0.2.3",
       "0.2.5",
       "0.2.26",
-      "0.2.64"
+      "0.2.64",
+      "0.2.81"
     ]
   },
   "warnings": []
